@@ -1,0 +1,529 @@
+{
+  "prose": "# Policy 1: Admission to Undergraduate Programs\n\nPolicy Number:\n\n1\nApproval Date:\nFebruary 2003\nPresented By:\nAdmissions Committee\nReviewed By:\nAdmissions Committee\nResponsible Office:\nProvost and Vice-President Academic; and Registrar\n\n## 1. Preamble\n\nIt is Toronto Metropolitan University\u2019s objective to admit the best-qualified applicants to its programs using processes that are fair to all applicants.\n\n## 2. Admission of Applicants From Ontario Secondary School\n\nToronto Metropolitan requires that applicants for admission to Toronto Metropolitan undergraduate programs present the Ontario Secondary School Diploma (OSSD) with a minimum of six (6) OAC or Grade 12 U or M courses. Students from the current or previous Ontario secondary school curricula will be treated equally for admissions purposes. The length of time taken by an applicant to complete the OSSD will not be a determining factor in admission decisions. New and old curricula courses can be combined as long as individual courses are not double counted.\n\nWhile a minimum average of 70% (on 6 OAC or Grade 12 U or M courses) from secondary school establishes a student\u2019s eligibility to apply for Toronto Metropolitan admission, individual Toronto Metropolitan programs may establish higher required averages for admissions.\n\nIndividual Toronto Metropolitan programs may stipulate specific academic prerequisites for admission, including specific courses and minimum grades. Programs may also stipulate non-academic requirements for admission (e.g. Portfolio, admissions essay, interview, audition, etc.).\n\nAny changes to Toronto Metropolitan program admission requirements will be approved by Toronto Metropolitan\u2019s Senate. New requirements (i.e. those more proscriptive or stringent) must be communicated to Ontario secondary schools at least 18 months in advance of implementation.\n\n## 3. Admission of Applicants From Outside Ontario\n\nStudents presenting credentials or other prerequisites from other jurisdictions which are equivalent to those required from Ontario applicants will be considered on an individual and equal basis.\n\n## 4. Admission of Mature Applicants\n\nApplicants who do not possess the minimum admission requirements are eligible to be considered for admission if they:\n\n* are twenty-one (21) years of age as of December of the year of application;\n\n* have been away from formal full-time education for at least two years;\n\n* are Canadian citizens, landed immigrants, or are sponsored by a Canadian government agency;\n\n* are able to present tangible evidence of their ability to succeed in the Toronto Metropolitan program and;\n\n* have completed any prerequisites or the equivalent for individual program admission.\n\n## 5. Admission of Students With Prior Post-secondary Studies\n\nStudents who have completed studies at an accredited post-secondary institution may apply for admission to Toronto Metropolitan programs and, if they are offered admission to a Toronto Metropolitan program, will have their prior study considered for relevant transfer credit/advanced standing. Documentation may be required providing detailed course descriptions/outlines for courses taken elsewhere. All procedures pertinent to the request for transfer credit/advanced standing, as outlined in the Toronto Metropolitan calendar, must be followed.\n\n## 6. Readmission of Previous Toronto Metropolitan Students Following a Prolonged Absence\n\nStudents previously enrolled in a Toronto Metropolitan program and who have been absent for an extended period (over one year), or students seeking re-admission to a program following a period of suspension, may apply for readmission/reinstatement. There is no guarantee of re-admission. If the student\u2019s original time limit for program completion has passed, the student may only be readmitted to the current version of the program. This will require a full review of eligible credits and may considerably extend the time needed to complete the program. In cases where the student\u2019s original time limit for program completion has not elapsed, the student will be considered for re-admission to their original program where applicable. If admitted, students will be provided with a clear statement of remaining work required in order to graduate. Students who are re-admitted after a period of suspension will be placed on probation and will receive a probationary contract.",
+  "ontology": {
+    "domain_id": "tmu_senate",
+    "domain_name": "TMU Senate Policies (Aspect-Scoped Family Ontology v4.0)",
+    "version": "4.0.0",
+    "input_fields": [
+      {
+        "name": "actor_role",
+        "type": "enum",
+        "values": [
+          "Student",
+          "Instructor",
+          "TeachingAssistant",
+          "DepartmentChair",
+          "ProgramDirector",
+          "Dean",
+          "AcademicIntegrityOffice",
+          "SenateAppealsCommittee",
+          "DesignatedDecisionMaker",
+          "AcademicAccommodationSupport",
+          "Registrar",
+          "ViceProvostAcademic",
+          "SRCIntegrityOfficer"
+        ],
+        "default": "Student",
+        "unit": null,
+        "description": "Primary role of the initiator or affected university member"
+      },
+      {
+        "name": "designated_decision_maker",
+        "type": "enum",
+        "values": [
+          "Instructor",
+          "DepartmentChair",
+          "ProgramDirector",
+          "Dean",
+          "Registrar",
+          "SenateAppealsCommittee",
+          "Senate",
+          "ViceProvostAcademic",
+          "SRCIntegrityOfficer"
+        ],
+        "default": "Instructor",
+        "unit": null,
+        "description": "Authorized decision-maker or committee reviewing the matter"
+      },
+      {
+        "name": "program_level",
+        "type": "enum",
+        "values": [
+          "undergraduate",
+          "graduate",
+          "md",
+          "law",
+          "continuing_education"
+        ],
+        "default": "undergraduate",
+        "unit": null,
+        "description": "Student academic program level at TMU (orthogonal to enrolment_status)"
+      },
+      {
+        "name": "enrolment_status",
+        "type": "enum",
+        "values": [
+          "degree_program",
+          "undergrad_special",
+          "grad_special",
+          "non_degree",
+          "exchange",
+          "ovgs",
+          "audit",
+          "extended_probation"
+        ],
+        "default": "degree_program",
+        "unit": null,
+        "description": "Student enrolment or non-program registration status (explicitly distinguishes undergrad_special vs grad_special while keeping program_level orthogonal)"
+      },
+      {
+        "name": "policy_topic",
+        "type": "enum",
+        "values": [
+          "admissions",
+          "academic_integrity",
+          "course_management",
+          "grade_appeal",
+          "academic_standing",
+          "final_exam",
+          "accommodation",
+          "curriculum_governance",
+          "src_research",
+          "student_records",
+          "general"
+        ],
+        "default": "general",
+        "unit": null,
+        "description": "High-level TMU Senate governance topic"
+      },
+      {
+        "name": "admission_credential",
+        "type": "enum",
+        "values": [
+          "OSSD",
+          "OutsideOntario",
+          "Mature",
+          "PriorPostSecondary",
+          "Graduate",
+          "Other"
+        ],
+        "default": "OSSD",
+        "unit": null,
+        "description": "Applicant entrance credential or admission pathway"
+      },
+      {
+        "name": "admission_average_pct",
+        "type": "number",
+        "values": [],
+        "default": 75.0,
+        "unit": "%",
+        "description": "Applicant average (%)"
+      },
+      {
+        "name": "qualifying_courses_count",
+        "type": "integer",
+        "values": [],
+        "default": 6,
+        "unit": null,
+        "description": "Number of qualifying 4U/M or OAC courses"
+      },
+      {
+        "name": "violation_type",
+        "type": "enum",
+        "values": [
+          "none",
+          "Plagiarism",
+          "SelfPlagiarism",
+          "Cheating",
+          "ContractCheating",
+          "UnauthorizedAid",
+          "Impersonation",
+          "SubmissionOfFalseInformation",
+          "AssessmentWeightExcess",
+          "LateSyllabusIssuance",
+          "InsufficientEarlyFeedback",
+          "ExamConflict",
+          "DenialOfAccommodation",
+          "MissedAcademicConsiderationDeadline",
+          "SRCAuthorshipBreach",
+          "RetaliatoryFundingCut",
+          "ProceduralBreach",
+          "OutsideAllottedExamTime"
+        ],
+        "default": "none",
+        "unit": null,
+        "description": "Academic, procedural, or research breach classification"
+      },
+      {
+        "name": "requested_penalty",
+        "type": "enum",
+        "values": [
+          "None",
+          "EducationalRemedy",
+          "ZeroOnWork",
+          "CourseGradeF",
+          "DisciplinaryNotice",
+          "DisciplinarySuspension",
+          "Expulsion",
+          "RevocationOfDegree"
+        ],
+        "default": "EducationalRemedy",
+        "unit": null,
+        "description": "Requested disciplinary or academic sanction"
+      },
+      {
+        "name": "appeal_ground",
+        "type": "enum",
+        "values": [
+          "None",
+          "Prejudice",
+          "MedicalOrCompassionate",
+          "CourseManagement",
+          "ProceduralError",
+          "AcademicConsiderationDenied",
+          "Other"
+        ],
+        "default": "None",
+        "unit": null,
+        "description": "Formal ground cited in an appeal or consideration request"
+      },
+      {
+        "name": "appeal_level",
+        "type": "enum",
+        "values": [
+          "Instructor",
+          "DepartmentChair",
+          "Dean",
+          "SenateAppealsCommittee"
+        ],
+        "default": "DepartmentChair",
+        "unit": null,
+        "description": "Current escalation tier of an appeal"
+      },
+      {
+        "name": "prior_incidents_count",
+        "type": "integer",
+        "values": [],
+        "default": 0,
+        "unit": null,
+        "description": "Prior misconduct findings on record"
+      },
+      {
+        "name": "integrity_notice_business_days",
+        "type": "number",
+        "values": [],
+        "default": 3.0,
+        "unit": "business_days",
+        "description": "Elapsed business days to issue an academic or SRC integrity suspicion notice (Policy 60: <= 5)"
+      },
+      {
+        "name": "course_notice_business_days",
+        "type": "number",
+        "values": [],
+        "default": 5.0,
+        "unit": "business_days",
+        "description": "Advance notice in business days for course deadline or evaluation changes (Policy 166: >= 5)"
+      },
+      {
+        "name": "appeal_or_accommodation_business_days",
+        "type": "number",
+        "values": [],
+        "default": 7.0,
+        "unit": "business_days",
+        "description": "Elapsed business days to submit a grade/standing appeal, consideration, or accommodation request (Policy 168: <= 10; Policy 167: <= 3)"
+      },
+      {
+        "name": "advance_notice_months",
+        "type": "number",
+        "values": [],
+        "default": 18.0,
+        "unit": "months",
+        "description": "Advance notice in months before stringent admission or program changes take effect (Policies 1, 144, 163: >= 18)"
+      },
+      {
+        "name": "duration_hours",
+        "type": "number",
+        "values": [],
+        "default": 2.0,
+        "unit": "hours",
+        "description": "Evaluation/exam duration or minimum break/contact hours (Policies 2, 60, 135)"
+      },
+      {
+        "name": "response_sla_business_days",
+        "type": "number",
+        "values": [],
+        "default": 10,
+        "unit": "business_days",
+        "description": "Elapsed or allotted institutional SLA response window in business days"
+      },
+      {
+        "name": "assessment_weight_pct",
+        "type": "number",
+        "values": [],
+        "default": 35.0,
+        "unit": "%",
+        "description": "Weight of single course evaluation (%)"
+      },
+      {
+        "name": "curriculum_component_pct",
+        "type": "number",
+        "values": [],
+        "default": 25.0,
+        "unit": "%",
+        "description": "Program credit, honours, or core curriculum share percentage (Policies 2, 110, 160, 161)"
+      },
+      {
+        "name": "independent_assessments_count",
+        "type": "integer",
+        "values": [],
+        "default": 3,
+        "unit": null,
+        "description": "Count of independent graded course components"
+      },
+      {
+        "name": "course_repeat_count",
+        "type": "integer",
+        "values": [],
+        "default": 1,
+        "unit": null,
+        "description": "Total course attempts including repeats (Policies 170a-d: max 3 attempts / 2 repeats; Policy 168 \u00a711.8.2: > 3 requires Registrar approval)"
+      },
+      {
+        "name": "early_feedback_pct",
+        "type": "number",
+        "values": [],
+        "default": 25.0,
+        "unit": "%",
+        "description": "Graded feedback percentage returned before final drop deadline"
+      },
+      {
+        "name": "documentation_provided",
+        "type": "boolean",
+        "values": [],
+        "default": true,
+        "unit": null,
+        "description": "Whether supporting evidence/documentation was supplied"
+      },
+      {
+        "name": "senate_or_body_approval",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether Senate, ASC, GPC, or Dean variation approval was granted"
+      },
+      {
+        "name": "formal_process_requested",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether a formal/facilitated discussion, hearing, or deferral was requested"
+      },
+      {
+        "name": "extenuating_circumstances",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether documented medical/compassionate or extenuating circumstances apply"
+      },
+      {
+        "name": "is_research_or_ethics_sensitive",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether supervised research, group suspicion, REB ethics, or human-rights issues apply"
+      }
+    ],
+    "decision_fields": [
+      {
+        "name": "admission_or_standing_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Admission, readmission, or academic standing eligibility outcome (Policies 1, 170a-d)"
+      },
+      {
+        "name": "course_management_compliant",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether syllabus, weight caps (<=65%/50%), >=2 assessments, >=20% feedback, and 5-day notices comply (Policy 166/135)"
+      },
+      {
+        "name": "exam_or_assessment_permitted",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether proposed single assessment weighting, final exam rule, or scheduling variance is permitted"
+      },
+      {
+        "name": "course_management_note",
+        "type": "string",
+        "default": "COMPLIANT",
+        "values": [],
+        "description": "Specific Policy 135/166 assessment or exam classification"
+      },
+      {
+        "name": "integrity_misconduct_applicable",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether suspected conduct triggers Policy 60 / SRC integrity proceedings"
+      },
+      {
+        "name": "integrity_notice_timely",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether suspicion notice meets the 5-business-day SLA (Policy 60)"
+      },
+      {
+        "name": "integrity_penalty_permitted",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether requested disciplinary sanction (Suspension, Expulsion, Zero, etc.) is authorized"
+      },
+      {
+        "name": "integrity_def_hold_required",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether Registrar must place a DEF (Deferred) course-drop hold (Policy 60)"
+      },
+      {
+        "name": "appeal_or_accommodation_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether grade/standing appeal, accommodation, or consideration meets valid grounds & timelines (Policies 150, 159, 167, 168)"
+      },
+      {
+        "name": "appeal_decision_sla_days",
+        "type": "number",
+        "default": 10,
+        "values": [],
+        "description": "Appeal/consideration decision SLA in business days (14 MD Chair/Dean, 10 standard)"
+      },
+      {
+        "name": "appeal_record_hold_days",
+        "type": "number",
+        "default": 10,
+        "values": [],
+        "description": "Business days to hold academic record changes pending further appeal (10 Chair/Dean, 0 SAC)"
+      },
+      {
+        "name": "governance_procedure_compliant",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether Senate curriculum, council quorum, privacy, or SRC research ethics procedure is satisfied"
+      },
+      {
+        "name": "senate_or_board_approval_required",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether Senate, ASC, GPC, or REB approval is required before action"
+      },
+      {
+        "name": "course_drop_permitted",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Shared student action: whether dropping/withdrawing from the course is permitted (blocked by DEF hold)"
+      },
+      {
+        "name": "discussion_or_review_mode",
+        "type": "string",
+        "default": "STANDARD",
+        "values": [
+          "NONE",
+          "STANDARD",
+          "NFD",
+          "FD",
+          "FORMAL_HEARING",
+          "ETHICS_REVIEW"
+        ],
+        "description": "Procedural discussion, panel, or review track (FD vs NFD vs Hearing)"
+      },
+      {
+        "name": "escalation_level",
+        "type": "string",
+        "default": "LOCAL",
+        "values": [
+          "LOCAL",
+          "CHAIR_OR_DEAN",
+          "REGISTRAR_OR_PROVOST",
+          "SENATE_OR_SAC",
+          "HRS_OR_SRC"
+        ],
+        "description": "Required governance authority level (aggregated by highest tier)"
+      }
+    ],
+    "constants": {},
+    "source_summary": "Aspect-scoped family-level ontology spanning all 52 TMU Senate academic, integrity, course management, appeal, governance, and research policies."
+  },
+  "cnl_rules_text": [
+    "RULE R-01: IF policy_topic == 'admissions' AND admission_credential == 'OSSD' AND (qualifying_courses_count < 6 OR admission_average_pct < 70.0) THEN SET admission_or_standing_eligible = false ELSE SET admission_or_standing_eligible = true.",
+    "RULE R-02: IF policy_topic == 'admissions' AND senate_or_body_approval == false AND advance_notice_months < 18.0 THEN SET governance_procedure_compliant = false ELSE SET governance_procedure_compliant = true.",
+    "RULE R-03: IF policy_topic == 'admissions' AND advance_notice_months < 18.0 THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false."
+  ],
+  "rego_source": "# Auto-compiled by PaCER from Unified CNL (tmu_senate)\npackage pacer\n\nimport future.keywords.contains\nimport future.keywords.if\nimport future.keywords.in\n\n# ---------------------------------------------------------------------------\n# 1. Default Decision Values (from Domain Ontology)\n# ---------------------------------------------------------------------------\ndefault admission_or_standing_eligible := true\ndefault course_management_compliant := true\ndefault exam_or_assessment_permitted := true\ndefault course_management_note := \"COMPLIANT\"\ndefault integrity_misconduct_applicable := false\ndefault integrity_notice_timely := true\ndefault integrity_penalty_permitted := true\ndefault integrity_def_hold_required := false\ndefault appeal_or_accommodation_eligible := true\ndefault appeal_decision_sla_days := 10\ndefault appeal_record_hold_days := 10\ndefault governance_procedure_compliant := true\ndefault senate_or_board_approval_required := false\ndefault course_drop_permitted := true\ndefault discussion_or_review_mode := \"STANDARD\"\ndefault escalation_level := \"LOCAL\"\n\n# Boolean Disjunction Helpers\n# Helper disjunction for cond_r_01_b0\ncond_r_01_b0 if {\n    input.policy_topic == \"admissions\"\n    input.admission_credential == \"OSSD\"\n    input.qualifying_courses_count < 6\n}\ncond_r_01_b0 if {\n    input.policy_topic == \"admissions\"\n    input.admission_credential == \"OSSD\"\n    input.admission_average_pct < 70.0\n}\n\n# ---------------------------------------------------------------------------\n# 2. Compiled Policy Rules (1-to-1 with Canonical CNL)\n# ---------------------------------------------------------------------------\n# CNL R-01: RULE R-01: IF policy_topic == 'admissions' AND admission_credential == 'OSSD' AND (qualifying_courses_count < 6 OR admission_average_pct < 70.0) THEN SET admission_or_standing_eligible = false ELSE SET admission_or_standing_eligible = true.\nadmission_or_standing_eligible := false if {\n    cond_r_01_b0\n} else := true\n\n# CNL R-02: RULE R-02: IF policy_topic == 'admissions' AND senate_or_body_approval == false AND advance_notice_months < 18.0 THEN SET governance_procedure_compliant = false ELSE SET governance_procedure_compliant = true.\ngovernance_procedure_compliant := false if {\n    input.policy_topic == \"admissions\"\n    input.senate_or_body_approval == false\n    input.advance_notice_months < 18.0\n} else := true\n\n# CNL R-03: RULE R-03: IF policy_topic == 'admissions' AND advance_notice_months < 18.0 THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.\nsenate_or_board_approval_required := true if {\n    input.policy_topic == \"admissions\"\n    input.advance_notice_months < 18.0\n} else := false\n\n# ---------------------------------------------------------------------------\n# 3. Rule Firing Trace & Composite Decision Output\n# ---------------------------------------------------------------------------\nfired_rules contains \"R-01\" if {\n    cond_r_01_b0\n}\nfired_rules contains \"R-02\" if {\n    input.policy_topic == \"admissions\"\n    input.senate_or_body_approval == false\n    input.advance_notice_months < 18.0\n}\nfired_rules contains \"R-03\" if {\n    input.policy_topic == \"admissions\"\n    input.advance_notice_months < 18.0\n}\ndecision := {\n    \"admission_or_standing_eligible\": admission_or_standing_eligible,\n    \"course_management_compliant\": course_management_compliant,\n    \"exam_or_assessment_permitted\": exam_or_assessment_permitted,\n    \"course_management_note\": course_management_note,\n    \"integrity_misconduct_applicable\": integrity_misconduct_applicable,\n    \"integrity_notice_timely\": integrity_notice_timely,\n    \"integrity_penalty_permitted\": integrity_penalty_permitted,\n    \"integrity_def_hold_required\": integrity_def_hold_required,\n    \"appeal_or_accommodation_eligible\": appeal_or_accommodation_eligible,\n    \"appeal_decision_sla_days\": appeal_decision_sla_days,\n    \"appeal_record_hold_days\": appeal_record_hold_days,\n    \"governance_procedure_compliant\": governance_procedure_compliant,\n    \"senate_or_board_approval_required\": senate_or_board_approval_required,\n    \"course_drop_permitted\": course_drop_permitted,\n    \"discussion_or_review_mode\": discussion_or_review_mode,\n    \"escalation_level\": escalation_level\n}\n\nresult := {\n    \"decision\": decision,\n    \"fired_rules\": fired_rules,\n    \"status\": \"VERIFIED_BY_PACER_OPA\",\n}\n",
+  "test_source": "package pacer_test\n\nimport data.pacer\n\ntest_default_result_evaluates if {\n    res := pacer.result with input as {}\n    res.status == \"VERIFIED_BY_PACER_OPA\"\n}\n\ntest_r_01_0 if {\n    got := pacer.admission_or_standing_eligible with input as {\"actor_role\": \"Student\", \"designated_decision_maker\": \"Instructor\", \"program_level\": \"undergraduate\", \"policy_topic\": \"admissions\", \"admission_credential\": \"OSSD\", \"admission_average_pct\": 75.0, \"qualifying_courses_count\": 5, \"violation_type\": \"none\", \"requested_penalty\": \"EducationalRemedy\", \"appeal_ground\": \"None\", \"appeal_level\": \"DepartmentChair\", \"prior_incidents_count\": 0, \"integrity_notice_business_days\": 3.0, \"course_notice_business_days\": 5.0, \"appeal_or_accommodation_business_days\": 7.0, \"advance_notice_months\": 18.0, \"duration_hours\": 2.0, \"response_sla_business_days\": 10, \"assessment_weight_pct\": 35.0, \"curriculum_component_pct\": 25.0, \"independent_assessments_count\": 3, \"early_feedback_pct\": 25.0, \"documentation_provided\": true, \"senate_or_body_approval\": false, \"formal_process_requested\": false, \"extenuating_circumstances\": false, \"is_research_or_ethics_sensitive\": false}\n    got == false\n}\n\ntest_r_02_1 if {\n    got := pacer.governance_procedure_compliant with input as {\"actor_role\": \"Student\", \"designated_decision_maker\": \"Instructor\", \"program_level\": \"undergraduate\", \"policy_topic\": \"admissions\", \"admission_credential\": \"OSSD\", \"admission_average_pct\": 75.0, \"qualifying_courses_count\": 6, \"violation_type\": \"none\", \"requested_penalty\": \"EducationalRemedy\", \"appeal_ground\": \"None\", \"appeal_level\": \"DepartmentChair\", \"prior_incidents_count\": 0, \"integrity_notice_business_days\": 3.0, \"course_notice_business_days\": 5.0, \"appeal_or_accommodation_business_days\": 7.0, \"advance_notice_months\": 17.0, \"duration_hours\": 2.0, \"response_sla_business_days\": 10, \"assessment_weight_pct\": 35.0, \"curriculum_component_pct\": 25.0, \"independent_assessments_count\": 3, \"early_feedback_pct\": 25.0, \"documentation_provided\": true, \"senate_or_body_approval\": false, \"formal_process_requested\": false, \"extenuating_circumstances\": false, \"is_research_or_ethics_sensitive\": false}\n    got == false\n}\n\ntest_r_03_2 if {\n    got := pacer.senate_or_board_approval_required with input as {\"actor_role\": \"Student\", \"designated_decision_maker\": \"Instructor\", \"program_level\": \"undergraduate\", \"policy_topic\": \"admissions\", \"admission_credential\": \"OSSD\", \"admission_average_pct\": 75.0, \"qualifying_courses_count\": 6, \"violation_type\": \"none\", \"requested_penalty\": \"EducationalRemedy\", \"appeal_ground\": \"None\", \"appeal_level\": \"DepartmentChair\", \"prior_incidents_count\": 0, \"integrity_notice_business_days\": 3.0, \"course_notice_business_days\": 5.0, \"appeal_or_accommodation_business_days\": 7.0, \"advance_notice_months\": 17.0, \"duration_hours\": 2.0, \"response_sla_business_days\": 10, \"assessment_weight_pct\": 35.0, \"curriculum_component_pct\": 25.0, \"independent_assessments_count\": 3, \"early_feedback_pct\": 25.0, \"documentation_provided\": true, \"senate_or_body_approval\": false, \"formal_process_requested\": false, \"extenuating_circumstances\": false, \"is_research_or_ethics_sensitive\": false}\n    got == true\n}\n",
+  "roundtrip": {
+    "passed": true,
+    "opa_check_ok": true,
+    "opa_check_error": "",
+    "opa_test_ok": true,
+    "opa_tests_passed": 4,
+    "opa_tests_total": 4,
+    "opa_test_output": "/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpfds8vu4a/policy_test.rego:15:\ndata.pacer_test.test_r_02_1: PASS (331.875\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpfds8vu4a/policy_test.rego:10:\ndata.pacer_test.test_r_01_0: PASS (391.458\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpfds8vu4a/policy_test.rego:20:\ndata.pacer_test.test_r_03_2: PASS (456.625\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpfds8vu4a/policy_test.rego:5:\ndata.pacer_test.test_default_result_evaluates: PASS (1.021459ms)\n--------------------------------------------------------------------------------\nPASS: 4/4",
+    "ast_parity_pct": 100.0,
+    "matched_rules": 3,
+    "total_rules": 3,
+    "rule_comparisons": [
+      {
+        "rule_id": "R-01",
+        "target": "admission_or_standing_eligible",
+        "original_cnl": "RULE R-01: IF policy_topic == 'admissions' AND admission_credential == 'OSSD' AND (qualifying_courses_count < 6 OR admission_average_pct < 70.0) THEN SET admission_or_standing_eligible = false ELSE SET admission_or_standing_eligible = true.",
+        "decompiled_cnl": "RULE R-01: IF (policy_topic == 'admissions' AND admission_credential == 'OSSD' AND qualifying_courses_count < 6) OR (policy_topic == 'admissions' AND admission_credential == 'OSSD' AND admission_average_pct < 70.0) THEN SET admission_or_standing_eligible = false ELSE SET admission_or_standing_eligible = true.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      },
+      {
+        "rule_id": "R-02",
+        "target": "governance_procedure_compliant",
+        "original_cnl": "RULE R-02: IF policy_topic == 'admissions' AND senate_or_body_approval == false AND advance_notice_months < 18.0 THEN SET governance_procedure_compliant = false ELSE SET governance_procedure_compliant = true.",
+        "decompiled_cnl": "RULE R-02: IF policy_topic == 'admissions' AND senate_or_body_approval == false AND advance_notice_months < 18.0 THEN SET governance_procedure_compliant = false ELSE SET governance_procedure_compliant = true.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      },
+      {
+        "rule_id": "R-03",
+        "target": "senate_or_board_approval_required",
+        "original_cnl": "RULE R-03: IF policy_topic == 'admissions' AND advance_notice_months < 18.0 THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.",
+        "decompiled_cnl": "RULE R-03: IF policy_topic == 'admissions' AND advance_notice_months < 18.0 THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      }
+    ],
+    "decompiled_cnl_lines": [
+      "RULE R-01: IF (policy_topic == 'admissions' AND admission_credential == 'OSSD' AND qualifying_courses_count < 6) OR (policy_topic == 'admissions' AND admission_credential == 'OSSD' AND admission_average_pct < 70.0) THEN SET admission_or_standing_eligible = false ELSE SET admission_or_standing_eligible = true.",
+      "RULE R-02: IF policy_topic == 'admissions' AND senate_or_body_approval == false AND advance_notice_months < 18.0 THEN SET governance_procedure_compliant = false ELSE SET governance_procedure_compliant = true.",
+      "RULE R-03: IF policy_topic == 'admissions' AND advance_notice_months < 18.0 THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false."
+    ],
+    "discrepancies": []
+  },
+  "reflection_attempts": 1,
+  "llm_tokens": {
+    "prompt": 4718,
+    "completion": 179
+  },
+  "total_ms": 4211.69,
+  "model_used": "gpt-5.4",
+  "mode": "llm"
+}

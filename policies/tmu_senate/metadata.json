@@ -1,0 +1,522 @@
+{
+  "policy_1": {
+    "policy_number": "1",
+    "title": "Admission to Undergraduate Programs",
+    "category": "Admissions & Student Records",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/admission-to-undergraduate-programs-policy-1.html",
+    "raw_file": "policies/raw/policy_1.html",
+    "text_file": "policies/text/policy_1.md",
+    "char_count": 4752,
+    "section_count": 8
+  },
+  "policy_2": {
+    "policy_number": "2",
+    "title": "Undergraduate Curriculum Structure",
+    "category": "Curriculum & Quality Assurance",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/undergraduate-curriculum-structure-policy-2.html",
+    "raw_file": "policies/raw/policy_2.html",
+    "text_file": "policies/text/policy_2.md",
+    "char_count": 59216,
+    "section_count": 68
+  },
+  "policy_21": {
+    "policy_number": "21",
+    "title": "Academic Jurisdiction",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/academic-jurisdiction-policy-21.html",
+    "raw_file": "policies/raw/policy_21.html",
+    "text_file": "policies/text/policy_21.md",
+    "char_count": 2343,
+    "section_count": 1
+  },
+  "policy_45": {
+    "policy_number": "45",
+    "title": "Governance Councils",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/governance-councils-policy-45.html",
+    "raw_file": "policies/raw/policy_45.html",
+    "text_file": "policies/text/policy_45.md",
+    "char_count": 65413,
+    "section_count": 76
+  },
+  "policy_48": {
+    "policy_number": "48",
+    "title": "Undergraduate and Lincoln Alexander School of Law Academic Term",
+    "category": "Curriculum & Quality Assurance",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/undergraduate-and-lincoln-alexander-school-of-law-academic-term-policy-48/",
+    "raw_file": "policies/raw/policy_48.html",
+    "text_file": "policies/text/policy_48.md",
+    "char_count": 1702,
+    "section_count": 1
+  },
+  "policy_48b": {
+    "policy_number": "48b",
+    "title": "Doctor of Medicine (MD) Program Phases and Years of Study",
+    "category": "Curriculum & Quality Assurance",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/policy_48b/",
+    "raw_file": "policies/raw/policy_48b.html",
+    "text_file": "policies/text/policy_48b.md",
+    "char_count": 2695,
+    "section_count": 9
+  },
+  "policy_51": {
+    "policy_number": "51",
+    "title": "Ethical Conduct for Research Involving Human Participants",
+    "category": "Research Ethics & SRC",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/ethical-conduct-for-research-involving-human-participants-policy-51.html",
+    "raw_file": "policies/raw/policy_51.html",
+    "text_file": "policies/text/policy_51.md",
+    "char_count": 19443,
+    "section_count": 12
+  },
+  "policy_52": {
+    "policy_number": "52",
+    "title": "Ethics Review of Research Involving Animals",
+    "category": "Research Ethics & SRC",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/ethics-review-of-research-involving-animals-policy-52.html",
+    "raw_file": "policies/raw/policy_52.html",
+    "text_file": "policies/text/policy_52.md",
+    "char_count": 8739,
+    "section_count": 11
+  },
+  "policy_56": {
+    "policy_number": "56",
+    "title": "Publication of (SRC) Results",
+    "category": "Research Ethics & SRC",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/publication-of-src-results-policy-56.html",
+    "raw_file": "policies/raw/policy_56.html",
+    "text_file": "policies/text/policy_56.md",
+    "char_count": 4455,
+    "section_count": 7
+  },
+  "policy_58": {
+    "policy_number": "58",
+    "title": "Use of Biohazardous Materials in Research and Teaching",
+    "category": "Research Ethics & SRC",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/use-of-biohazardous-and-infectious-materials-in-research-and-teaching-policy-58.html",
+    "raw_file": "policies/raw/policy_58.html",
+    "text_file": "policies/text/policy_58.md",
+    "char_count": 6060,
+    "section_count": 9
+  },
+  "policy_60": {
+    "policy_number": "60",
+    "title": "Academic Integrity, Procedures",
+    "category": "Academic Integrity & Conduct",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/academic-integrity-policy-60.html",
+    "raw_file": "policies/raw/policy_60.html",
+    "text_file": "policies/text/policy_60.md",
+    "char_count": 52410,
+    "section_count": 79
+  },
+  "policy_61": {
+    "policy_number": "61",
+    "title": "Student Code of Non-academic Conduct",
+    "category": "Academic Integrity & Conduct",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/student-code-of-non-academic-conduct-policy-61.html",
+    "raw_file": "policies/raw/policy_61.html",
+    "text_file": "policies/text/policy_61.md",
+    "char_count": 73506,
+    "section_count": 92
+  },
+  "policy_76": {
+    "policy_number": "76",
+    "title": "Development and Review of Continuing Education Offerings",
+    "category": "Curriculum & Quality Assurance",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/development-and-review-of-continuing-education-offerings-policy-76.html",
+    "raw_file": "policies/raw/policy_76.html",
+    "text_file": "policies/text/policy_76.md",
+    "char_count": 19131,
+    "section_count": 23
+  },
+  "policy_86": {
+    "policy_number": "86",
+    "title": "Policy & Procedures for Verification of Faculty Credentials Published in the Toronto Metropolitan Calendar",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/policies-and-procedures-for-verification-of-faculty-credentials-published-in-the-toronto-metropolitan-university-calendar-policy-86.html",
+    "raw_file": "policies/raw/policy_86.html",
+    "text_file": "policies/text/policy_86.md",
+    "char_count": 23576,
+    "section_count": 16
+  },
+  "policy_95": {
+    "policy_number": "95",
+    "title": "International Institutional Partnerships and Collaborative Activities",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/the-development-and-approval-of-international-partnerships-and-international-and-national-mobility-programs-policy-95/",
+    "raw_file": "policies/raw/policy_95.html",
+    "text_file": "policies/text/policy_95.md",
+    "char_count": 15362,
+    "section_count": 16
+  },
+  "policy_103": {
+    "policy_number": "103",
+    "title": "Mission and Aims of Toronto Metropolitan University",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/mission-and-aims-of-toronto-metropolitan-university-policy-103.html",
+    "raw_file": "policies/raw/policy_103.html",
+    "text_file": "policies/text/policy_103.md",
+    "char_count": 3891,
+    "section_count": 3
+  },
+  "policy_110": {
+    "policy_number": "110",
+    "title": "IQAP Policy - Institutional Quality Assurance Process",
+    "category": "Curriculum & Quality Assurance",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/institutional-quality-assurance-process-policy-110.html",
+    "raw_file": "policies/raw/policy_110.html",
+    "text_file": "policies/text/policy_110.md",
+    "char_count": 45062,
+    "section_count": 29
+  },
+  "policy_112": {
+    "policy_number": "112",
+    "title": "IQAP Policy - Development of New Graduate and Undergraduate Programs",
+    "category": "Curriculum & Quality Assurance",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/development-of-new-graduate-and-undergraduate-programs-policy-112.html",
+    "raw_file": "policies/raw/policy_112.html",
+    "text_file": "policies/text/policy_112.md",
+    "char_count": 52154,
+    "section_count": 78
+  },
+  "policy_118": {
+    "policy_number": "118",
+    "title": "Scholarly Research and Creative Activity (SRC) Integrity Policy,",
+    "category": "Research Ethics & SRC",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/scholarly-research-and-creative-activity-integrity-policy-policy-118.html",
+    "raw_file": "policies/raw/policy_118.html",
+    "text_file": "policies/text/policy_118.md",
+    "char_count": 38138,
+    "section_count": 22
+  },
+  "policy_118_foreign": {
+    "policy_number": "118-foreign",
+    "title": "Foreign Institution Statement",
+    "category": "University Senate Policies",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/foreign-institution-statement-policy-118/",
+    "raw_file": "policies/raw/policy_118_foreign.html",
+    "text_file": "policies/text/policy_118_foreign.md",
+    "char_count": 43,
+    "section_count": 1
+  },
+  "policy_126": {
+    "policy_number": "126",
+    "title": "IQAP Policy - Periodic Program Review of Graduate and Undergraduate",
+    "category": "Curriculum & Quality Assurance",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/periodic-program-review-of-graduate-and-undergraduate-programs-policy-126.html",
+    "raw_file": "policies/raw/policy_126.html",
+    "text_file": "policies/text/policy_126.md",
+    "char_count": 53703,
+    "section_count": 67
+  },
+  "policy_127": {
+    "policy_number": "127",
+    "title": "IQAP Policy - Curriculum Modifications: Graduate and Undergraduate Programs",
+    "category": "Curriculum & Quality Assurance",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/curriculum-modifications-graduate-and-undergraduate-programs-policy-127.html",
+    "raw_file": "policies/raw/policy_127.html",
+    "text_file": "policies/text/policy_127.md",
+    "char_count": 38388,
+    "section_count": 53
+  },
+  "policy_135": {
+    "policy_number": "135",
+    "title": "Final Examinations",
+    "category": "Course Management & Exams",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/final-examinations-policy-135.html",
+    "raw_file": "policies/raw/policy_135.html",
+    "text_file": "policies/text/policy_135.md",
+    "char_count": 30094,
+    "section_count": 31
+  },
+  "policy_139": {
+    "policy_number": "139",
+    "title": "Funding of Graduate Students and Guidelines",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/funding-of-graduate-students-policy-139.html",
+    "raw_file": "policies/raw/policy_139.html",
+    "text_file": "policies/text/policy_139.md",
+    "char_count": 4184,
+    "section_count": 3
+  },
+  "policy_143": {
+    "policy_number": "143",
+    "title": "Policy on the Indirect Costs Associated with Scholarly, Research and Creative (SRC) Funding",
+    "category": "Research Ethics & SRC",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/policy-on-the-indirect-costs-associated-with-scholarly-research-and-creative-src-funding-policy-143.html",
+    "raw_file": "policies/raw/policy_143.html",
+    "text_file": "policies/text/policy_143.md",
+    "char_count": 9377,
+    "section_count": 11
+  },
+  "policy_144": {
+    "policy_number": "144",
+    "title": "Policy on Research Centres",
+    "category": "Research Ethics & SRC",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/research-centres-policy-144.html",
+    "raw_file": "policies/raw/policy_144.html",
+    "text_file": "policies/text/policy_144.md",
+    "char_count": 20362,
+    "section_count": 14
+  },
+  "policy_150": {
+    "policy_number": "150",
+    "title": "Accommodation of Student Religious, Indigenous and Spiritual Observance",
+    "category": "Accommodations & Consideration",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/accommodation-of-student-religious-aboriginal-and-spiritual-observance-policy-150.html",
+    "raw_file": "policies/raw/policy_150.html",
+    "text_file": "policies/text/policy_150.md",
+    "char_count": 4710,
+    "section_count": 4
+  },
+  "policy_154": {
+    "policy_number": "154",
+    "title": "Signing of Research Applications and Agreements in Support of Research and Quick Reference Guide",
+    "category": "Research Ethics & SRC",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/signing-of-applications-and-agreements-in-support-of-scholarly-research-and-creative-activity-policy-154.html",
+    "raw_file": "policies/raw/policy_154.html",
+    "text_file": "policies/text/policy_154.md",
+    "char_count": 5825,
+    "section_count": 8
+  },
+  "policy_157": {
+    "policy_number": "157",
+    "title": "Establishment and Use of Toronto Metropolitan E-mail Accounts for Official University Communication",
+    "category": "Admissions & Student Records",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/establishment-and-use-of-toronto-metropolitan-student-e-mail-accounts-for-official-university-communication-policy-157.html",
+    "raw_file": "policies/raw/policy_157.html",
+    "text_file": "policies/text/policy_157.md",
+    "char_count": 3952,
+    "section_count": 3
+  },
+  "policy_158": {
+    "policy_number": "158",
+    "title": "Program Advisory Councils",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/program-advisory-councils-policy-158.html",
+    "raw_file": "policies/raw/policy_158.html",
+    "text_file": "policies/text/policy_158.md",
+    "char_count": 8588,
+    "section_count": 27
+  },
+  "policy_159": {
+    "policy_number": "159",
+    "title": "Academic Accommodation of Students with Disabilities",
+    "category": "Accommodations & Consideration",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/academic-accommodation-of-students-with-disabilities-policy-159.html",
+    "raw_file": "policies/raw/policy_159.html",
+    "text_file": "policies/text/policy_159.md",
+    "char_count": 48819,
+    "section_count": 25
+  },
+  "policy_160": {
+    "policy_number": "160",
+    "title": "Approval and Presentation of Posthumous Degrees, Certificates and Diplomas",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/approval-and-presentation-of-posthumous-degrees-certificates-and-diplomas-policy-160.html",
+    "raw_file": "policies/raw/policy_160.html",
+    "text_file": "policies/text/policy_160.md",
+    "char_count": 7630,
+    "section_count": 8
+  },
+  "policy_161": {
+    "policy_number": "161",
+    "title": "Student Awards Policy",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/student-awards-policy-161.html",
+    "raw_file": "policies/raw/policy_161.html",
+    "text_file": "policies/text/policy_161.md",
+    "char_count": 15299,
+    "section_count": 12
+  },
+  "policy_162": {
+    "policy_number": "162",
+    "title": "Grade Reassessment and Grade Recalculation Policy",
+    "category": "Grading & Appeals",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/grade-reassessment-and-grade-recalculation-policy-162.html",
+    "raw_file": "policies/raw/policy_162.html",
+    "text_file": "policies/text/policy_162.md",
+    "char_count": 25615,
+    "section_count": 32
+  },
+  "policy_162_b": {
+    "policy_number": "162-b",
+    "title": "Grade Reassessment and Grade Recalculation in the Doctor of Medicine (MD) Program",
+    "category": "Grading & Appeals",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/policy_162_b_doctor_of_medicine/",
+    "raw_file": "policies/raw/policy_162_b.html",
+    "text_file": "policies/text/policy_162_b.md",
+    "char_count": 27782,
+    "section_count": 34
+  },
+  "policy_163": {
+    "policy_number": "163",
+    "title": "Graduate Admissions Policy",
+    "category": "Admissions & Student Records",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/graduate-admissions-policy-163.html",
+    "raw_file": "policies/raw/policy_163.html",
+    "text_file": "policies/text/policy_163.md",
+    "char_count": 10807,
+    "section_count": 14
+  },
+  "policy_166": {
+    "policy_number": "166",
+    "title": "Course Management Policy",
+    "category": "Course Management & Exams",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/course-management-policy-166.html",
+    "raw_file": "policies/raw/policy_166.html",
+    "text_file": "policies/text/policy_166.md",
+    "char_count": 36811,
+    "section_count": 40
+  },
+  "policy_167": {
+    "policy_number": "167",
+    "title": "Academic Consideration",
+    "category": "Accommodations & Consideration",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/academic-consideration-policy-167.html",
+    "raw_file": "policies/raw/policy_167.html",
+    "text_file": "policies/text/policy_167.md",
+    "char_count": 21996,
+    "section_count": 16
+  },
+  "policy_168": {
+    "policy_number": "168",
+    "title": "Grade and Standing Appeals Policy and Procedures",
+    "category": "Grading & Appeals",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/grade-and-standing-appeals-policy-168.html",
+    "raw_file": "policies/raw/policy_168.html",
+    "text_file": "policies/text/policy_168.md",
+    "char_count": 68172,
+    "section_count": 51
+  },
+  "policy_169": {
+    "policy_number": "169",
+    "title": "Experiential Learning",
+    "category": "Curriculum & Quality Assurance",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/experiential-learning-policy-169.html",
+    "raw_file": "policies/raw/policy_169.html",
+    "text_file": "policies/text/policy_169.md",
+    "char_count": 15749,
+    "section_count": 10
+  },
+  "policy_170_a": {
+    "policy_number": "170-a",
+    "title": "Undergraduate Course Grading, Academic Program Standing and Eligibility to Graduate (Formerly Policy 46)",
+    "category": "Grading & Appeals",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/undergraduate-course-grading-academic-program-standing-and-eligibility-to-graduate-policy-170-a.html",
+    "raw_file": "policies/raw/policy_170_a.html",
+    "text_file": "policies/text/policy_170_a.md",
+    "char_count": 73843,
+    "section_count": 36
+  },
+  "policy_170_b": {
+    "policy_number": "170-b",
+    "title": "Graduate Status, Enrolment and Evaluation Policy and Procedures (Formerly Policy 164)",
+    "category": "Grading & Appeals",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/graduate-status-enrolment-and-evaluation-policy-170-b.html",
+    "raw_file": "policies/raw/policy_170_b.html",
+    "text_file": "policies/text/policy_170_b.md",
+    "char_count": 64357,
+    "section_count": 47
+  },
+  "policy_170_c": {
+    "policy_number": "170-c",
+    "title": "Lincoln Alexander School of Law - Grading, Promotion & Academic Standing",
+    "category": "Grading & Appeals",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/lincoln-alexander-school-of-law-grading-promotion-and-academic-standing-policy-170-c.html",
+    "raw_file": "policies/raw/policy_170_c.html",
+    "text_file": "policies/text/policy_170_c.md",
+    "char_count": 49922,
+    "section_count": 58
+  },
+  "policy_170_d": {
+    "policy_number": "170-d",
+    "title": "Grading, Progression and Academic Standing in the Doctor of Medicine (MD) Program",
+    "category": "Grading & Appeals",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/grading-progression-academic-standing-doctor-of-medicine-policy-170-d/",
+    "raw_file": "policies/raw/policy_170_d.html",
+    "text_file": "policies/text/policy_170_d.md",
+    "char_count": 55029,
+    "section_count": 77
+  },
+  "policy_171": {
+    "policy_number": "171",
+    "title": "Scholarly Research and Creative Activity (SRC) Intellectual Property",
+    "category": "Research Ethics & SRC",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/scholarly-research-and-creative-activity-intellectual-property-policy-171.html",
+    "raw_file": "policies/raw/policy_171.html",
+    "text_file": "policies/text/policy_171.md",
+    "char_count": 37324,
+    "section_count": 67
+  },
+  "policy_172": {
+    "policy_number": "172",
+    "title": "Student Names",
+    "category": "Admissions & Student Records",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/student-names-policy-172.html",
+    "raw_file": "policies/raw/policy_172.html",
+    "text_file": "policies/text/policy_172.md",
+    "char_count": 18137,
+    "section_count": 14
+  },
+  "policy_173": {
+    "policy_number": "173",
+    "title": "Policy on the Funding of SRC-Focused Academic Chairs",
+    "category": "Research Ethics & SRC",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/policy-on-the-funding-of-src-focused-academic-chairs-policy-173.html",
+    "raw_file": "policies/raw/policy_173.html",
+    "text_file": "policies/text/policy_173.md",
+    "char_count": 20300,
+    "section_count": 36
+  },
+  "senate_policy_framework": {
+    "policy_number": "framework",
+    "title": "Senate Policy Framework",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/senate-policy-framework.html",
+    "raw_file": "policies/raw/senate_policy_framework.html",
+    "text_file": "policies/text/senate_policy_framework.md",
+    "char_count": 20378,
+    "section_count": 30
+  },
+  "policy_174": {
+    "policy_number": "174",
+    "title": "Attendance and Absence for Students in the Doctor of Medicine (MD) Program",
+    "category": "Accommodations & Consideration",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/attendance-absence-students-doctor-of-medicine-policy-174/",
+    "raw_file": "policies/raw/policy_174.html",
+    "text_file": "policies/text/policy_174.md",
+    "char_count": 32828,
+    "section_count": 53
+  },
+  "policy_175": {
+    "policy_number": "175",
+    "title": "Standards of Professional Conduct for Students in the Doctor of Medicine (MD) Program",
+    "category": "Academic Integrity & Conduct",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/standards-of-professional-conduct-for-students-in-the-doctor-of-medicine-program-policy-175/",
+    "raw_file": "policies/raw/policy_175.html",
+    "text_file": "policies/text/policy_175.md",
+    "char_count": 29589,
+    "section_count": 34
+  },
+  "policy_176": {
+    "policy_number": "176",
+    "title": "Non-Degree Credit Programs",
+    "category": "Curriculum & Quality Assurance",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/policy_176_non-degree_credit.html",
+    "raw_file": "policies/raw/policy_176.html",
+    "text_file": "policies/text/policy_176.md",
+    "char_count": 7568,
+    "section_count": 21
+  },
+  "policy_177": {
+    "policy_number": "177",
+    "title": "Honorary Doctorate Policy",
+    "category": "Governance & Framework",
+    "url": "https://www.torontomu.ca/content/ryerson/senate/policies/policy_177_honorary_doctorate_policy.html",
+    "raw_file": "policies/raw/policy_177.html",
+    "text_file": "policies/text/policy_177.md",
+    "char_count": 8062,
+    "section_count": 18
+  }
+}

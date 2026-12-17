@@ -1,0 +1,2069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaCER — Policy as Code Engine with Rego</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --panel: #111827;
+      --panel-2: #172033;
+      --border: #263248;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --err: #ef4444;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: var(--sans); background: var(--bg); color: var(--text);
+      line-height: 1.45;
+    }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 24px; border-bottom: 1px solid var(--border); background: #0f172a;
+      position: sticky; top: 0; z-index: 20; gap: 16px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #07101e; font-weight: 800; padding: 6px 11px; border-radius: 8px;
+      letter-spacing: 0.5px; font-size: 15px;
+    }
+    .subtitle { font-size: 13px; color: var(--muted); }
+    .tabs { display: flex; gap: 8px; }
+    .tab-btn {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px;
+    }
+    .tab-btn.active { background: var(--accent); color: #07101e; border-color: var(--accent); }
+    .status-row { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); }
+    .pill {
+      display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px;
+      border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid var(--border);
+      background: var(--panel-2);
+    }
+    .pill.ok { color: #86efac; border-color: #166534; background: #052e16; }
+    .pill.err { color: #fca5a5; border-color: #991b1b; background: #450a0a; }
+    .pill.warn { color: #fde68a; border-color: #92400e; background: #451a03; }
+    main { max-width: 1440px; margin: 0 auto; padding: 18px 22px 48px; }
+    .hidden { display: none !important; }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      margin-bottom: 16px; padding: 12px 14px; background: var(--panel);
+      border: 1px solid var(--border); border-radius: 10px;
+    }
+    select, input[type="text"], input[type="password"] {
+      background: #0b1222; color: var(--text); border: 1px solid var(--border);
+      padding: 8px 10px; border-radius: 7px; font-size: 13px;
+    }
+    button.btn {
+      background: var(--accent); color: #07101e; border: none; padding: 8px 14px;
+      border-radius: 7px; font-weight: 700; font-size: 13px; cursor: pointer;
+    }
+    button.btn.secondary {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+    }
+    button.btn:disabled { opacity: 0.55; cursor: wait; }
+    .stepper {
+      display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px;
+    }
+    .step-chip {
+      flex: 1; min-width: 150px; background: var(--panel); border: 1px solid var(--border);
+      padding: 9px 12px; border-radius: 8px; font-size: 12px;
+    }
+    .step-chip strong { display: block; color: var(--accent); font-size: 12px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 980px) { .grid-2 { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .card-hdr { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .card-hdr h3 { margin: 0; font-size: 15px; }
+    textarea, pre.code-box {
+      width: 100%; background: #080d1a; color: #dbeafe; border: 1px solid var(--border);
+      border-radius: 8px; padding: 11px; font-family: var(--mono); font-size: 12px;
+      line-height: 1.5; resize: vertical; margin: 0; overflow-x: auto;
+    }
+    textarea { min-height: 210px; }
+    pre.code-box { max-height: 360px; overflow-y: auto; white-space: pre-wrap; }
+    .subtabs { display: flex; gap: 6px; }
+    .subtab {
+      background: #0b1222; color: var(--muted); border: 1px solid var(--border);
+      padding: 5px 10px; border-radius: 6px; font-size: 12px; cursor: pointer; font-weight: 600;
+    }
+    .subtab.active { color: var(--text); border-color: var(--accent); background: var(--panel-2); }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td {
+      border-bottom: 1px solid var(--border); padding: 8px 9px; text-align: left; vertical-align: top;
+    }
+    th { color: var(--muted); font-weight: 700; font-size: 11px; text-transform: uppercase; }
+    code.inline { font-family: var(--mono); font-size: 11.5px; color: #bae6fd; }
+    .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+    .sample-chip {
+      font-size: 11.5px; background: var(--panel-2); color: #cbd5e1; border: 1px solid var(--border);
+      padding: 5px 9px; border-radius: 999px; cursor: pointer; text-align: left;
+    }
+    .sample-chip:hover { border-color: var(--accent); color: #fff; }
+    .kv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 8px; }
+    .kv-item {
+      background: #0b1222; border: 1px solid var(--border); border-radius: 7px; padding: 8px 10px;
+    }
+    .kv-k { font-size: 11px; color: var(--muted); }
+    .kv-v { font-family: var(--mono); font-size: 13px; color: #f8fafc; font-weight: 700; word-break: break-word; }
+    .err-banner {
+      background: #450a0a; border: 1px solid #991b1b; color: #fecaca;
+      padding: 10px 12px; border-radius: 8px; font-size: 13px; margin-bottom: 12px;
+    }
+    tr.policy-rollup-row td { background: rgba(15, 23, 42, 0.78); border-top: 1px solid #334155; }
+    tr.rule-sub-row td { background: rgba(8, 13, 26, 0.45); font-size: 11.5px; border-bottom: 1px solid rgba(30, 41, 59, 0.7); }
+    .rule-indent { padding-left: 14px; border-left: 2px solid #334155; display: flex; align-items: center; gap: 6px; }
+    .pill.sm { font-size: 10px; padding: 2px 7px; }
+    .rule-cond { font-family: var(--mono); font-size: 11px; color: #cbd5e1; white-space: pre-wrap; word-break: break-word; line-height: 1.45; }
+    .grid-graph { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; align-items: start; }
+    @media (max-width: 1080px) { .grid-graph { grid-template-columns: 1fr; } }
+    .graph-canvas-wrap {
+      position: relative; background: #080d1a; border: 1px solid var(--border);
+      border-radius: 8px; height: 630px; overflow: hidden; cursor: grab; user-select: none;
+    }
+    .graph-canvas-wrap.dragging { cursor: grabbing; }
+    .graph-canvas-wrap svg { width: 100%; height: 100%; display: block; }
+    .graph-legend { display: flex; flex-wrap: wrap; gap: 10px; font-size: 11.5px; color: var(--muted); align-items: center; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 4px; }
+    .legend-line { width: 18px; height: 2px; display: inline-block; vertical-align: middle; margin-right: 4px; }
+    .graph-stat-list { display: flex; flex-direction: column; gap: 6px; max-height: 220px; overflow-y: auto; }
+    .graph-item-btn {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      background: #0b1222; border: 1px solid var(--border); color: var(--text);
+      padding: 6px 9px; border-radius: 7px; font-size: 12px; cursor: pointer; text-align: left;
+    }
+    .graph-item-btn:hover { border-color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="logo">PaCER</span>
+      <div>
+        <div style="font-weight:700; font-size:15px;">Policy as Code Engine with Rego</div>
+        <div class="subtitle">Prose &rarr; Ontology &rarr; Unified CNL &rarr; OPA Rego &rarr; AST Round-Trip &rarr; NL Execution</div>
+      </div>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" id="btn-tab-inspect" onclick="switchTab('inspect')">1. Compiler &amp; Round-Trip Inspector</button>
+      <button class="tab-btn" id="btn-tab-nl" onclick="switchTab('nl')">2. Natural Language &rarr; Rego Console</button>
+      <button class="tab-btn" id="btn-tab-multi" onclick="switchTab('multi')">3. Cross-Policy / Family Console</button>
+      <button class="tab-btn" id="btn-tab-graph" onclick="switchTab('graph')">4. Policy Family Graph</button>
+    </div>
+    <div class="status-row">
+      <span class="pill" id="opa-status">OPA: checking...</span>
+      <span class="pill" id="llm-status">LLM: checking...</span>
+    </div>
+  </header>
+
+  <main>
+    <div id="global-err" class="err-banner hidden"></div>
+
+    <!-- ================================================================ -->
+    <!-- TAB 1: COMPILER & ARTIFACT ROUND-TRIP INSPECTOR                   -->
+    <!-- ================================================================ -->
+    <section id="tab-inspect">
+      <div class="toolbar">
+        <label style="font-size:13px; color:var(--muted);">Policy Family:</label>
+        <select id="family-select" onchange="onFamilyChange()"></select>
+        <label style="font-size:13px; color:var(--muted); margin-left:6px;">Policy:</label>
+        <select id="policy-select" style="max-width:340px;" onchange="loadSelectedPolicy()"></select>
+        <label id="tmu-full-wrap" style="font-size:12px; color:var(--muted); display:flex; align-items:center; gap:4px; cursor:pointer;">
+          <input type="checkbox" id="tmu-full-toggle" checked onchange="loadSelectedPolicy()" /> Full Text
+        </label>
+        <button class="btn secondary" onclick="loadSelectedPolicy()">Reload</button>
+        <span style="flex:1;"></span>
+        <label style="font-size:12px; color:var(--muted);">Model:</label>
+        <select id="model-select">
+          <option value="gpt-5.4-mini">gpt-5.4-mini (Fast)</option>
+          <option value="gpt-5.4">gpt-5.4 (Frontier)</option>
+        </select>
+        <button class="btn" id="btn-compile-llm" onclick="compileFromProseLLM()">Compile Policy Prose via LLM + Verify</button>
+      </div>
+
+      <div class="stepper">
+        <div class="step-chip"><strong>Step 1: Policy Text</strong>Raw Markdown / Legal Rules</div>
+        <div class="step-chip"><strong>Step 2: Unified CNL</strong><code>IF ... THEN SET ...</code> (Editable)</div>
+        <div class="step-chip"><strong>Step 3: Family Ontology &amp; Rego</strong>Shared Schema, <code>.rego</code> &amp; <code>_test.rego</code></div>
+        <div class="step-chip"><strong>Step 4: Round-Trip Audit</strong><code>opa parse</code> AST &harr; CNL Parity</div>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div class="card">
+          <div class="card-hdr">
+            <h3>1. Raw Policy Prose</h3>
+            <span class="pill" id="compile-meta">Ready</span>
+          </div>
+          <textarea id="prose-editor" placeholder="Paste any policy prose here..."></textarea>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <h3>2. Unified CNL Rules (Editable)</h3>
+            <button class="btn secondary" onclick="recompileEditedCNL()">Recompile Edited CNL &rarr; Rego</button>
+          </div>
+          <textarea id="cnl-editor" placeholder="RULE R-01: IF ... THEN SET ... ."></textarea>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-hdr">
+            <h3>3. Generated Policy Artifacts</h3>
+            <div class="subtabs">
+              <button class="subtab active" id="st-rego" onclick="switchCodeTab('rego')">Compiled Rego</button>
+              <button class="subtab" id="st-english" onclick="switchCodeTab('english')">Plain English (Read-Only)</button>
+              <button class="subtab" id="st-ont" onclick="switchCodeTab('ont')">Ontology JSON</button>
+              <button class="subtab" id="st-test" onclick="switchCodeTab('test')">Auto Unit Tests</button>
+            </div>
+          </div>
+          <pre class="code-box" id="code-viewer"></pre>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <h3>4. OPA Verification &amp; AST Round-Trip Audit</h3>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;" id="rt-badges"></div>
+          </div>
+          <div id="rt-discrepancies" class="hidden err-banner" style="margin:0;"></div>
+          <div style="overflow-x:auto; max-height:360px; overflow-y:auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Rule</th>
+                  <th>Original CNL</th>
+                  <th>AST-Decompiled CNL (<code>opa parse</code>)</th>
+                  <th>Parity</th>
+                </tr>
+              </thead>
+              <tbody id="rt-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 2: NATURAL LANGUAGE -> REGO CONSOLE                          -->
+    <!-- ================================================================ -->
+    <section id="tab-nl" class="hidden">
+      <div class="grid-2">
+        <!-- MODE A: QUERY ACTIVE POLICY -->
+        <div class="card">
+          <div class="card-hdr">
+            <h3>A. Ask a Question Against Compiled Policy</h3>
+            <span class="pill" id="active-policy-badge">Active: --</span>
+          </div>
+          <div class="chips" id="sample-q-chips"></div>
+          <textarea id="nl-question-box" style="min-height:90px;" placeholder="Ask a customer or compliance scenario in plain English..."></textarea>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <button class="btn" id="btn-ask-policy" onclick="askActivePolicy()">Parse Question &amp; Execute in OPA</button>
+            <span id="query-timing" class="subtitle"></span>
+          </div>
+
+          <div id="query-result-panel" class="hidden" style="display:flex; flex-direction:column; gap:10px; margin-top:6px;">
+            <div style="background:#0b1a2e; border:1px solid #0284c7; border-radius:8px; padding:11px 13px;">
+              <div class="subtitle" style="color:#7dd3fc; font-weight:700; margin-bottom:4px;">Plain-English Answer (Grounded in OPA Verdict):</div>
+              <div id="query-nl-answer" style="font-size:13.5px; line-height:1.5; color:#f8fafc;"></div>
+            </div>
+            <div>
+              <div class="subtitle" style="margin-bottom:4px;">Deterministic OPA Decision Output:</div>
+              <div class="kv-grid" id="query-kv-grid"></div>
+            </div>
+            <div>
+              <div class="subtitle" style="margin-bottom:4px;">Fired CNL Rules (Exact Audit Trace):</div>
+              <pre class="code-box" id="query-fired-cnl" style="max-height:130px;"></pre>
+            </div>
+            <div>
+              <div class="card-hdr">
+                <span class="subtitle">Extracted OPA <code>input</code> JSON (Edit &amp; Re-run with 0 LLM Tokens):</span>
+                <button class="btn secondary" style="padding:4px 10px; font-size:11.5px;" onclick="rerunDirectOPA()">Re-run <code>opa eval</code></button>
+              </div>
+              <textarea id="query-input-json" style="min-height:90px; margin-top:4px;"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODE B: AD-HOC NL -> STANDALONE REGO PROGRAM -->
+        <div class="card">
+          <div class="card-hdr">
+            <h3>B. Ad-Hoc Natural Language &rarr; Rego Program Synthesis</h3>
+            <span class="pill" id="adhoc-badge">Standalone Generator</span>
+          </div>
+          <div class="chips" id="sample-adhoc-chips"></div>
+          <textarea id="adhoc-box" style="min-height:90px;" placeholder="Describe a new policy rule or logical check in plain English to generate, verify, decompile, and execute a standalone Rego module..."></textarea>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <button class="btn" id="btn-adhoc" onclick="runAdHocRego()">Synthesize Rego, Check &amp; Execute</button>
+            <span id="adhoc-timing" class="subtitle"></span>
+          </div>
+
+          <div id="adhoc-result-panel" class="hidden" style="display:flex; flex-direction:column; gap:10px; margin-top:6px;">
+            <div style="display:flex; gap:8px; flex-wrap:wrap;" id="adhoc-pills"></div>
+            <div id="adhoc-summary" style="font-size:13px; color:#cbd5e1;"></div>
+            <div>
+              <div class="subtitle" style="margin-bottom:4px;">Generated OPA Rego Program:</div>
+              <pre class="code-box" id="adhoc-rego" style="max-height:200px;"></pre>
+            </div>
+            <div>
+              <div class="subtitle" style="margin-bottom:4px;">AST Round-Trip Explanation (Rego &rarr; CNL via <code>opa parse</code>):</div>
+              <pre class="code-box" id="adhoc-cnl" style="max-height:110px;"></pre>
+            </div>
+            <div>
+              <div class="subtitle" style="margin-bottom:4px;">Live Execution Results (<code>opa eval</code>):</div>
+              <div id="adhoc-execs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 3: CROSS-POLICY / FAMILY CONSOLE                             -->
+    <!-- ================================================================ -->
+    <section id="tab-multi" class="hidden">
+      <div class="card" style="margin-bottom:14px;">
+        <div class="card-hdr">
+          <h3>Cross-Policy Scope (Single Family Ontology &rarr; Multi-Package OPA Bundle)</h3>
+          <span class="pill ok" id="multi-count-pill">0 selected</span>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+          <label style="font-size:13px; color:var(--muted);">Family:</label>
+          <select id="multi-family-select" onchange="onMultiFamilyChange()"></select>
+          <label style="font-size:13px; color:var(--muted); margin-left:6px;">Quick Scope:</label>
+          <select id="multi-bundle-select" style="min-width:290px;" onchange="onMultiBundleChange()"></select>
+          <button class="btn secondary" style="padding:5px 10px; font-size:12px;" onclick="toggleMultiPicker()">Customize Policies</button>
+          <button class="btn secondary" style="padding:5px 10px; font-size:12px;" onclick="selectAllMultiPolicies(true)">All</button>
+          <button class="btn secondary" style="padding:5px 10px; font-size:12px;" onclick="selectAllMultiPolicies(false)">None</button>
+        </div>
+        <div id="multi-picker-panel" class="hidden" style="margin-top:8px; padding:10px; background:#0b1222; border:1px solid var(--border); border-radius:8px; max-height:190px; overflow-y:auto;">
+          <div id="multi-policy-pills" class="chips"></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:14px;">
+        <div class="card-hdr">
+          <h3>Ask One Question Across All Scoped Policies</h3>
+          <span class="subtitle">1 LLM Parse Step &rarr; N Namespaced Rego Modules + <code>router.rego</code> Conflict Aggregator</span>
+        </div>
+        <div class="chips" id="multi-sample-chips"></div>
+        <textarea id="multi-question-box" style="min-height:80px;" placeholder="Describe a complex scenario spanning multiple policies (e.g., academic integrity + course weight cap + grade appeal)..."></textarea>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <button class="btn" id="btn-ask-multi" onclick="runMultiPolicyQuery()">Parse &amp; Evaluate Across Scope</button>
+          <span id="multi-timing" class="subtitle"></span>
+        </div>
+      </div>
+
+      <div id="multi-result-panel" class="hidden" style="display:flex; flex-direction:column; gap:14px;">
+        <div class="card" style="background:#0b1a2e; border-color:#0284c7;">
+          <div class="card-hdr">
+            <h3 style="color:#7dd3fc;">Plain-English Cross-Policy Answer (Grounded in OPA)</h3>
+            <span class="pill ok" id="multi-answer-badge">OPA-Verified</span>
+          </div>
+          <div id="multi-nl-answer" style="font-size:14px; line-height:1.55; color:#f8fafc;"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <h3>Composite Governance Verdict</h3>
+            <label style="font-size:12px; color:var(--muted); display:flex; align-items:center; gap:5px; cursor:pointer;">
+              <input type="checkbox" id="multi-triggered-only" checked onchange="renderMultiTableOnly()" /> Show Triggered Policies Only
+            </label>
+          </div>
+          <div id="multi-conflicts-banner" class="hidden err-banner" style="margin:0;"></div>
+          <div class="kv-grid" id="multi-verdict-grid"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <h3>Per-Policy Breakdown &amp; Audit Trace</h3>
+            <span class="subtitle" id="multi-table-meta"></span>
+          </div>
+          <div style="overflow-x:auto; max-height:560px; overflow-y:auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:20%;">Policy / Rule</th>
+                  <th style="width:19%;">Status</th>
+                  <th style="width:26%;">Decision Output</th>
+                  <th style="width:35%;">Matched Clause</th>
+                </tr>
+              </thead>
+              <tbody id="multi-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-hdr">
+              <span class="subtitle">Shared Extracted OPA <code>input</code> JSON (Edit &amp; Re-run with 0 LLM Tokens):</span>
+              <button class="btn secondary" style="padding:4px 10px; font-size:11.5px;" onclick="rerunMultiBundleOPA()">Re-run Multi-Policy <code>opa eval</code></button>
+            </div>
+            <textarea id="multi-input-json" style="min-height:170px;"></textarea>
+          </div>
+          <div class="card">
+            <div class="card-hdr">
+              <span class="subtitle">Auto-Generated Meta-Aggregator (<code>router.rego</code>):</span>
+            </div>
+            <pre class="code-box" id="multi-router-rego" style="min-height:170px; max-height:240px;"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 4: POLICY FAMILY INTERCONNECTION GRAPH                       -->
+    <!-- ================================================================ -->
+    <section id="tab-graph" class="hidden">
+      <div class="toolbar">
+        <label style="font-size:13px; color:var(--muted);">Family:</label>
+        <select id="graph-family-select" onchange="onGraphFamilyChange()"></select>
+        <label style="font-size:13px; color:var(--muted); margin-left:6px;">Scope:</label>
+        <select id="graph-bundle-select" onchange="loadFamilyGraph()"></select>
+        <div class="subtabs" style="margin-left:4px;">
+          <button class="subtab active" id="gv-coupling" onclick="switchGraphView('coupling')">Policy Coupling</button>
+          <button class="subtab" id="gv-bipartite" onclick="switchGraphView('bipartite')">Bipartite Schema</button>
+        </div>
+        <label style="font-size:12px; color:var(--muted); display:flex; align-items:center; gap:5px; cursor:pointer;">
+          <input type="checkbox" id="graph-show-routing" onchange="onGraphOptionChange()" /> Role/Topic &amp; Escalation Rollup Edges
+        </label>
+        <label style="font-size:12px; color:var(--muted); display:flex; align-items:center; gap:5px; cursor:pointer;">
+          <input type="checkbox" id="graph-overlay-run" checked onchange="renderFamilyGraph()" /> Highlight Last Tab 3 Run
+        </label>
+        <input type="text" id="graph-search" style="width:190px;" placeholder="Filter node (e.g. P60, drop)..." oninput="renderFamilyGraph()" />
+        <button class="btn secondary" onclick="zoomGraph(1.2)">+</button>
+        <button class="btn secondary" onclick="zoomGraph(0.83)">-</button>
+        <button class="btn secondary" onclick="resetGraphView()">Reset</button>
+        <button class="btn secondary" onclick="toggleMermaidExport()">Mermaid</button>
+        <button class="btn secondary" id="btn-graph-ont" onclick="toggleGraphOntology()">Ontology &amp; Enums</button>
+      </div>
+
+      <div class="grid-graph">
+        <div class="card">
+          <div class="card-hdr">
+            <h3>Policy &amp; Schema Interconnection Graph</h3>
+            <span class="subtitle" id="graph-meta">Loading...</span>
+          </div>
+          <div class="graph-canvas-wrap" id="graph-svg-wrap">
+            <svg id="family-graph-svg" viewBox="0 0 1100 660">
+              <defs>
+                <marker id="arrow-reads" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+                </marker>
+                <marker id="arrow-writes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b" />
+                </marker>
+              </defs>
+              <g id="graph-viewport"></g>
+            </svg>
+          </div>
+          <div class="graph-legend" id="graph-legend">
+            <span><span class="legend-line" style="background:#f59e0b;"></span>Shared Decision Governance</span>
+            <span><span class="legend-line" style="background:#38bdf8; border-top:2px dashed #38bdf8; height:0;"></span>Shared Domain Input</span>
+            <span><span class="legend-line" style="background:#475569;"></span>Role/Topic Routing</span>
+            <span><span class="legend-dot" style="background:#ef4444;"></span>Blocked / Non-Compliant (Tab 3)</span>
+            <span><span class="legend-dot" style="background:#f59e0b;"></span>Hold (Tab 3)</span>
+            <span><span class="legend-dot" style="background:#22c55e;"></span>Triggered (Tab 3)</span>
+            <span class="subtitle" style="margin-left:auto;">Click any node for 1-hop dependencies · Drag nodes or pan canvas · Scroll to zoom</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <h3 id="graph-insp-title">Family Graph Summary</h3>
+            <button class="btn secondary hidden" id="graph-clear-btn" style="padding:4px 10px; font-size:11.5px;" onclick="selectGraphNode(null)">Clear</button>
+          </div>
+          <div id="graph-inspector" style="display:flex; flex-direction:column; gap:10px; font-size:12.5px;"></div>
+          <div id="graph-mermaid-wrap" class="hidden" style="margin-top:6px;">
+            <div class="card-hdr" style="margin-bottom:4px;">
+              <span class="subtitle">Mermaid Diagram Source</span>
+              <button class="btn secondary" style="padding:3px 9px; font-size:11px;" onclick="copyMermaidText()">Copy</button>
+            </div>
+            <pre class="code-box" id="graph-mermaid-box" style="max-height:220px; font-size:11px;"></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="card hidden" id="graph-ontology-panel" style="margin-top:16px;">
+        <div class="card-hdr">
+          <div>
+            <h3 id="graph-ont-title">Full Family Ontology &amp; Enums</h3>
+            <span class="subtitle" id="graph-ont-meta"></span>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <input type="text" id="graph-ont-search" style="width:230px;" placeholder="Filter field or enum value..." oninput="renderGraphOntologyPanel()" />
+            <button class="btn secondary" style="padding:5px 10px; font-size:12px;" onclick="toggleGraphOntology()">Close</button>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div>
+            <div class="subtitle" style="font-weight:700; margin-bottom:8px; color:#7dd3fc;">Input Fields &amp; Enum Values</div>
+            <div id="graph-ont-inputs" style="display:flex; flex-direction:column; gap:8px; max-height:480px; overflow-y:auto;"></div>
+          </div>
+          <div>
+            <div class="subtitle" style="font-weight:700; margin-bottom:8px; color:#fde68a;">Decision Fields &amp; Defaults</div>
+            <div id="graph-ont-decisions" style="display:flex; flex-direction:column; gap:8px; max-height:480px; overflow-y:auto;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let STATE = {
+      artifact: null,
+      codeTab: "rego",
+      sampleQuestions: [],
+      sampleAdhoc: [],
+      families: [],
+      familyItemMap: {},
+      multiBundleMeta: null,
+      multiSelectedKeys: new Set(),
+      multiLastResult: null,
+      graphBundleMeta: null,
+      graphData: null,
+      graphView: "coupling",
+      graphSelectedId: null,
+      graphCategoryFilter: null,
+      graphPositions: {},
+      graphPan: { x: 0, y: 0, zoom: 1 },
+    };
+
+    function showErr(msg) {
+      const el = document.getElementById("global-err");
+      if (!msg) { el.classList.add("hidden"); el.textContent = ""; return; }
+      el.textContent = msg;
+      el.classList.remove("hidden");
+    }
+
+    function switchTab(name) {
+      document.getElementById("tab-inspect").classList.toggle("hidden", name !== "inspect");
+      document.getElementById("tab-nl").classList.toggle("hidden", name !== "nl");
+      document.getElementById("tab-multi").classList.toggle("hidden", name !== "multi");
+      document.getElementById("tab-graph").classList.toggle("hidden", name !== "graph");
+      document.getElementById("btn-tab-inspect").classList.toggle("active", name === "inspect");
+      document.getElementById("btn-tab-nl").classList.toggle("active", name === "nl");
+      document.getElementById("btn-tab-multi").classList.toggle("active", name === "multi");
+      document.getElementById("btn-tab-graph").classList.toggle("active", name === "graph");
+      if (name === "graph" && STATE.graphData) {
+        renderFamilyGraph();
+      }
+    }
+
+    function switchCodeTab(tab) {
+      STATE.codeTab = tab;
+      ["rego", "english", "ont", "test"].forEach(t => document.getElementById("st-" + t).classList.toggle("active", t === tab));
+      renderCodeViewer();
+    }
+
+    function renderCodeViewer() {
+      const art = STATE.artifact;
+      if (!art) return;
+      const box = document.getElementById("code-viewer");
+      if (STATE.codeTab === "rego") {
+        box.textContent = art.rego_source || "";
+      } else if (STATE.codeTab === "english") {
+        const eng = art.english_cnl_text || [];
+        box.textContent = eng.length
+          ? eng.join("\n\n")
+          : "(No Plain-English CNL rules rendered for this policy.)";
+      } else if (STATE.codeTab === "ont") {
+        box.textContent = JSON.stringify(art.ontology, null, 2);
+      } else {
+        box.textContent = art.test_source || "";
+      }
+    }
+
+    function renderArtifact(art, titleOverride) {
+      STATE.artifact = art;
+      document.getElementById("prose-editor").value = art.prose || "";
+      document.getElementById("cnl-editor").value = (art.cnl_rules_text || []).join("\n");
+      const meta = document.getElementById("compile-meta");
+      const proseLen = (art.prose || "").length;
+      meta.textContent = `${art.mode.toUpperCase()} · ${proseLen.toLocaleString()} chars · ${art.total_ms} ms` +
+        (art.llm_tokens && art.llm_tokens.prompt ? ` · ${art.llm_tokens.prompt + art.llm_tokens.completion} tok` : "");
+      document.getElementById("active-policy-badge").textContent = `Active: ${titleOverride || art.ontology.domain_name}`;
+      renderCodeViewer();
+      renderRoundTrip(art.roundtrip);
+    }
+
+    function renderRoundTrip(rt) {
+      const badges = document.getElementById("rt-badges");
+      badges.innerHTML = `
+        <span class="pill ${rt.opa_check_ok ? 'ok' : 'err'}">opa check: ${rt.opa_check_ok ? 'PASS' : 'FAIL'}</span>
+        <span class="pill ${rt.opa_test_ok ? 'ok' : 'err'}">opa test: ${rt.opa_tests_passed}/${rt.opa_tests_total}</span>
+        <span class="pill ${rt.ast_parity_pct === 100 ? 'ok' : 'warn'}">AST Parity: ${rt.ast_parity_pct}% (${rt.matched_rules}/${rt.total_rules})</span>
+      `;
+      const disc = document.getElementById("rt-discrepancies");
+      if (rt.discrepancies && rt.discrepancies.length) {
+        disc.textContent = rt.discrepancies.join(" | ");
+        disc.classList.remove("hidden");
+      } else {
+        disc.classList.add("hidden");
+      }
+      const tbody = document.getElementById("rt-tbody");
+      tbody.innerHTML = "";
+      (rt.rule_comparisons || []).forEach(c => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td><code class="inline">${escapeHtml(c.rule_id)}</code></td>
+          <td><code class="inline">${escapeHtml(c.original_cnl)}</code></td>
+          <td><code class="inline">${escapeHtml(c.decompiled_cnl)}</code></td>
+          <td><span class="pill ${c.ast_equivalent ? 'ok' : 'err'}">${c.ast_equivalent ? 'MATCH' : 'DIFF'}</span></td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderSampleChips() {
+      const qWrap = document.getElementById("sample-q-chips");
+      qWrap.innerHTML = "";
+      (STATE.sampleQuestions || []).forEach(q => {
+        const b = document.createElement("button");
+        b.className = "sample-chip";
+        b.textContent = q;
+        b.onclick = () => { document.getElementById("nl-question-box").value = q; };
+        qWrap.appendChild(b);
+      });
+      const aWrap = document.getElementById("sample-adhoc-chips");
+      aWrap.innerHTML = "";
+      (STATE.sampleAdhoc || []).forEach(a => {
+        const b = document.createElement("button");
+        b.className = "sample-chip";
+        b.textContent = a;
+        b.onclick = () => { document.getElementById("adhoc-box").value = a; };
+        aWrap.appendChild(b);
+      });
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    async function init() {
+      const h = await (await fetch("/api/health")).json();
+      const opaEl = document.getElementById("opa-status");
+      opaEl.textContent = "OPA: Ready";
+      opaEl.className = "pill ok";
+      const llmEl = document.getElementById("llm-status");
+      llmEl.textContent = h.has_api_key ? `LLM: ${h.default_model}` : "LLM: No API Key";
+      llmEl.className = "pill " + (h.has_api_key ? "ok" : "warn");
+      document.getElementById("model-select").value = h.default_model === "gpt-5.4" ? "gpt-5.4" : "gpt-5.4-mini";
+
+      const famRes = await (await fetch("/api/families")).json();
+      STATE.families = famRes.families || [];
+      const famSel = document.getElementById("family-select");
+      famSel.innerHTML = "";
+      STATE.families.forEach(fam => {
+        const opt = document.createElement("option");
+        opt.value = fam.id;
+        opt.textContent = `${fam.name} (${(fam.policies || []).length})`;
+        famSel.appendChild(opt);
+      });
+      await onFamilyChange();
+      await initMultiPolicyTab();
+      await initGraphTab();
+    }
+
+    async function onFamilyChange() {
+      const famId = document.getElementById("family-select").value;
+      const fam = STATE.families.find(f => f.id === famId) || STATE.families[0];
+      const polSel = document.getElementById("policy-select");
+      polSel.innerHTML = "";
+      STATE.familyItemMap = {};
+      if (!fam) return;
+
+      document.getElementById("tmu-full-wrap").classList.toggle("hidden", fam.id !== "tmu_senate");
+
+      const groups = new Map();
+      (fam.policies || []).forEach(item => {
+        STATE.familyItemMap[item.item_id] = item;
+        const g = item.group || "Policies";
+        if (!groups.has(g)) groups.set(g, []);
+        groups.get(g).push(item);
+      });
+
+      groups.forEach((items, groupName) => {
+        const og = document.createElement("optgroup");
+        og.label = groupName;
+        items.forEach(item => {
+          const opt = document.createElement("option");
+          opt.value = item.item_id;
+          opt.textContent = item.verified
+            ? `${item.title} (${item.rule_count} rules)`
+            : `${item.title} (${item.section_count || 0} sec · LLM)`;
+          og.appendChild(opt);
+        });
+        polSel.appendChild(og);
+      });
+
+      await loadSelectedPolicy();
+    }
+
+    function renderUncompiledProse(doc) {
+      STATE.artifact = null;
+      STATE.sampleQuestions = [];
+      STATE.sampleAdhoc = [
+        `Extract and enforce the key compliance timelines and eligibility rules from ${doc.title}.`,
+      ];
+      document.getElementById("prose-editor").value = doc.prose || "";
+      document.getElementById("cnl-editor").value = "";
+      document.getElementById("code-viewer").textContent =
+        "Not yet compiled.\n\nClick 'Compile Policy Prose via LLM + Verify' in the top bar to extract the Policy Ontology, Unified CNL rules, and executable OPA Rego for this document.";
+      document.getElementById("rt-tbody").innerHTML = "";
+      document.getElementById("rt-discrepancies").classList.add("hidden");
+      document.getElementById("rt-badges").innerHTML = '<span class="pill warn">Pending Compilation</span>';
+      document.getElementById("compile-meta").textContent =
+        `UNCOMPILED · ${doc.returned_chars.toLocaleString()} chars${doc.truncated ? " (excerpt)" : ""}`;
+      document.getElementById("active-policy-badge").textContent =
+        `Loaded Prose: TMU Policy ${doc.policy_number} (Compile via LLM to Activate)`;
+      renderSampleChips();
+      document.getElementById("nl-question-box").value = "";
+      document.getElementById("adhoc-box").value = STATE.sampleAdhoc[0];
+      document.getElementById("query-result-panel").classList.add("hidden");
+    }
+
+    async function loadSelectedPolicy() {
+      showErr(null);
+      const itemId = document.getElementById("policy-select").value;
+      const item = STATE.familyItemMap[itemId];
+      if (!item) return;
+
+      if (item.kind === "preset" && item.preset_id) {
+        const res = await fetch(`/api/presets/${encodeURIComponent(item.preset_id)}`);
+        const data = await res.json();
+        if (!res.ok) { showErr(data.detail || "Failed to load policy"); return; }
+        STATE.sampleQuestions = data.sample_questions || [];
+        STATE.sampleAdhoc = data.sample_adhoc || [];
+        renderArtifact(data.artifact, data.title);
+        renderSampleChips();
+        if (STATE.sampleQuestions.length) document.getElementById("nl-question-box").value = STATE.sampleQuestions[0];
+        if (STATE.sampleAdhoc.length) document.getElementById("adhoc-box").value = STATE.sampleAdhoc[0];
+        return;
+      }
+
+      if (item.tmu_key) {
+        const fullText = document.getElementById("tmu-full-toggle").checked;
+        const res = await fetch(`/api/tmu/${encodeURIComponent(item.tmu_key)}?full_text=${fullText}`);
+        const data = await res.json();
+        if (!res.ok) { showErr(data.detail || "Failed to load TMU policy"); return; }
+        if (data.compiled_artifact) {
+          const art = data.compiled_artifact;
+          art.prose = data.prose || art.prose;
+          STATE.sampleQuestions = [
+            `Does this case comply with ${item.title}?`,
+            `What is the required escalation level and eligibility outcome under ${item.title}?`,
+          ];
+          STATE.sampleAdhoc = [
+            `Enforce an additional notice or escalation check related to ${item.title}.`,
+          ];
+          renderArtifact(art, item.title);
+          renderSampleChips();
+          document.getElementById("nl-question-box").value = STATE.sampleQuestions[0];
+          document.getElementById("adhoc-box").value = STATE.sampleAdhoc[0];
+          return;
+        }
+        renderUncompiledProse(data);
+        return;
+      }
+
+      if (item.fannie_key) {
+        const res = await fetch(`/api/fannie-mae/${encodeURIComponent(item.fannie_key)}`);
+        const data = await res.json();
+        if (!res.ok) { showErr(data.detail || "Failed to load Fannie Mae policy"); return; }
+        if (data.compiled_artifact) {
+          const art = data.compiled_artifact;
+          art.prose = data.prose || art.prose;
+          STATE.sampleQuestions = (data.sample_questions && data.sample_questions.length)
+            ? data.sample_questions
+            : [
+                `Does this mortgage application comply with ${item.title}?`,
+                `What LTV, DTI, credit score, or reserve constraints apply under ${item.title}?`,
+              ];
+          STATE.sampleAdhoc = (data.sample_adhoc && data.sample_adhoc.length)
+            ? data.sample_adhoc
+            : [
+                `Enforce an additional underwriting check related to ${item.title}.`,
+              ];
+          renderArtifact(art, item.title);
+          renderSampleChips();
+          document.getElementById("nl-question-box").value = STATE.sampleQuestions[0];
+          document.getElementById("adhoc-box").value = STATE.sampleAdhoc[0];
+          return;
+        }
+        renderUncompiledProse(data);
+      }
+    }
+
+    async function compileFromProseLLM() {
+      showErr(null);
+      const btn = document.getElementById("btn-compile-llm");
+      btn.disabled = true;
+      btn.textContent = "Compiling Prose -> Family Ontology -> CNL -> Rego...";
+      try {
+        const famId = document.getElementById("family-select").value || null;
+        const itemId = document.getElementById("policy-select").value;
+        const item = STATE.familyItemMap[itemId] || null;
+        const res = await fetch("/api/compile", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({
+            prose: document.getElementById("prose-editor").value,
+            model: document.getElementById("model-select").value,
+            family_id: famId,
+            policy_key: item ? (item.tmu_key || item.fannie_key || null) : null,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Compile failed");
+        if (item) {
+          item.verified = true;
+          item.rule_count = (data.artifact.cnl_rules_text || []).length;
+          const sel = document.getElementById("policy-select");
+          const opt = sel.querySelector(`option[value="${itemId}"]`);
+          if (opt) opt.textContent = `${item.title} (${item.rule_count} rules)`;
+        }
+        renderArtifact(data.artifact, item ? item.title : undefined);
+      } catch (e) {
+        showErr(e.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Compile Policy Prose via LLM + Verify";
+      }
+    }
+
+    async function recompileEditedCNL() {
+      showErr(null);
+      if (!STATE.artifact) return;
+      const lines = document.getElementById("cnl-editor").value.split("\n").map(s => s.trim()).filter(Boolean);
+      const res = await fetch("/api/recompile-cnl", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+          prose: document.getElementById("prose-editor").value,
+          ontology: STATE.artifact.ontology,
+          cnl_rules: lines,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) { showErr(data.detail); return; }
+      renderArtifact(data.artifact);
+    }
+
+    async function askActivePolicy() {
+      showErr(null);
+      if (!STATE.artifact) return;
+      const btn = document.getElementById("btn-ask-policy");
+      btn.disabled = true;
+      btn.textContent = "Parsing & Evaluating in OPA...";
+      try {
+        const res = await fetch("/api/query", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({
+            question: document.getElementById("nl-question-box").value,
+            ontology: STATE.artifact.ontology,
+            cnl_rules: STATE.artifact.cnl_rules_text,
+            rego_source: STATE.artifact.rego_source,
+            model: document.getElementById("model-select").value,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Query failed");
+        displayQueryResult(data.result);
+      } catch (e) {
+        showErr(e.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Parse Question & Execute in OPA";
+      }
+    }
+
+    function displayQueryResult(r) {
+      document.getElementById("query-result-panel").classList.remove("hidden");
+      document.getElementById("query-timing").textContent =
+        `LLM Parse + Reply: ${r.llm_parse_ms} ms (${(r.llm_tokens.prompt||0)+(r.llm_tokens.completion||0)} tok) | OPA Eval: ${r.opa_latency_ms} ms (0 policy tok)`;
+      document.getElementById("query-nl-answer").textContent =
+        r.nl_answer || "(Direct OPA re-run with 0 LLM tokens — deterministic decision outputs updated below.)";
+      document.getElementById("query-input-json").value = JSON.stringify(r.extracted_input, null, 2);
+      const dec = (r.opa_result && r.opa_result.decision) ? r.opa_result.decision : (r.opa_result || {});
+      const kv = document.getElementById("query-kv-grid");
+      kv.innerHTML = "";
+      const descMap = {};
+      ((STATE.artifact && STATE.artifact.ontology && STATE.artifact.ontology.decision_fields) || []).forEach(df => {
+        descMap[df.name] = df.description || "";
+      });
+      const activeFields = new Set();
+      ((STATE.artifact && STATE.artifact.cnl_rules_text) || []).forEach(ln => {
+        const matches = ln.matchAll(/THEN SET\s+([a-zA-Z_][a-zA-Z0-9_]*)\s*=/g);
+        for (const m of matches) activeFields.add(m[1]);
+        const elseMatches = ln.matchAll(/ELSE SET\s+([a-zA-Z_][a-zA-Z0-9_]*)\s*=/g);
+        for (const m of elseMatches) activeFields.add(m[1]);
+      });
+
+      const entries = Object.entries(dec);
+      entries.sort((a, b) => {
+        const aAct = activeFields.has(a[0]) ? 0 : 1;
+        const bAct = activeFields.has(b[0]) ? 0 : 1;
+        return aAct - bAct;
+      });
+
+      entries.forEach(([k, v]) => {
+        const isActive = activeFields.size === 0 || activeFields.has(k);
+        const div = document.createElement("div");
+        div.className = "kv-item";
+        div.style.opacity = isActive ? "1" : "0.52";
+        if (isActive) div.style.borderColor = "#334155";
+        const desc = descMap[k] ? `<div style="font-size:10.5px; color:var(--muted); margin-top:4px; line-height:1.3;">${escapeHtml(descMap[k])}</div>` : "";
+        const tag = isActive ? "" : ` <span style="font-size:10px; color:#64748b;">(unused default)</span>`;
+        div.innerHTML = `<div class="kv-k">${escapeHtml(k)}${tag}</div><div class="kv-v">${escapeHtml(JSON.stringify(v))}</div>${desc}`;
+        kv.appendChild(div);
+      });
+      document.getElementById("query-fired-cnl").textContent =
+        (r.fired_cnl_explanations && r.fired_cnl_explanations.length)
+          ? r.fired_cnl_explanations.join("\n")
+          : "(Default ontology values applied; no rule override triggered)";
+    }
+
+    async function rerunDirectOPA() {
+      showErr(null);
+      try {
+        const inp = JSON.parse(document.getElementById("query-input-json").value);
+        const res = await fetch("/api/eval", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({ rego_source: STATE.artifact.rego_source, input_data: inp }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "OPA eval error");
+        const val = data.value || {};
+        displayQueryResult({
+          extracted_input: inp,
+          opa_result: val,
+          fired_cnl_explanations: val.fired_rules || [],
+          llm_parse_ms: 0,
+          opa_latency_ms: data.latency_ms,
+          llm_tokens: {prompt: 0, completion: 0},
+        });
+      } catch (e) {
+        showErr(e.message);
+      }
+    }
+
+    async function runAdHocRego() {
+      showErr(null);
+      const btn = document.getElementById("btn-adhoc");
+      btn.disabled = true;
+      btn.textContent = "Synthesizing Rego & Running Tests...";
+      try {
+        const res = await fetch("/api/adhoc", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({
+            request: document.getElementById("adhoc-box").value,
+            model: document.getElementById("model-select").value,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Ad-hoc synthesis failed");
+        const r = data.result;
+        document.getElementById("adhoc-result-panel").classList.remove("hidden");
+        document.getElementById("adhoc-timing").textContent =
+          `Total: ${r.total_ms} ms | ${(r.llm_tokens.prompt||0)+(r.llm_tokens.completion||0)} tok`;
+        document.getElementById("adhoc-pills").innerHTML = `
+          <span class="pill ${r.opa_check_ok ? 'ok' : 'err'}">opa check: ${r.opa_check_ok ? 'PASS' : 'FAIL'}</span>
+          <span class="pill">Attempts: ${r.repair_attempts}</span>
+        `;
+        document.getElementById("adhoc-summary").textContent = r.summary || "";
+        document.getElementById("adhoc-rego").textContent = r.rego_source || "";
+        document.getElementById("adhoc-cnl").textContent = (r.decompiled_cnl || []).join("\n");
+        const exWrap = document.getElementById("adhoc-execs");
+        exWrap.innerHTML = "";
+        (r.executions || []).forEach(ex => {
+          const card = document.createElement("div");
+          card.style.cssText = "background:#0b1222; border:1px solid var(--border); border-radius:7px; padding:8px; margin-bottom:8px; font-size:12px;";
+          card.innerHTML = `
+            <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+              <strong>${escapeHtml(ex.label)}</strong>
+              <span class="pill ok">${ex.latency_ms} ms</span>
+            </div>
+            <div class="subtitle">Input: <code class="inline">${escapeHtml(JSON.stringify(ex.input))}</code></div>
+            <div style="margin-top:4px;">Output: <code class="inline">${escapeHtml(JSON.stringify(ex.output))}</code></div>
+          `;
+          exWrap.appendChild(card);
+        });
+      } catch (e) {
+        showErr(e.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Synthesize Rego, Check & Execute";
+      }
+    }
+
+    async function initMultiPolicyTab() {
+      const mfSel = document.getElementById("multi-family-select");
+      mfSel.innerHTML = "";
+      STATE.families.forEach(fam => {
+        const opt = document.createElement("option");
+        opt.value = fam.id;
+        opt.textContent = `${fam.name} (${(fam.policies || []).length})`;
+        mfSel.appendChild(opt);
+      });
+      await onMultiFamilyChange();
+    }
+
+    async function onMultiFamilyChange() {
+      const famId = document.getElementById("multi-family-select").value;
+      if (!famId) return;
+      const res = await fetch(`/api/family-bundles/${encodeURIComponent(famId)}`);
+      const data = await res.json();
+      if (!res.ok) return;
+      STATE.multiBundleMeta = data;
+
+      const bSel = document.getElementById("multi-bundle-select");
+      bSel.innerHTML = "";
+      (data.bundles || []).forEach(b => {
+        const opt = document.createElement("option");
+        opt.value = b.id;
+        opt.textContent = `${b.label} (${b.policy_keys.length})`;
+        bSel.appendChild(opt);
+      });
+
+      const sWrap = document.getElementById("multi-sample-chips");
+      sWrap.innerHTML = "";
+      (data.sample_questions || []).forEach(q => {
+        const btn = document.createElement("button");
+        btn.className = "sample-chip";
+        btn.textContent = q;
+        btn.onclick = () => { document.getElementById("multi-question-box").value = q; };
+        sWrap.appendChild(btn);
+      });
+      if ((data.sample_questions || []).length) {
+        document.getElementById("multi-question-box").value = data.sample_questions[0];
+      }
+
+      onMultiBundleChange();
+    }
+
+    function onMultiBundleChange() {
+      const data = STATE.multiBundleMeta;
+      if (!data) return;
+      const bId = document.getElementById("multi-bundle-select").value;
+      const b = (data.bundles || []).find(x => x.id === bId) || (data.bundles || [])[0];
+      STATE.multiSelectedKeys = new Set(b ? b.policy_keys : []);
+      renderMultiPolicyPicker();
+    }
+
+    function toggleMultiPicker() {
+      document.getElementById("multi-picker-panel").classList.toggle("hidden");
+    }
+
+    function selectAllMultiPolicies(selectAll) {
+      const data = STATE.multiBundleMeta;
+      if (!data) return;
+      STATE.multiSelectedKeys = new Set(selectAll ? (data.policies || []).map(p => p.key) : []);
+      renderMultiPolicyPicker();
+    }
+
+    function renderMultiPolicyPicker() {
+      const data = STATE.multiBundleMeta;
+      const wrap = document.getElementById("multi-policy-pills");
+      wrap.innerHTML = "";
+      if (!data) return;
+      (data.policies || []).forEach(p => {
+        const active = STATE.multiSelectedKeys.has(p.key);
+        const btn = document.createElement("button");
+        btn.className = "sample-chip";
+        btn.style.borderColor = active ? "var(--accent)" : "var(--border)";
+        btn.style.background = active ? "rgba(56, 189, 248, 0.14)" : "var(--panel-2)";
+        btn.style.color = active ? "#f8fafc" : "var(--muted)";
+        btn.textContent = `${active ? "✓ " : ""}Policy ${p.policy_number}: ${p.title.replace(/^Policy\s+[^:]+:\s*/i, "")}`;
+        btn.onclick = () => {
+          if (STATE.multiSelectedKeys.has(p.key)) STATE.multiSelectedKeys.delete(p.key);
+          else STATE.multiSelectedKeys.add(p.key);
+          renderMultiPolicyPicker();
+        };
+        wrap.appendChild(btn);
+      });
+      document.getElementById("multi-count-pill").textContent = `${STATE.multiSelectedKeys.size} selected`;
+    }
+
+    async function runMultiPolicyQuery() {
+      showErr(null);
+      const famId = document.getElementById("multi-family-select").value;
+      const keys = Array.from(STATE.multiSelectedKeys);
+      if (!keys.length) { showErr("Select at least 1 policy in scope."); return; }
+      const btn = document.getElementById("btn-ask-multi");
+      btn.disabled = true;
+      btn.textContent = `Parsing & Running ${keys.length} Policies in OPA...`;
+      try {
+        const res = await fetch("/api/query-multi", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({
+            family_id: famId,
+            policy_keys: keys,
+            question: document.getElementById("multi-question-box").value,
+            model: document.getElementById("model-select").value,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Multi-policy query failed");
+        displayMultiResult(data.result);
+      } catch (e) {
+        showErr(e.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Parse & Evaluate Across Scope";
+      }
+    }
+
+    async function rerunMultiBundleOPA() {
+      showErr(null);
+      try {
+        const famId = document.getElementById("multi-family-select").value;
+        const keys = Array.from(STATE.multiSelectedKeys);
+        const inp = JSON.parse(document.getElementById("multi-input-json").value);
+        const res = await fetch("/api/eval-bundle", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({ family_id: famId, policy_keys: keys, input_data: inp }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Bundle eval error");
+        displayMultiResult(data.result);
+      } catch (e) {
+        showErr(e.message);
+      }
+    }
+
+    function getFamilyDecisionDescMap(familyId) {
+      const descMap = {
+        policies_triggered: "Count of policies in scope that fired rules or changed outputs from defaults",
+        blocking_policies: "Triggered policies setting a permit/eligibility gate to false (action blocked)",
+        non_compliant_policies: "Triggered policies reporting non-compliance or missed timeliness SLA (false)",
+        highest_escalation: "Highest required review tier across triggered policies (LOCAL < CHAIR_OR_DEAN < REGISTRAR_OR_PROVOST < SENATE_OR_SAC < HRS_OR_SRC)",
+      };
+      const fam = (STATE.families || []).find(f => f.id === familyId);
+      const dfs = (fam && fam.ontology && fam.ontology.decision_fields) || [];
+      dfs.forEach(df => {
+        if (df.name && df.description) descMap[df.name] = df.description;
+      });
+      return descMap;
+    }
+
+    function displayMultiResult(r) {
+      STATE.multiLastResult = r;
+      document.getElementById("multi-result-panel").classList.remove("hidden");
+      document.getElementById("multi-timing").textContent =
+        `LLM Parse + Reply: ${r.llm_parse_ms} ms (${(r.llm_tokens.prompt||0)+(r.llm_tokens.completion||0)} tok) | OPA Bundle Eval (${r.total_policies} policies): ${r.opa_latency_ms} ms (0 policy tok)`;
+      document.getElementById("multi-nl-answer").textContent =
+        r.nl_answer || "(Direct multi-policy OPA re-run with 0 LLM tokens — updated verdicts shown below.)";
+      document.getElementById("multi-input-json").value = JSON.stringify(r.extracted_input, null, 2);
+      document.getElementById("multi-router-rego").textContent = r.router_rego || "";
+
+      const cBanner = document.getElementById("multi-conflicts-banner");
+      if (r.conflicts && r.conflicts.length) {
+        cBanner.innerHTML = `<strong>Cross-Policy Conflicts Detected (${r.conflicts.length}):</strong> ` +
+          r.conflicts.map(c => `<code class="inline">${escapeHtml(c)}</code>`).join(" · ");
+        cBanner.classList.remove("hidden");
+      } else {
+        cBanner.classList.add("hidden");
+      }
+
+      const descMap = getFamilyDecisionDescMap(r.family_id);
+      const vGrid = document.getElementById("multi-verdict-grid");
+      vGrid.innerHTML = "";
+      const verdictCards = [
+        ["policies_triggered", `${r.triggered_count} / ${r.total_policies}`, null],
+      ];
+      Object.entries(r.verdict || {}).forEach(([k, v]) => {
+        if (k === "triggered_count" || k === "triggered_policies") return;
+        const valStr = Array.isArray(v) ? (v.length ? v.join(", ") : "none") : JSON.stringify(v);
+        let tone = null;
+        if (v === false || (Array.isArray(v) && v.length > 0 && (k.includes("block") || k.includes("non_compliant")))) tone = "err";
+        else if (v === true && (k.includes("hold") || k.includes("approval_required") || k.includes("misconduct"))) tone = "warn";
+        verdictCards.push([k, valStr, tone]);
+      });
+      verdictCards.sort((a, b) => (a[2] ? 0 : 1) - (b[2] ? 0 : 1));
+      verdictCards.forEach(([k, valStr, tone]) => {
+        const div = document.createElement("div");
+        div.className = "kv-item";
+        if (tone === "err") { div.style.borderColor = "#991b1b"; div.style.background = "#1f0b10"; }
+        else if (tone === "warn") { div.style.borderColor = "#854d0e"; div.style.background = "#1c1507"; }
+        const desc = descMap[k]
+          ? `<div style="font-size:10.5px; color:var(--muted); margin-top:4px; line-height:1.3;">${escapeHtml(descMap[k])}</div>`
+          : "";
+        div.innerHTML = `<div class="kv-k">${escapeHtml(k)}</div><div class="kv-v">${escapeHtml(String(valStr))}</div>${desc}`;
+        vGrid.appendChild(div);
+      });
+
+      renderMultiTableOnly();
+    }
+
+    function renderMultiTableOnly() {
+      const r = STATE.multiLastResult;
+      if (!r) return;
+      const trigOnly = document.getElementById("multi-triggered-only").checked;
+      const rows = (r.policy_results || []).filter(row => !trigOnly || row.triggered);
+      document.getElementById("multi-table-meta").textContent =
+        `Showing ${rows.length} of ${r.total_policies} evaluated policies (${r.triggered_count} triggered)`;
+
+      const tbody = document.getElementById("multi-tbody");
+      tbody.innerHTML = "";
+      if (!rows.length) {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `<td colspan="4" class="subtitle">No policies triggered beyond default values for this input. Uncheck "Show Triggered Policies Only" to view all ${r.total_policies} policies.</td>`;
+        tbody.appendChild(tr);
+        return;
+      }
+
+      const descMap = getFamilyDecisionDescMap(r.family_id);
+      rows.forEach(row => {
+        let badgeCls = row.triggered ? "ok" : "";
+        let badgeTxt = row.triggered ? "TRIGGERED" : "DEFAULT";
+        if (row.blocked) { badgeCls = "err"; badgeTxt = "BLOCKED"; }
+        else if (row.non_compliant) { badgeCls = "err"; badgeTxt = "NON-COMPLIANT"; }
+        else if (row.hold) { badgeCls = "warn"; badgeTxt = "HOLD"; }
+
+        const allDetails = Array.isArray(row.rule_details) ? row.rule_details : [];
+        const firedDetails = allDetails.filter(rd => rd.active || rd.fired);
+        const subRows = row.triggered ? (firedDetails.length ? firedDetails : allDetails) : [];
+
+        const tr = document.createElement("tr");
+        tr.className = "policy-rollup-row";
+
+        const rowReasonHtml = row.status_reason
+          ? `<div style="font-size:10.5px; color:var(--muted); margin-top:4px; line-height:1.3;">${escapeHtml(row.status_reason)}</div>`
+          : "";
+
+        if (subRows.length) {
+          tr.innerHTML = `
+            <td><strong>${escapeHtml(row.title)}</strong><div class="subtitle">${escapeHtml(row.key)}</div></td>
+            <td><span class="pill ${badgeCls}">${badgeTxt}</span>${rowReasonHtml}</td>
+            <td><span class="subtitle">${firedDetails.length} active rule${firedDetails.length === 1 ? "" : "s"} (${allDetails.length} total)</span></td>
+            <td><span class="subtitle">Policy roll-up &darr; per-rule clauses below</span></td>
+          `;
+          tbody.appendChild(tr);
+
+          subRows.forEach(rd => {
+            const subTr = document.createElement("tr");
+            subTr.className = "rule-sub-row";
+            const toneCls = escapeHtml(rd.tone || "");
+            const valJson = JSON.stringify(rd.value);
+            const tDesc = descMap[rd.target]
+              ? `<div style="font-size:10.5px; color:var(--muted); margin-top:3px; line-height:1.3;">${escapeHtml(descMap[rd.target])}</div>`
+              : "";
+            const sDesc = rd.status_reason
+              ? `<div style="font-size:10.5px; color:var(--muted); margin-top:3px; line-height:1.3;">${escapeHtml(rd.status_reason)}</div>`
+              : "";
+            subTr.innerHTML = `
+              <td><div class="rule-indent"><code class="inline">${escapeHtml(rd.rule_id)}</code></div></td>
+              <td><span class="pill sm ${toneCls}">${escapeHtml(rd.status || "DEFAULT")}</span>${sDesc}</td>
+              <td><span class="pill sm ${toneCls}"><strong>${escapeHtml(rd.target)}</strong>: ${escapeHtml(valJson)}</span>${tDesc}</td>
+              <td><div class="rule-cond">${escapeHtml(rd.matched_condition || "")}</div></td>
+            `;
+            tbody.appendChild(subTr);
+          });
+        } else {
+          const decPairs = Object.entries(row.governed_decisions || {})
+            .map(([dk, dv]) => `<span class="pill" style="margin:2px;"><strong>${escapeHtml(dk)}</strong>: ${escapeHtml(JSON.stringify(dv))}</span>`)
+            .join(" ");
+          const firedHtml = (row.fired_cnl_explanations || []).length
+            ? `<pre class="code-box" style="max-height:110px; font-size:11px; padding:6px;">${escapeHtml(row.fired_cnl_explanations.join("\n"))}</pre>`
+            : `<span class="subtitle">(Fallback/default branch)</span>`;
+
+          tr.innerHTML = `
+            <td><strong>${escapeHtml(row.title)}</strong><div class="subtitle">${escapeHtml(row.key)}</div></td>
+            <td><span class="pill ${badgeCls}">${badgeTxt}</span>${rowReasonHtml}</td>
+            <td>${decPairs || '<span class="subtitle">--</span>'}</td>
+            <td>${firedHtml}</td>
+          `;
+          tbody.appendChild(tr);
+        }
+      });
+    }
+
+    // ------------------------------------------------------------------
+    // TAB 4: POLICY FAMILY GRAPH
+    // ------------------------------------------------------------------
+    const GRAPH_CAT_COLORS = [
+      "#38bdf8", "#a78bfa", "#34d399", "#f472b6", "#fbbf24",
+      "#60a5fa", "#2dd4bf", "#fb7185", "#c084fc", "#f97316",
+    ];
+
+    function categoryColor(cat, categories) {
+      const idx = Math.max(0, (categories || []).indexOf(cat));
+      return GRAPH_CAT_COLORS[idx % GRAPH_CAT_COLORS.length];
+    }
+
+    async function initGraphTab() {
+      const sel = document.getElementById("graph-family-select");
+      sel.innerHTML = "";
+      STATE.families.forEach(fam => {
+        const opt = document.createElement("option");
+        opt.value = fam.id;
+        opt.textContent = `${fam.name} (${(fam.policies || []).length})`;
+        sel.appendChild(opt);
+      });
+      initGraphPanZoomHandlers();
+      await onGraphFamilyChange();
+    }
+
+    async function onGraphFamilyChange() {
+      const famId = document.getElementById("graph-family-select").value;
+      if (!famId) return;
+      const res = await fetch(`/api/family-bundles/${encodeURIComponent(famId)}`);
+      const data = await res.json();
+      if (!res.ok) return;
+      STATE.graphBundleMeta = data;
+      const bSel = document.getElementById("graph-bundle-select");
+      bSel.innerHTML = "";
+      (data.bundles || []).forEach(b => {
+        const opt = document.createElement("option");
+        opt.value = b.id;
+        opt.textContent = `${b.label} (${b.policy_keys.length})`;
+        bSel.appendChild(opt);
+      });
+      const allOpt = (data.bundles || []).find(b => b.id === `all_${famId}` || b.id === "all_tmu" || b.id === "all_fannie_mae");
+      if (allOpt) bSel.value = allOpt.id;
+      await loadFamilyGraph();
+      if (!document.getElementById("graph-ontology-panel").classList.contains("hidden")) {
+        renderGraphOntologyPanel();
+      }
+    }
+
+    async function loadFamilyGraph() {
+      const famId = document.getElementById("graph-family-select").value;
+      const meta = STATE.graphBundleMeta;
+      if (!famId || !meta) return;
+      const bId = document.getElementById("graph-bundle-select").value;
+      const b = (meta.bundles || []).find(x => x.id === bId);
+      const allCount = (meta.policies || []).length;
+      let url = `/api/family-graph/${encodeURIComponent(famId)}`;
+      if (b && b.policy_keys.length && b.policy_keys.length < allCount) {
+        url += `?policy_keys=${encodeURIComponent(b.policy_keys.join(","))}`;
+      }
+      const res = await fetch(url);
+      const data = await res.json();
+      if (!res.ok) { showErr(data.detail || "Failed to load family graph"); return; }
+      STATE.graphData = data;
+      STATE.graphSelectedId = null;
+      STATE.graphCategoryFilter = null;
+      computeGraphLayout();
+      renderFamilyGraph();
+    }
+
+    function switchGraphView(view) {
+      STATE.graphView = view;
+      ["coupling", "bipartite"].forEach(v => document.getElementById("gv-" + v).classList.toggle("active", v === view));
+      STATE.graphSelectedId = null;
+      computeGraphLayout();
+      renderFamilyGraph();
+    }
+
+    function onGraphOptionChange() {
+      computeGraphLayout();
+      renderFamilyGraph();
+    }
+
+    function selectGraphNode(nodeId) {
+      STATE.graphSelectedId = (STATE.graphSelectedId === nodeId) ? null : nodeId;
+      renderFamilyGraph();
+    }
+
+    function filterGraphByCategory(cat) {
+      STATE.graphCategoryFilter = (STATE.graphCategoryFilter === cat) ? null : cat;
+      renderFamilyGraph();
+    }
+
+    function resetGraphView() {
+      STATE.graphPan = { x: 0, y: 0, zoom: 1 };
+      STATE.graphCategoryFilter = null;
+      STATE.graphSelectedId = null;
+      computeGraphLayout();
+      renderFamilyGraph();
+    }
+
+    function zoomGraph(factor) {
+      const nextZ = Math.max(0.35, Math.min(3.5, STATE.graphPan.zoom * factor));
+      const cx = 550, cy = 330;
+      STATE.graphPan.x = cx - ((cx - STATE.graphPan.x) * (nextZ / STATE.graphPan.zoom));
+      STATE.graphPan.y = cy - ((cy - STATE.graphPan.y) * (nextZ / STATE.graphPan.zoom));
+      STATE.graphPan.zoom = nextZ;
+      applyGraphTransform();
+    }
+
+    function applyGraphTransform() {
+      const vp = document.getElementById("graph-viewport");
+      if (vp) {
+        vp.setAttribute("transform", `translate(${STATE.graphPan.x.toFixed(1)}, ${STATE.graphPan.y.toFixed(1)}) scale(${STATE.graphPan.zoom.toFixed(3)})`);
+      }
+    }
+
+    function computeGraphLayout() {
+      const g = STATE.graphData;
+      if (!g) return;
+      const showRouting = document.getElementById("graph-show-routing").checked;
+      const pos = {};
+      const W = 1100, H = 660;
+
+      if (STATE.graphView === "bipartite") {
+        const inputs = (g.schema_nodes || []).filter(n => n.kind === "input" && (showRouting || !n.routing_only));
+        const policies = [...(g.policy_nodes || [])];
+        const decisions = (g.schema_nodes || []).filter(n => n.kind === "decision" && (showRouting || !n.routing_only));
+        inputs.sort((a, b) => b.degree - a.degree || a.field.localeCompare(b.field));
+        decisions.sort((a, b) => b.degree - a.degree || a.field.localeCompare(b.field));
+
+        const placeCol = (arr, x) => {
+          const span = Math.max(H - 60, arr.length * 24);
+          const topY = (H - span) / 2 + 12;
+          arr.forEach((n, idx) => {
+            const y = arr.length === 1 ? H / 2 : topY + (idx * (span - 24)) / (arr.length - 1);
+            pos[n.id] = { x, y };
+          });
+        };
+        placeCol(inputs, 195);
+        placeCol(policies, 550);
+        placeCol(decisions, 905);
+        STATE.graphPositions = pos;
+        STATE.graphPan = { x: 0, y: 0, zoom: inputs.length > 26 || policies.length > 26 ? 0.85 : 1 };
+        return;
+      }
+
+      // Policy Coupling clustered spring layout
+      const pNodes = g.policy_nodes || [];
+      const cats = (g.summary && g.summary.categories) || [];
+      const byCat = {};
+      pNodes.forEach(n => { (byCat[n.category] = byCat[n.category] || []).push(n); });
+      const catNames = Object.keys(byCat);
+
+      pNodes.forEach((n, idx) => {
+        if (pNodes.length <= 4) {
+          const ang = (2 * Math.PI * idx) / Math.max(1, pNodes.length) - Math.PI / 2;
+          pos[n.id] = { x: W / 2 + 210 * Math.cos(ang), y: H / 2 + 160 * Math.sin(ang), vx: 0, vy: 0 };
+        } else {
+          const cIdx = Math.max(0, catNames.indexOf(n.category));
+          const cAng = (2 * Math.PI * cIdx) / Math.max(1, catNames.length) - Math.PI / 2;
+          const cx = W / 2 + 260 * Math.cos(cAng);
+          const cy = H / 2 + 175 * Math.sin(cAng);
+          const sibs = byCat[n.category];
+          const sIdx = sibs.indexOf(n);
+          const sAng = (2 * Math.PI * sIdx) / Math.max(1, sibs.length);
+          const r = sibs.length === 1 ? 0 : 44 + Math.min(55, sibs.length * 6);
+          pos[n.id] = { x: cx + r * Math.cos(sAng), y: cy + r * Math.sin(sAng), vx: 0, vy: 0 };
+        }
+      });
+
+      const activeEdges = (g.coupling_edges || []).filter(e => showRouting || e.kind !== "routing_only");
+      if (pNodes.length > 3) {
+        const iters = 130;
+        for (let step = 0; step < iters; step++) {
+          const kRepel = 2900;
+          for (let i = 0; i < pNodes.length; i++) {
+            const a = pos[pNodes[i].id];
+            for (let j = i + 1; j < pNodes.length; j++) {
+              const b = pos[pNodes[j].id];
+              let dx = a.x - b.x;
+              let dy = a.y - b.y;
+              let dist2 = dx * dx + dy * dy + 0.01;
+              let dist = Math.sqrt(dist2);
+              if (dist < 220) {
+                const f = kRepel / dist2;
+                const fx = (dx / dist) * f;
+                const fy = (dy / dist) * f;
+                a.vx += fx; a.vy += fy;
+                b.vx -= fx; b.vy -= fy;
+              }
+            }
+          }
+          activeEdges.forEach(e => {
+            const a = pos[e.source];
+            const b = pos[e.target];
+            if (!a || !b) return;
+            const dx = b.x - a.x;
+            const dy = b.y - a.y;
+            const dist = Math.sqrt(dx * dx + dy * dy) || 1;
+            const targetLen = e.kind === "shared_decision" ? 135 : 175;
+            const strength = e.kind === "shared_decision" ? 0.045 : 0.022;
+            const f = (dist - targetLen) * strength;
+            const fx = (dx / dist) * f;
+            const fy = (dy / dist) * f;
+            a.vx += fx; a.vy += fy;
+            b.vx -= fx; b.vy -= fy;
+          });
+          pNodes.forEach(n => {
+            const p = pos[n.id];
+            p.vx += (W / 2 - p.x) * 0.008;
+            p.vy += (H / 2 - p.y) * 0.008;
+            p.x = Math.max(55, Math.min(W - 55, p.x + Math.max(-14, Math.min(14, p.vx * 0.6))));
+            p.y = Math.max(45, Math.min(H - 45, p.y + Math.max(-14, Math.min(14, p.vy * 0.6))));
+            p.vx *= 0.45;
+            p.vy *= 0.45;
+          });
+        }
+      }
+      STATE.graphPositions = pos;
+      STATE.graphPan = { x: 0, y: 0, zoom: 1 };
+    }
+
+    function renderFamilyGraph() {
+      const g = STATE.graphData;
+      if (!g) return;
+      const svg = document.getElementById("family-graph-svg");
+      const vp = document.getElementById("graph-viewport");
+      if (!svg || !vp) return;
+
+      const showRouting = document.getElementById("graph-show-routing").checked;
+      const overlayRun = document.getElementById("graph-overlay-run").checked;
+      const search = (document.getElementById("graph-search").value || "").trim().toLowerCase();
+      const selId = STATE.graphSelectedId;
+      const catFilter = STATE.graphCategoryFilter;
+      const categories = (g.summary && g.summary.categories) || [];
+
+      const runMap = {};
+      if (overlayRun && STATE.multiLastResult && STATE.multiLastResult.family_id === g.family_id) {
+        (STATE.multiLastResult.policy_results || []).forEach(r => { runMap[r.key] = r; });
+      }
+
+      const nodes = STATE.graphView === "bipartite"
+        ? [
+            ...(g.policy_nodes || []),
+            ...(g.schema_nodes || []).filter(n => showRouting || !n.routing_only),
+          ]
+        : [...(g.policy_nodes || [])];
+
+      const edges = STATE.graphView === "bipartite"
+        ? (g.bipartite_edges || []).filter(e => showRouting || !e.routing_only)
+        : (g.coupling_edges || []).filter(e => showRouting || e.kind !== "routing_only");
+
+      const nodeMap = {};
+      nodes.forEach(n => { nodeMap[n.id] = n; });
+
+      const neighbors = new Set();
+      if (selId) {
+        neighbors.add(selId);
+        edges.forEach(e => {
+          if (e.source === selId) neighbors.add(e.target);
+          if (e.target === selId) neighbors.add(e.source);
+        });
+      }
+
+      const normTxt = s => String(s || "").toLowerCase().replace(/[\s_-]+/g, "");
+      const qRaw = search;
+      const qNorm = normTxt(search);
+      const isVisibleMatch = n => {
+        if (!n) return false;
+        if (catFilter && n.kind === "policy" && n.category !== catFilter) return false;
+        if (!qRaw) return true;
+        const fields = [n.short_label, n.title, n.id, n.search_terms, ...(n.values || [])];
+        return fields.some(val => {
+          const low = String(val || "").toLowerCase();
+          return low.includes(qRaw) || (qNorm && normTxt(low).includes(qNorm));
+        });
+      };
+
+      const matchedNodes = qRaw ? nodes.filter(isVisibleMatch) : [];
+      const sum = g.summary || {};
+      document.getElementById("graph-meta").textContent = qRaw
+        ? `${matchedNodes.length} match${matchedNodes.length === 1 ? "" : "es"} for "${search}" · ${sum.policy_count || 0} policies in scope`
+        : `${sum.policy_count || 0} policies · ${sum.shared_decision_edges || 0} decision couplings · ${sum.shared_input_edges || 0} domain-input links · ${sum.active_decision_count || 0} outputs`;
+
+      const svgNS = "http://www.w3.org/2000/svg";
+      vp.innerHTML = "";
+      const edgeLayer = document.createElementNS(svgNS, "g");
+      const nodeLayer = document.createElementNS(svgNS, "g");
+      vp.appendChild(edgeLayer);
+      vp.appendChild(nodeLayer);
+
+      edges.forEach(e => {
+        const p1 = STATE.graphPositions[e.source];
+        const p2 = STATE.graphPositions[e.target];
+        if (!p1 || !p2) return;
+        const n1 = nodeMap[e.source];
+        const n2 = nodeMap[e.target];
+        let dim = false;
+        if (selId && e.source !== selId && e.target !== selId) dim = true;
+        if (catFilter && n1 && n2 && ((n1.kind === "policy" && n1.category !== catFilter) || (n2.kind === "policy" && n2.category !== catFilter))) {
+          if (!selId) dim = true;
+        }
+        if (search) {
+          if (matchedNodes.length >= 2 && !selId) {
+            if (!isVisibleMatch(n1) || !isVisibleMatch(n2)) dim = true;
+          } else if (!isVisibleMatch(n1) && !isVisibleMatch(n2)) {
+            dim = true;
+          }
+        }
+
+        const path = document.createElementNS(svgNS, "path");
+        let dStr;
+        if (STATE.graphView === "bipartite") {
+          const mx = (p1.x + p2.x) / 2;
+          dStr = `M ${p1.x} ${p1.y} C ${mx} ${p1.y}, ${mx} ${p2.y}, ${p2.x} ${p2.y}`;
+        } else {
+          dStr = `M ${p1.x} ${p1.y} L ${p2.x} ${p2.y}`;
+        }
+        path.setAttribute("d", dStr);
+        path.setAttribute("fill", "none");
+        path.setAttribute("data-src", e.source);
+        path.setAttribute("data-tgt", e.target);
+
+        let stroke = "#475569";
+        let sw = 1.2;
+        if (e.kind === "shared_decision") { stroke = "#f59e0b"; sw = 2.2; }
+        else if (e.kind === "shared_input") { stroke = "#38bdf8"; sw = 1.5; path.setAttribute("stroke-dasharray", "5 4"); }
+        else if (e.kind === "writes") { stroke = "#f59e0b"; sw = 1.4; }
+        else if (e.kind === "reads") { stroke = "#38bdf8"; sw = 1.2; }
+        if (e.routing_only || e.kind === "routing_only") { stroke = "#475569"; sw = 1.0; }
+
+        path.setAttribute("stroke", stroke);
+        path.setAttribute("stroke-width", selId && !dim ? String(sw + 0.8) : String(sw));
+        path.setAttribute("opacity", dim ? "0.09" : (selId ? "0.92" : (e.kind === "shared_decision" || e.kind === "writes" ? "0.68" : "0.42")));
+
+        const titleEl = document.createElementNS(svgNS, "title");
+        if (STATE.graphView === "bipartite") {
+          titleEl.textContent = `${e.source} -> ${e.target} (${e.kind}: ${e.field})`;
+        } else {
+          const parts = [];
+          if ((e.shared_decisions || []).length) parts.push("Decisions: " + e.shared_decisions.join(", "));
+          if ((e.shared_inputs || []).length) parts.push("Inputs: " + e.shared_inputs.join(", "));
+          if ((e.routing_inputs || []).length) parts.push("Routing: " + e.routing_inputs.join(", "));
+          titleEl.textContent = `${e.source} <-> ${e.target}\n` + parts.join("\n");
+        }
+        path.appendChild(titleEl);
+        edgeLayer.appendChild(path);
+
+        // Show field label on selected coupling edges in Policy Coupling mode
+        if (STATE.graphView === "coupling" && selId && !dim) {
+          const lbl = document.createElementNS(svgNS, "text");
+          lbl.setAttribute("x", String((p1.x + p2.x) / 2));
+          lbl.setAttribute("y", String((p1.y + p2.y) / 2 - 4));
+          lbl.setAttribute("text-anchor", "middle");
+          lbl.setAttribute("fill", stroke === "#f59e0b" ? "#fde68a" : "#bae6fd");
+          lbl.setAttribute("font-size", "9.5");
+          lbl.setAttribute("font-family", "var(--mono)");
+          const txtItems = [...(e.shared_decisions || []), ...(e.shared_inputs || [])];
+          lbl.textContent = txtItems.slice(0, 2).join(", ") + (txtItems.length > 2 ? ` +${txtItems.length - 2}` : "");
+          edgeLayer.appendChild(lbl);
+        }
+      });
+
+      nodes.forEach(n => {
+        const p = STATE.graphPositions[n.id];
+        if (!p) return;
+        const dim = (selId && !neighbors.has(n.id)) ||
+                    (catFilter && n.kind === "policy" && n.category !== catFilter && !neighbors.has(n.id)) ||
+                    (search && !isVisibleMatch(n) && (!selId || !neighbors.has(n.id)));
+
+        const grp = document.createElementNS(svgNS, "g");
+        grp.setAttribute("transform", `translate(${p.x.toFixed(1)}, ${p.y.toFixed(1)})`);
+        grp.setAttribute("opacity", dim ? "0.16" : "1");
+        grp.style.cursor = "pointer";
+
+        const runRow = n.kind === "policy" ? runMap[n.id] : null;
+        let fill = "#111827";
+        let stroke = n.kind === "policy" ? categoryColor(n.category, categories) : (n.kind === "input" ? "#38bdf8" : "#f59e0b");
+        let strokeW = selId === n.id ? 3.2 : 1.8;
+        if (runRow) {
+          if (runRow.blocked || runRow.non_compliant) { fill = "#450a0a"; stroke = "#ef4444"; strokeW = 2.8; }
+          else if (runRow.hold) { fill = "#451a03"; stroke = "#f59e0b"; strokeW = 2.6; }
+          else if (runRow.triggered) { fill = "#052e16"; stroke = "#22c55e"; strokeW = 2.6; }
+        }
+
+        if (n.kind === "policy") {
+          const r = STATE.graphView === "bipartite" ? 11 : Math.max(15, Math.min(24, 13 + (n.rule_count || 1) * 0.9));
+          if (qRaw && isVisibleMatch(n)) {
+            const halo = document.createElementNS(svgNS, "circle");
+            halo.setAttribute("r", String(r + 5));
+            halo.setAttribute("fill", "none");
+            halo.setAttribute("stroke", "#38bdf8");
+            halo.setAttribute("stroke-width", "2.5");
+            halo.setAttribute("opacity", "0.95");
+            grp.appendChild(halo);
+          }
+          const circ = document.createElementNS(svgNS, "circle");
+          circ.setAttribute("r", String(r));
+          circ.setAttribute("fill", fill);
+          circ.setAttribute("stroke", stroke);
+          circ.setAttribute("stroke-width", String(strokeW));
+          grp.appendChild(circ);
+
+          const txt = document.createElementNS(svgNS, "text");
+          txt.setAttribute("text-anchor", "middle");
+          txt.setAttribute("dy", "3.5");
+          txt.setAttribute("fill", "#f8fafc");
+          txt.setAttribute("font-size", r >= 18 ? "10.5" : "9.5");
+          txt.setAttribute("font-weight", "700");
+          txt.setAttribute("font-family", "var(--mono)");
+          txt.textContent = n.short_label;
+          grp.appendChild(txt);
+        } else {
+          const rect = document.createElementNS(svgNS, "rect");
+          const w = 176, h = 18;
+          rect.setAttribute("x", String(-w / 2));
+          rect.setAttribute("y", String(-h / 2));
+          rect.setAttribute("width", String(w));
+          rect.setAttribute("height", String(h));
+          rect.setAttribute("rx", "5");
+          rect.setAttribute("fill", "#0b1222");
+          rect.setAttribute("stroke", stroke);
+          rect.setAttribute("stroke-width", String(selId === n.id ? 2.5 : 1.2));
+          grp.appendChild(rect);
+
+          const txt = document.createElementNS(svgNS, "text");
+          txt.setAttribute("text-anchor", "middle");
+          txt.setAttribute("dy", "3.5");
+          txt.setAttribute("fill", n.kind === "input" ? "#bae6fd" : "#fde68a");
+          txt.setAttribute("font-size", "9.5");
+          txt.setAttribute("font-family", "var(--mono)");
+          const lblTxt = n.field.length > 26 ? n.field.slice(0, 24) + ".." : n.field;
+          txt.textContent = `${lblTxt} (${n.degree})`;
+          grp.appendChild(txt);
+        }
+
+        const titleEl = document.createElementNS(svgNS, "title");
+        titleEl.textContent = n.kind === "policy"
+          ? `${n.title}\nCategory: ${n.category}\nRules: ${n.rule_count}\nWrites: ${(n.decisions_written || []).join(", ")}`
+          : `${n.field} (${n.kind})\n${n.description || ""}\nPolicies (${n.degree}): ${(n.connected_policies || []).join(", ")}`;
+        grp.appendChild(titleEl);
+
+        grp.addEventListener("pointerdown", ev => {
+          ev.stopPropagation();
+          STATE._dragNode = { id: n.id, startX: ev.clientX, startY: ev.clientY, origX: p.x, origY: p.y, moved: false };
+        });
+        grp.addEventListener("click", ev => {
+          ev.stopPropagation();
+          if (STATE._suppressClick) return;
+          selectGraphNode(n.id);
+        });
+        nodeLayer.appendChild(grp);
+      });
+
+      applyGraphTransform();
+      renderGraphInspector(nodeMap, edges, runMap, matchedNodes, qRaw);
+      if (!document.getElementById("graph-mermaid-wrap").classList.contains("hidden")) {
+        document.getElementById("graph-mermaid-box").textContent = buildMermaidForGraph(edges, nodeMap);
+      }
+    }
+
+    function renderGraphInspector(nodeMap, edges, runMap, matchedNodes, searchStr) {
+      const g = STATE.graphData;
+      const box = document.getElementById("graph-inspector");
+      const clearBtn = document.getElementById("graph-clear-btn");
+      const titleEl = document.getElementById("graph-insp-title");
+      const selId = STATE.graphSelectedId;
+      const categories = (g.summary && g.summary.categories) || [];
+
+      if (!selId || !nodeMap[selId]) {
+        titleEl.textContent = searchStr ? `Matches (${(matchedNodes || []).length})` : "Family Graph Summary";
+        clearBtn.classList.add("hidden");
+        const sum = g.summary || {};
+
+        const matchesHtml = searchStr
+          ? `<div><div class="subtitle" style="margin-bottom:5px;">Matching Nodes for "${escapeHtml(searchStr)}" (Click to Isolate):</div><div class="graph-stat-list">${
+              (matchedNodes || []).length
+                ? matchedNodes.map(mn => `<button class="graph-item-btn" onclick="selectGraphNode(${escapeHtml(JSON.stringify(mn.id))})"><span><strong>${escapeHtml(mn.short_label)}</strong> <span class="subtitle">${escapeHtml(mn.kind === 'policy' ? mn.title : mn.kind)}</span></span><span class="pill sm ok">match</span></button>`).join("")
+                : '<span class="subtitle">No visible nodes match. Try switching Scope to All 52 TMU Policies or checking Role/Topic Edges.</span>'
+            }</div></div>`
+          : "";
+
+        const catHtml = categories.map(cat => {
+          const active = STATE.graphCategoryFilter === cat;
+          const col = categoryColor(cat, categories);
+          return `<button class="sample-chip" style="border-color:${active ? '#fff' : col}; background:${active ? 'rgba(56,189,248,0.18)' : 'var(--panel-2)'};" onclick="filterGraphByCategory(${escapeHtml(JSON.stringify(cat))})"><span class="legend-dot" style="background:${col};"></span>${escapeHtml(cat)}</button>`;
+        }).join(" ");
+
+        const decHubs = (sum.top_decisions || []).map(d =>
+          `<button class="graph-item-btn" onclick="jumpToSchemaNode('dec:${escapeHtml(d.field)}')"><code class="inline">${escapeHtml(d.field)}</code><span class="pill sm warn">${d.degree} policies</span></button>`
+        ).join("");
+        const inHubs = (sum.top_inputs || []).slice(0, 6).map(d =>
+          `<button class="graph-item-btn" onclick="jumpToSchemaNode('in:${escapeHtml(d.field)}')"><code class="inline">${escapeHtml(d.field)}</code><span class="pill sm">${d.degree} policies</span></button>`
+        ).join("");
+
+        box.innerHTML = `
+          ${matchesHtml}
+          <div class="kv-grid" style="grid-template-columns:1fr 1fr;">
+            <div class="kv-item"><div class="kv-k">Policies</div><div class="kv-v">${sum.policy_count || 0}</div></div>
+            <div class="kv-item"><div class="kv-k">Decision Couplings</div><div class="kv-v">${sum.shared_decision_edges || 0}</div></div>
+            <div class="kv-item"><div class="kv-k">Active Inputs</div><div class="kv-v">${sum.active_input_count || 0}</div></div>
+            <div class="kv-item"><div class="kv-k">Active Decisions</div><div class="kv-v">${sum.active_decision_count || 0}</div></div>
+          </div>
+          <div><div class="subtitle" style="margin-bottom:5px;">Governance Categories (Click to Filter):</div><div class="chips">${catHtml}</div></div>
+          <div><div class="subtitle" style="margin-bottom:5px;">Top Shared Decision Hubs:</div><div class="graph-stat-list">${decHubs || '<span class="subtitle">None</span>'}</div></div>
+          <div><div class="subtitle" style="margin-bottom:5px;">Top Domain Input Hubs:</div><div class="graph-stat-list">${inHubs || '<span class="subtitle">None</span>'}</div></div>
+        `;
+        return;
+      }
+
+      const n = nodeMap[selId];
+      clearBtn.classList.remove("hidden");
+      if (n.kind === "policy") {
+        titleEl.textContent = n.short_label + " Inspector";
+        const runRow = runMap[n.id];
+        let runBadge = "";
+        if (runRow) {
+          const bCls = (runRow.blocked || runRow.non_compliant) ? "err" : (runRow.hold ? "warn" : (runRow.triggered ? "ok" : ""));
+          const bTxt = runRow.blocked ? "BLOCKED" : (runRow.non_compliant ? "NON-COMPLIANT" : (runRow.hold ? "HOLD" : (runRow.triggered ? "TRIGGERED" : "DEFAULT")));
+          runBadge = `<span class="pill ${bCls}">Last Tab 3 Run: ${bTxt}</span>`;
+        }
+
+        const peerEdges = (g.coupling_edges || []).filter(e =>
+          (e.source === n.id || e.target === n.id) &&
+          (document.getElementById("graph-show-routing").checked || e.kind !== "routing_only")
+        );
+        peerEdges.sort((a, b) => b.weight - a.weight);
+
+        const peersHtml = peerEdges.map(e => {
+          const otherId = e.source === n.id ? e.target : e.source;
+          const other = (g.policy_nodes || []).find(x => x.id === otherId);
+          const shared = [...(e.shared_decisions || []), ...(e.shared_inputs || [])];
+          const cls = e.kind === "shared_decision" ? "warn" : "";
+          return `<button class="graph-item-btn" onclick="selectGraphNode(${escapeHtml(JSON.stringify(otherId))})"><span><strong>${escapeHtml(other ? other.short_label : otherId)}</strong> <span class="subtitle">${escapeHtml(shared.slice(0, 2).join(", "))}</span></span><span class="pill sm ${cls}">${e.kind === 'shared_decision' ? 'decision' : 'input'}</span></button>`;
+        }).join("");
+
+        const decChips = (n.decisions_written || []).map(df =>
+          `<button class="sample-chip" style="border-color:#f59e0b;" onclick="jumpToSchemaNode('dec:${escapeHtml(df)}')">${escapeHtml(df)}</button>`
+        ).join("");
+        const inChips = (n.inputs_read || []).map(inf =>
+          `<button class="sample-chip" style="border-color:#38bdf8;" onclick="jumpToSchemaNode('in:${escapeHtml(inf)}')">${escapeHtml(inf)}</button>`
+        ).join("");
+
+        box.innerHTML = `
+          <div><strong>${escapeHtml(n.title)}</strong><div class="subtitle">${escapeHtml(n.category)} · ${n.rule_count} rules</div></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+            ${runBadge}
+            <button class="btn" style="padding:6px 11px; font-size:12px;" onclick="openPolicyInTab1(${escapeHtml(JSON.stringify(n.policy_key))})">Open in Tab 1 Inspector &rarr;</button>
+          </div>
+          <div><div class="subtitle" style="margin-bottom:4px;">Governs Decisions (${(n.decisions_written || []).length}):</div><div class="chips">${decChips || '--'}</div></div>
+          <div><div class="subtitle" style="margin-bottom:4px;">Reads Inputs (${(n.inputs_read || []).length}):</div><div class="chips">${inChips || '--'}</div></div>
+          <div><div class="subtitle" style="margin-bottom:4px;">Connected Policies (${peerEdges.length}):</div><div class="graph-stat-list">${peersHtml || '<span class="subtitle">No visible edges (toggle routing edges to inspect shared topic/role).</span>'}</div></div>
+        `;
+      } else {
+        titleEl.textContent = n.kind === "input" ? "Input Field Hub" : "Decision Field Hub";
+        const polButtons = (n.connected_policies || []).map(pk => {
+          const pn = (g.policy_nodes || []).find(x => x.id === pk);
+          return `<button class="graph-item-btn" onclick="selectGraphNode(${escapeHtml(JSON.stringify(pk))})"><span><strong>${escapeHtml(pn ? pn.short_label : pk)}</strong> <span class="subtitle">${escapeHtml(pn ? pn.title : '')}</span></span><span class="pill sm">${pn ? pn.rule_count : 0}r</span></button>`;
+        }).join("");
+        const enumVals = Array.isArray(n.values) ? n.values : [];
+        const enumHtml = enumVals.length
+          ? `<div><div class="subtitle" style="margin-bottom:4px;">Allowed Enum Values (${enumVals.length}) — click to filter policies:</div><div class="chips">${enumVals.map(ev => `<button class="sample-chip" style="border-color:#38bdf8;" onclick="filterGraphByEnumValue(${escapeHtml(JSON.stringify(ev))})">${escapeHtml(ev)}</button>`).join("")}</div></div>`
+          : "";
+        box.innerHTML = `
+          <div><code class="inline" style="font-size:13px;">${escapeHtml(n.field)}</code><div class="subtitle">${escapeHtml(n.type)}${n.unit ? ' · ' + escapeHtml(n.unit) : ''} · default: ${escapeHtml(JSON.stringify(n.default))}</div></div>
+          <div style="color:#cbd5e1;">${escapeHtml(n.description || "No description.")}</div>
+          ${enumHtml}
+          <div><div class="subtitle" style="margin-bottom:4px;">Connected Policies (${(n.connected_policies || []).length}):</div><div class="graph-stat-list">${polButtons}</div></div>
+        `;
+      }
+    }
+
+    function jumpToSchemaNode(nodeId) {
+      if (STATE.graphView !== "bipartite") {
+        STATE.graphView = "bipartite";
+        ["coupling", "bipartite"].forEach(v => document.getElementById("gv-" + v).classList.toggle("active", v === "bipartite"));
+        if (nodeId.startsWith("in:") || nodeId.startsWith("dec:")) {
+          const sc = (STATE.graphData.schema_nodes || []).find(n => n.id === nodeId);
+          if (sc && sc.routing_only) document.getElementById("graph-show-routing").checked = true;
+        }
+        computeGraphLayout();
+      }
+      STATE.graphSelectedId = nodeId;
+      renderFamilyGraph();
+    }
+
+    async function openPolicyInTab1(policyKey) {
+      const gFam = document.getElementById("graph-family-select").value;
+      const tab1Fam = document.getElementById("family-select");
+      if (tab1Fam.value !== gFam) {
+        tab1Fam.value = gFam;
+        await onFamilyChange();
+      }
+      const fam = STATE.families.find(f => f.id === gFam);
+      if (fam) {
+        const match = (fam.policies || []).find(it => it.tmu_key === policyKey || it.fannie_key === policyKey || it.preset_id === policyKey);
+        if (match) {
+          document.getElementById("policy-select").value = match.item_id;
+          await loadSelectedPolicy();
+        }
+      }
+      switchTab("inspect");
+    }
+
+    function buildMermaidForGraph(edges, nodeMap) {
+      const lines = ["flowchart LR"];
+      const seen = new Set();
+      edges.slice(0, 60).forEach(e => {
+        const a = e.source.replace(/[^a-zA-Z0-9_]/g, "_");
+        const b = e.target.replace(/[^a-zA-Z0-9_]/g, "_");
+        const n1 = nodeMap[e.source];
+        const n2 = nodeMap[e.target];
+        if (n1 && !seen.has(a)) { lines.push(`  ${a}["${(n1.short_label || n1.id).replace(/"/g, "'")}"]`); seen.add(a); }
+        if (n2 && !seen.has(b)) { lines.push(`  ${b}["${(n2.short_label || n2.id).replace(/"/g, "'")}"]`); seen.add(b); }
+        const lbl = e.field || [...(e.shared_decisions || []), ...(e.shared_inputs || [])][0] || e.kind;
+        lines.push(`  ${a} -->|${lbl}| ${b}`);
+      });
+      if (edges.length > 60) lines.push(`  %% ... ${edges.length - 60} more edges omitted for readability`);
+      return lines.join("\n");
+    }
+
+    function toggleMermaidExport() {
+      const wrap = document.getElementById("graph-mermaid-wrap");
+      wrap.classList.toggle("hidden");
+      if (!wrap.classList.contains("hidden")) renderFamilyGraph();
+    }
+
+    function filterGraphByEnumValue(enumVal) {
+      document.getElementById("graph-search").value = enumVal;
+      STATE.graphSelectedId = null;
+      if (STATE.graphView !== "coupling") {
+        STATE.graphView = "coupling";
+        ["coupling", "bipartite"].forEach(v => document.getElementById("gv-" + v).classList.toggle("active", v === "coupling"));
+        computeGraphLayout();
+      }
+      renderFamilyGraph();
+    }
+
+    function toggleGraphOntology() {
+      const panel = document.getElementById("graph-ontology-panel");
+      panel.classList.toggle("hidden");
+      const btn = document.getElementById("btn-graph-ont");
+      const open = !panel.classList.contains("hidden");
+      btn.style.borderColor = open ? "var(--accent)" : "var(--border)";
+      if (open) {
+        renderGraphOntologyPanel();
+        panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    }
+
+    function renderGraphOntologyPanel() {
+      const famId = document.getElementById("graph-family-select").value;
+      const fam = (STATE.families || []).find(f => f.id === famId);
+      const ont = fam && fam.ontology;
+      if (!ont) return;
+
+      const q = (document.getElementById("graph-ont-search").value || "").trim().toLowerCase();
+      const inFields = ont.input_fields || [];
+      const decFields = ont.decision_fields || [];
+      document.getElementById("graph-ont-title").textContent = `${ont.domain_name || fam.name} (v${ont.version || "1.0"})`;
+      document.getElementById("graph-ont-meta").textContent =
+        `domain_id: ${ont.domain_id} · ${inFields.length} input fields · ${decFields.length} decision fields`;
+
+      const matchField = f => {
+        if (!q) return true;
+        return [f.name, f.type, f.description, f.unit, ...(f.values || [])].some(x => String(x || "").toLowerCase().includes(q));
+      };
+
+      const renderList = (arr, kindPrefix, accentColor) => {
+        const filtered = arr.filter(matchField);
+        if (!filtered.length) return '<span class="subtitle">No matching fields.</span>';
+        return filtered.map(f => {
+          const vals = Array.isArray(f.values) ? f.values : [];
+          const chips = vals.length
+            ? `<div class="chips" style="margin-top:6px;">${vals.map(v => `<button class="sample-chip" style="font-size:11px; padding:2px 8px;" onclick="filterGraphByEnumValue(${escapeHtml(JSON.stringify(v))})">${escapeHtml(v)}</button>`).join("")}</div>`
+            : "";
+          return `
+            <div class="kv-item" style="padding:9px 11px;">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+                <code class="inline" style="color:${accentColor}; font-weight:700;">${escapeHtml(f.name)}</code>
+                <div style="display:flex; gap:6px; align-items:center;">
+                  <span class="pill sm">${escapeHtml(f.type)}${f.unit ? " · " + escapeHtml(f.unit) : ""}</span>
+                  <span class="pill sm">default: ${escapeHtml(JSON.stringify(f.default))}</span>
+                  <button class="btn secondary" style="padding:2px 7px; font-size:10.5px;" onclick="jumpToSchemaNode('${kindPrefix}:${escapeHtml(f.name)}')">Graph &rarr;</button>
+                </div>
+              </div>
+              <div class="subtitle" style="margin-top:4px; font-size:11.5px;">${escapeHtml(f.description || "")}</div>
+              ${chips}
+            </div>
+          `;
+        }).join("");
+      };
+
+      document.getElementById("graph-ont-inputs").innerHTML = renderList(inFields, "in", "#7dd3fc");
+      document.getElementById("graph-ont-decisions").innerHTML = renderList(decFields, "dec", "#fde68a");
+    }
+
+    function copyMermaidText() {
+      const txt = document.getElementById("graph-mermaid-box").textContent || "";
+      if (navigator.clipboard) navigator.clipboard.writeText(txt);
+    }
+
+    function initGraphPanZoomHandlers() {
+      const wrap = document.getElementById("graph-svg-wrap");
+      if (!wrap || wrap.dataset.bound) return;
+      wrap.dataset.bound = "1";
+      let panning = null;
+
+      wrap.addEventListener("pointerdown", ev => {
+        if (STATE._dragNode) return;
+        panning = { startX: ev.clientX, startY: ev.clientY, origX: STATE.graphPan.x, origY: STATE.graphPan.y, moved: false };
+        wrap.classList.add("dragging");
+      });
+
+      window.addEventListener("pointermove", ev => {
+        if (STATE._dragNode) {
+          const dn = STATE._dragNode;
+          const rect = wrap.getBoundingClientRect();
+          const scaleX = 1100 / Math.max(1, rect.width);
+          const scaleY = 660 / Math.max(1, rect.height);
+          const dx = ((ev.clientX - dn.startX) * scaleX) / STATE.graphPan.zoom;
+          const dy = ((ev.clientY - dn.startY) * scaleY) / STATE.graphPan.zoom;
+          if (Math.abs(dx) > 3 || Math.abs(dy) > 3) dn.moved = true;
+          if (dn.moved && STATE.graphPositions[dn.id]) {
+            STATE.graphPositions[dn.id].x = dn.origX + dx;
+            STATE.graphPositions[dn.id].y = dn.origY + dy;
+            renderFamilyGraph();
+          }
+          return;
+        }
+        if (panning) {
+          const rect = wrap.getBoundingClientRect();
+          const scaleX = 1100 / Math.max(1, rect.width);
+          const scaleY = 660 / Math.max(1, rect.height);
+          const dx = (ev.clientX - panning.startX) * scaleX;
+          const dy = (ev.clientY - panning.startY) * scaleY;
+          if (Math.abs(dx) > 3 || Math.abs(dy) > 3) panning.moved = true;
+          STATE.graphPan.x = panning.origX + dx;
+          STATE.graphPan.y = panning.origY + dy;
+          applyGraphTransform();
+        }
+      });
+
+      window.addEventListener("pointerup", () => {
+        if (STATE._dragNode) {
+          if (STATE._dragNode.moved) {
+            STATE._suppressClick = true;
+            setTimeout(() => { STATE._suppressClick = false; }, 50);
+          }
+          STATE._dragNode = null;
+        }
+        if (panning) {
+          if (!panning.moved && STATE.graphSelectedId) {
+            selectGraphNode(null);
+          }
+          panning = null;
+          wrap.classList.remove("dragging");
+        }
+      });
+
+      wrap.addEventListener("wheel", ev => {
+        ev.preventDefault();
+        zoomGraph(ev.deltaY < 0 ? 1.12 : 0.89);
+      }, { passive: false });
+    }
+
+    init();
+  </script>
+</body>
+</html>

@@ -1,0 +1,385 @@
+{
+  "prose": "# B7-1-01: Provision of Mortgage Insurance\n\n# B7-1-01, Provision of Mortgage Insurance (04/02/2025)\n\nIntroduction This topic contains information on mortgage insurance, including:\n\n* General Requirements\n\n* Use of Approved Forms\n\n* LTV Ratio Determination in New York State\n\n* Payment of Mortgage Insurance Premiums\n\n* Mortgage Insurability\n\n* Prohibition of Certain Mortgage Insurance Agreements\n\n#### General Requirements\n\nLenders must ensure that any mortgage insurance Fannie Mae requires for a mortgage loan is in place. Lenders must obtain and be able to produce evidence of any required mortgage insurance or loan guaranty.\n\nUnless the lender has provided another charter-compliant form of credit enhancement, the lender must obtain a primary mortgage insurance policy for a conventional first mortgage loan that has an LTV ratio greater than 80% at the time it is purchased for Fannie Mae\u2019s portfolio or securitized. (For this purpose, the LTV ratio is calculated based upon the unpaid principal balance of the mortgage loan at the time it is purchased or securitized by Fannie Mae.)\n\nFor a purchase money loan, the value used in determining the LTV ratio is the lower of the sales price or the appraised value of the security property.\n\nFor a refinance loan, the value used in originating the loan can be derived from an appraisal, AVM, or other acceptable method.\n\nConventional mortgages may be insured by private mortgage insurers or state or local insuring agencies that have been approved under Fannie Mae\u2019s Qualified Mortgage Insurer Approval Requirements to insure loans sold to or serviced for Fannie Mae. For a listing of the eligible conventional mortgage insurers and their associated mortgage insurance codes, see Approved Mortgage Insurers and Related Identifiers. The website is the definitive source for approved mortgage insurers.\n\nThe form of mortgage insurance policy, including any endorsements, must be acceptable to Fannie Mae.\n\n#### Use of Approved Forms\n\nLenders are responsible for ensuring that only Fannie Mae-approved mortgage insurance forms and related endorsements and other forms (Forms) are used in connection with individual loans sold to or securitized by Fannie Mae. These Forms provide the terms of mortgage insurance coverage on individual loans. A list of Fannie Mae-approved Forms for each insurance provider is available on Fannie Mae\u2019s website \u2013 see Approved Mortgage Insurance Forms.\n\nAny mortgage loan sold to or securitized by Fannie Mae that requires primary mortgage insurance (or is delivered with primary mortgage insurance even though not required) and has a loan application date on or after October 1, 2014, must be insured under one of the Fannie Mae-approved Forms. If such loan is insured under any pre-existing forms or agreements between lenders and mortgage insurers, the loan is not eligible for sale to Fannie Mae, and is subject to repurchase if identified after acquisition by Fannie Mae.\n\nAny mortgage loan sold to or securitized by Fannie Mae that requires primary mortgage insurance (or is delivered with primary mortgage insurance even though not required) and has a loan application date prior to October 1, 2014, may be insured under either\n\n* one of the Fannie Mae-approved Forms; or\n\n* any pre-existing forms and agreements between lenders and mortgage insurers, as long as the lender first confirms with the mortgage insurer that such forms and agreements were approved by Fannie Mae for use at the time of the loan application date.\n\n#### LTV Ratio Determination in New York State\n\nUnder a New York statute, a mortgage insurer must issue mortgage insurance based on a determination of the \u201cfair market value\u201d of the property. The term \u201cfair market value\u201d is not defined in the statute, but has been defined by the New York insurance regulator as being the \u201cappraised value.\u201d Per the statute, for co-op properties, the issuance of mortgage insurance must be based on the \u201cpurchase price of the ownership interest and the proprietary lease.\u201d\n\nAs a result, the determination of value for properties in New York is different from Fannie Mae\u2019s standard definition of value that is used to calculate the LTV ratio. The following table identifies the value calculation that is to be used for mortgage loans secured by properties in New York for policies that are based on the LTV ratio.\n\n| LTV Ratio Calculation | Policy |\n\n| LTV ratio based on the appraised value for non-co-op properties | Lenders must base their determination of when mortgage insurance is required solely on the appraised value of the property. If the appraised value of the property exceeds the sales price, this determination may result in mortgage insurance not being placed on a mortgage loan as would otherwise be required using Fannie Mae\u2019s standard definition.If this calculation results in mortgage insurance not being placed on the loan where mortgage insurance would otherwise have been required using Fannie Mae\u2019s standard definition, the lender must deliver the loan to Fannie Mae using the MI Absence Reason Type of \u201cNo MI Based On Original LTV\u201d (Sort ID 429). |\n\n| LTV ratio based on the sales price for co-op properties | For purchase transactions, except as provided below, lenders must base their determination of when mortgage insurance is required solely on the sales price for the co-op property. If the sales price of the property is more than the appraised value, this determination may result in mortgage insurance not being placed on a mortgage loan as would otherwise be required using Fannie Mae\u2019s standard definition.Exception: if mortgage insurance would be required based on sales price of the property butthe sales price is less than the appraised value at the time the loan is made, andthe LTV ratio based on that appraised value is 75% or less (or the current percentage specified under Section 6503(d) of the New York Insurance law for continuing mortgage insurance) then mortgage insurance must not be placed on the loan.Note: For purchase transactions when the co-op property is subject to resale restrictions that terminate automatically upon foreclosure and the appraised value exceeds the sales price, lenders may use the appraised value of the property without resale restrictions, rather than the sales price when determining when mortgage insurance is required. For additional information on calculating LTV ratios on loans with resale restrictions, see B5-5.2-02, Loans with Resale Restrictions: Eligibility, Collateral and Delivery RequirementsB5-5.2-02, Loans with Resale Restrictions: Eligibility, Collateral and Delivery Requirements and B5-5.3-03, Shared Equity Transactions: Eligibility, Underwriting and Collateral RequirementsB5-5.3-03, Shared Equity Transactions: Eligibility, Underwriting and Collateral Requirements.If this calculation results in mortgage insurance not being placed on the loan where mortgage insurance would otherwise have been required using Fannie Mae\u2019s standard definition, the lender must deliver the loan to Fannie Mae using the MI Absence Reason Type of \u201cNo MI Based On Original LTV\u201d (Sort ID 429). |\n\n| LTV ratio based on the appraised value for refinances of co-op share loans | Lenders must base their determination of when mortgage insurance is required for a refinance transaction for co-op share loans solely on the appraised value. |\n\n| LTV ratio based on the lower of the sales price or appraised value (standard LTV ratio calculation) for all property types | Irrespective of the use of appraised value or sales price for determining whether mortgage insurance is required, this standard LTV ratio calculation must be used to determine the level of mortgage insurance coverage that is required on the mortgage loan. See B1-1-01, Contents of the Application PackageB1-1-01, Contents of the Application Package, and B7-1-02, Mortgage Insurance Coverage RequirementsB7-1-02, Mortgage Insurance Coverage Requirements, for additional information.The standard LTV ratio calculation must also be usedto determine whether the loan satisfies any of Fannie Mae\u2019s other eligibility criteria that are based on the LTV ratio of the loan;to determine any loan-level price adjustments derived from Fannie Mae\u2019s pricing matrix that includes LTV ratios or CLTV ratios as a risk attribute in its lookup table; andwhen the loan is delivered to Fannie Mae (Sort ID 254). (The standard LTV ratio must be delivered even if the appraised value or sales price is used to determine that mortgage insurance coverage is not required.) |\n\n#### Payment of Mortgage Insurance Premiums\n\nPremium plans for mortgage insurance may be:\n\n* monthly plans \u2013 monthly premiums from accumulated escrow deposits (with no initial payment at closing),\n\n* annual plans \u2013 an initial payment at closing to cover the first year's premium and annual renewal premiums thereafter paid from accumulated escrow deposits,\n\n* single-premium plans \u2013 lump-sum premium at closing to purchase life-of-the-mortgage coverage, or\n\n* split-premium plans \u2013 an initial payment at closing and an ongoing monthly premium from accumulated escrow deposits.\n\n#### Mortgage Insurability\n\nEach loan a lender delivers to Fannie Mae must be insurable. A mortgage is insurable if a mortgage insurer would not decline to insure it by reason of any fraud, misrepresentation, negligence, or dishonest, criminal, or knowingly wrongful act in origination or servicing, and would not be entitled to deny a claim by reason of any of the foregoing.\n\n#### Prohibition of Certain Mortgage Insurance Agreements\n\nFannie Mae prohibits lenders from entering into any agreement that modifies the terms of an approved mortgage insurance master policy on loans delivered to or intended for delivery to Fannie Mae. Prohibited agreements include, but are not limited to, agreements that directly or indirectly:\n\n* modify master policy provisions for settling of claims,\n\n* limit the right of a mortgage insurer to conduct file reviews or investigate claims,\n\n* limit the right of a mortgage insurer to rescind coverage,\n\n* rescind or modify coverage, or\n\n* restrict notice to Fannie Mae of changes in coverage status.\n\nFurther, Fannie Mae prohibits loss sharing, indemnification, settlement, or similar agreements of any kind between lenders and mortgage insurance companies that affect Fannie Mae's interest in its mortgage loans or modify the terms of an approved mortgage insurance master policy on loans delivered to or intended for delivery to Fannie Mae. Traditional captive reinsurance arrangements between a mortgage insurance company and a licensed insurer or reinsurer may be permissible so long as they do not:\n\n* affect Fannie Mae's interest in its mortgage loans, or\n\n* modify the terms of an approved mortgage insurance master policy on loans delivered to or intended for delivery to Fannie Mae.",
+  "ontology": {
+    "domain_id": "fannie_mae",
+    "domain_name": "Fannie Mae Selling Guide \u2014 Part B Starter Family (v1.0)",
+    "version": "1.0.0",
+    "input_fields": [
+      {
+        "name": "underwriting_method",
+        "type": "enum",
+        "values": [
+          "DU",
+          "Manual"
+        ],
+        "default": "DU",
+        "unit": null,
+        "description": "Loan underwriting path: Desktop Underwriter (DU) vs Manual Underwriting"
+      },
+      {
+        "name": "occupancy_type",
+        "type": "enum",
+        "values": [
+          "PrincipalResidence",
+          "SecondHome",
+          "InvestmentProperty"
+        ],
+        "default": "PrincipalResidence",
+        "unit": null,
+        "description": "Subject property occupancy classification (B2-1.1-01)"
+      },
+      {
+        "name": "transaction_type",
+        "type": "enum",
+        "values": [
+          "Purchase",
+          "LimitedCashOutRefi",
+          "CashOutRefi"
+        ],
+        "default": "Purchase",
+        "unit": null,
+        "description": "Mortgage loan purpose / transaction type (B2-1.3)"
+      },
+      {
+        "name": "property_units",
+        "type": "integer",
+        "values": [],
+        "default": 1,
+        "unit": null,
+        "description": "Number of dwelling units (1 to 4)"
+      },
+      {
+        "name": "property_type",
+        "type": "enum",
+        "values": [
+          "Standard",
+          "Condo",
+          "ManufacturedHome",
+          "MHAdvantage"
+        ],
+        "default": "Standard",
+        "unit": null,
+        "description": "Collateral property classification (affects LTV and MI coverage)"
+      },
+      {
+        "name": "amortization_type",
+        "type": "enum",
+        "values": [
+          "FixedRate",
+          "ARM"
+        ],
+        "default": "FixedRate",
+        "unit": null,
+        "description": "Mortgage amortization schedule type"
+      },
+      {
+        "name": "loan_term_years",
+        "type": "integer",
+        "values": [],
+        "default": 30,
+        "unit": "years",
+        "description": "Original mortgage amortization term in years"
+      },
+      {
+        "name": "homeready_loan",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether loan is originated under the HomeReady affordable lending program"
+      },
+      {
+        "name": "ltv_pct",
+        "type": "number",
+        "values": [],
+        "default": 80.0,
+        "unit": "%",
+        "description": "Loan-to-Value (LTV) percentage (delivered rounded up per B2-1.2-01)"
+      },
+      {
+        "name": "dti_pct",
+        "type": "number",
+        "values": [],
+        "default": 35.0,
+        "unit": "%",
+        "description": "Total Debt-to-Income (DTI) ratio percentage (B3-6-02)"
+      },
+      {
+        "name": "credit_score",
+        "type": "integer",
+        "values": [],
+        "default": 740,
+        "unit": null,
+        "description": "Representative / average median borrower credit score (B3-5.1-01)"
+      },
+      {
+        "name": "has_credit_score",
+        "type": "boolean",
+        "values": [],
+        "default": true,
+        "unit": null,
+        "description": "Whether borrower has traditional credit scores (false = nontraditional credit)"
+      },
+      {
+        "name": "reserves_months",
+        "type": "integer",
+        "values": [],
+        "default": 6,
+        "unit": "months",
+        "description": "Verified liquid financial reserves measured in months of PITIA (B3-4.1-01)"
+      },
+      {
+        "name": "financed_properties_count",
+        "type": "integer",
+        "values": [],
+        "default": 1,
+        "unit": null,
+        "description": "Total financed 1-4 unit residential properties on which borrower is personally obligated (B2-2-03)"
+      },
+      {
+        "name": "existing_mortgage_seasoning_months",
+        "type": "integer",
+        "values": [],
+        "default": 24,
+        "unit": "months",
+        "description": "Age of existing first mortgage in months prior to cash-out refinance note date (B2-1.3-03: >= 12)"
+      },
+      {
+        "name": "title_ownership_months",
+        "type": "integer",
+        "values": [],
+        "default": 24,
+        "unit": "months",
+        "description": "Months at least one borrower has been on title before disbursement (B2-1.3-03: >= 6)"
+      },
+      {
+        "name": "occupancy_move_in_days",
+        "type": "integer",
+        "values": [],
+        "default": 30,
+        "unit": "days",
+        "description": "Days after closing before borrower occupies a principal residence (B2-1.1-01: <= 60)"
+      },
+      {
+        "name": "intended_occupancy_months",
+        "type": "integer",
+        "values": [],
+        "default": 12,
+        "unit": "months",
+        "description": "Intended owner-occupancy duration in months (B2-1.1-01: >= 12)"
+      },
+      {
+        "name": "rental_income_used_for_qualifying",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether rental income from subject property is used for qualification (ineligible for Second Home)"
+      },
+      {
+        "name": "derogatory_event",
+        "type": "enum",
+        "values": [
+          "None",
+          "BankruptcyCh7Or11",
+          "BankruptcyCh13Discharge",
+          "BankruptcyCh13Dismissal",
+          "MultipleBankruptcies",
+          "Foreclosure",
+          "DeedInLieuOrShortSale"
+        ],
+        "default": "None",
+        "unit": null,
+        "description": "Most restrictive significant derogatory credit event on borrower record (B3-5.3-07)"
+      },
+      {
+        "name": "derogatory_seasoning_months",
+        "type": "integer",
+        "values": [],
+        "default": 96,
+        "unit": "months",
+        "description": "Elapsed months since discharge, dismissal, or completion of derogatory event (B3-5.3-07)"
+      },
+      {
+        "name": "extenuating_circumstances",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether documented extenuating circumstances apply to derogatory credit waiting period"
+      },
+      {
+        "name": "approved_mi_form_used",
+        "type": "boolean",
+        "values": [],
+        "default": true,
+        "unit": null,
+        "description": "Whether primary MI policy uses a Fannie Mae-approved form and eligible insurer (B7-1-01)"
+      },
+      {
+        "name": "temporary_buydown",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether loan has a temporary interest rate buydown (ineligible for CashOutRefi)"
+      },
+      {
+        "name": "delinquent_taxes_over_60_days_no_escrow",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Cash-out refi financing >60-day delinquent real estate taxes without establishing escrow"
+      }
+    ],
+    "decision_fields": [
+      {
+        "name": "occupancy_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether property occupancy and unit rules are satisfied (B2-1.1-01)"
+      },
+      {
+        "name": "ltv_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether LTV ratio meets Selling Guide & Eligibility Matrix caps (B2-1.2-01 / B3-5.3-07)"
+      },
+      {
+        "name": "cashout_refi_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether cash-out refinance seasoning and ineligible-use rules pass (B2-1.3-03)"
+      },
+      {
+        "name": "financed_properties_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether borrower's financed property count is within DU/manual limits (B2-2-03)"
+      },
+      {
+        "name": "reserves_sufficient",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether verified PITIA reserve months meet transaction/occupancy requirements (B3-4.1-01)"
+      },
+      {
+        "name": "required_reserve_months",
+        "type": "integer",
+        "default": 0,
+        "values": [],
+        "description": "Minimum PITIA reserve months required for subject property (B3-4.1-01 / B2-1.3-03)"
+      },
+      {
+        "name": "multi_property_reserve_upb_pct",
+        "type": "number",
+        "default": 0.0,
+        "values": [],
+        "description": "Additional reserve percentage applied to aggregate UPB of other financed properties (0%, 2%, 4%, 6%)"
+      },
+      {
+        "name": "credit_score_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether borrower credit score meets Fixed (620) / ARM (640) or DU eligibility (B3-5.1-01)"
+      },
+      {
+        "name": "derogatory_waiting_period_met",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether mandatory waiting period after bankruptcy/foreclosure/short-sale has elapsed (B3-5.3-07)"
+      },
+      {
+        "name": "dti_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether Debt-to-Income ratio satisfies Manual (36%/45%) or DU (50%) ceilings (B3-6-02)"
+      },
+      {
+        "name": "mortgage_insurance_required",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether conventional primary mortgage insurance is required because LTV > 80% (B7-1-01)"
+      },
+      {
+        "name": "required_mi_coverage_pct",
+        "type": "integer",
+        "default": 0,
+        "values": [],
+        "description": "Required standard primary MI coverage percentage from B7-1-02 matrix"
+      },
+      {
+        "name": "loan_deliverable",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether loan satisfies general delivery & approved MI form requirements (B7-1-01 / B2-1.2-01)"
+      }
+    ],
+    "constants": {},
+    "source_summary": "Shared family ontology covering 10 core Fannie Mae Single-Family Selling Guide Part B policies (Occupancy, LTV, Cash-Out Refinance, Financed Properties, Reserves, Credit Scores, Derogatory Waiting Periods, DTI, and MI Provision/Coverage)."
+  },
+  "cnl_rules_text": [
+    "RULE FM-B711-01: IF ltv_pct > 80.0 THEN SET mortgage_insurance_required = true ELSE SET mortgage_insurance_required = false.",
+    "RULE FM-B711-02: IF ltv_pct > 80.0 AND approved_mi_form_used == false THEN SET loan_deliverable = false ELSE SET loan_deliverable = true."
+  ],
+  "english_cnl_text": [
+    "Rule FM-B711-01: When ltv (%) exceeds 80.0, mortgage insurance is required; otherwise, mortgage insurance is not required.",
+    "Rule FM-B711-02: When ltv (%) exceeds 80.0 and approved mi form used is false, loan deliverable is false; otherwise, loan deliverable is true."
+  ],
+  "rego_source": "# Auto-compiled by PaCER from Unified CNL (fannie_mae)\npackage pacer\n\nimport future.keywords.contains\nimport future.keywords.if\nimport future.keywords.in\n\n# ---------------------------------------------------------------------------\n# 1. Default Decision Values (from Domain Ontology)\n# ---------------------------------------------------------------------------\ndefault occupancy_eligible := true\ndefault ltv_eligible := true\ndefault cashout_refi_eligible := true\ndefault financed_properties_eligible := true\ndefault reserves_sufficient := true\ndefault required_reserve_months := 0\ndefault multi_property_reserve_upb_pct := 0.0\ndefault credit_score_eligible := true\ndefault derogatory_waiting_period_met := true\ndefault dti_eligible := true\ndefault mortgage_insurance_required := false\ndefault required_mi_coverage_pct := 0\ndefault loan_deliverable := true\n\n# ---------------------------------------------------------------------------\n# 2. Compiled Policy Rules (1-to-1 with Canonical CNL)\n# ---------------------------------------------------------------------------\n# CNL FM-B711-01: RULE FM-B711-01: IF ltv_pct > 80.0 THEN SET mortgage_insurance_required = true ELSE SET mortgage_insurance_required = false.\nmortgage_insurance_required := true if {\n    input.ltv_pct > 80.0\n} else := false\n\n# CNL FM-B711-02: RULE FM-B711-02: IF ltv_pct > 80.0 AND approved_mi_form_used == false THEN SET loan_deliverable = false ELSE SET loan_deliverable = true.\nloan_deliverable := false if {\n    input.ltv_pct > 80.0\n    input.approved_mi_form_used == false\n} else := true\n\n# ---------------------------------------------------------------------------\n# 3. Rule Firing Trace & Composite Decision Output\n# ---------------------------------------------------------------------------\nfired_rules contains \"FM-B711-01\" if {\n    input.ltv_pct > 80.0\n}\nfired_rules contains \"FM-B711-02\" if {\n    input.ltv_pct > 80.0\n    input.approved_mi_form_used == false\n}\ndecision := {\n    \"occupancy_eligible\": occupancy_eligible,\n    \"ltv_eligible\": ltv_eligible,\n    \"cashout_refi_eligible\": cashout_refi_eligible,\n    \"financed_properties_eligible\": financed_properties_eligible,\n    \"reserves_sufficient\": reserves_sufficient,\n    \"required_reserve_months\": required_reserve_months,\n    \"multi_property_reserve_upb_pct\": multi_property_reserve_upb_pct,\n    \"credit_score_eligible\": credit_score_eligible,\n    \"derogatory_waiting_period_met\": derogatory_waiting_period_met,\n    \"dti_eligible\": dti_eligible,\n    \"mortgage_insurance_required\": mortgage_insurance_required,\n    \"required_mi_coverage_pct\": required_mi_coverage_pct,\n    \"loan_deliverable\": loan_deliverable\n}\n\nresult := {\n    \"decision\": decision,\n    \"fired_rules\": fired_rules,\n    \"status\": \"VERIFIED_BY_PACER_OPA\",\n}\n",
+  "test_source": "package pacer_test\n\nimport data.pacer\n\ntest_default_result_evaluates if {\n    res := pacer.result with input as {}\n    res.status == \"VERIFIED_BY_PACER_OPA\"\n}\n\ntest_fm_b711_01_0 if {\n    got := pacer.mortgage_insurance_required with input as {\"underwriting_method\": \"DU\", \"occupancy_type\": \"PrincipalResidence\", \"transaction_type\": \"Purchase\", \"property_units\": 1, \"property_type\": \"Standard\", \"amortization_type\": \"FixedRate\", \"loan_term_years\": 30, \"homeready_loan\": false, \"ltv_pct\": 81.0, \"dti_pct\": 35.0, \"credit_score\": 740, \"has_credit_score\": true, \"reserves_months\": 6, \"financed_properties_count\": 1, \"existing_mortgage_seasoning_months\": 24, \"title_ownership_months\": 24, \"occupancy_move_in_days\": 30, \"intended_occupancy_months\": 12, \"rental_income_used_for_qualifying\": false, \"derogatory_event\": \"None\", \"derogatory_seasoning_months\": 96, \"extenuating_circumstances\": false, \"approved_mi_form_used\": true, \"temporary_buydown\": false, \"delinquent_taxes_over_60_days_no_escrow\": false}\n    got == true\n}\n\ntest_fm_b711_02_1 if {\n    got := pacer.loan_deliverable with input as {\"underwriting_method\": \"DU\", \"occupancy_type\": \"PrincipalResidence\", \"transaction_type\": \"Purchase\", \"property_units\": 1, \"property_type\": \"Standard\", \"amortization_type\": \"FixedRate\", \"loan_term_years\": 30, \"homeready_loan\": false, \"ltv_pct\": 81.0, \"dti_pct\": 35.0, \"credit_score\": 740, \"has_credit_score\": true, \"reserves_months\": 6, \"financed_properties_count\": 1, \"existing_mortgage_seasoning_months\": 24, \"title_ownership_months\": 24, \"occupancy_move_in_days\": 30, \"intended_occupancy_months\": 12, \"rental_income_used_for_qualifying\": false, \"derogatory_event\": \"None\", \"derogatory_seasoning_months\": 96, \"extenuating_circumstances\": false, \"approved_mi_form_used\": false, \"temporary_buydown\": false, \"delinquent_taxes_over_60_days_no_escrow\": false}\n    got == false\n}\n",
+  "roundtrip": {
+    "passed": true,
+    "opa_check_ok": true,
+    "opa_check_error": "",
+    "opa_test_ok": true,
+    "opa_tests_passed": 3,
+    "opa_tests_total": 3,
+    "opa_test_output": "/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpn9navwyc/policy_test.rego:15:\ndata.pacer_test.test_fm_b711_02_1: PASS (176.791\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpn9navwyc/policy_test.rego:10:\ndata.pacer_test.test_fm_b711_01_0: PASS (159.208\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpn9navwyc/policy_test.rego:5:\ndata.pacer_test.test_default_result_evaluates: PASS (403.125\u00b5s)\n--------------------------------------------------------------------------------\nPASS: 3/3",
+    "ast_parity_pct": 100.0,
+    "matched_rules": 2,
+    "total_rules": 2,
+    "rule_comparisons": [
+      {
+        "rule_id": "FM-B711-01",
+        "target": "mortgage_insurance_required",
+        "original_cnl": "RULE FM-B711-01: IF ltv_pct > 80.0 THEN SET mortgage_insurance_required = true ELSE SET mortgage_insurance_required = false.",
+        "decompiled_cnl": "RULE FM-B711-01: IF ltv_pct > 80.0 THEN SET mortgage_insurance_required = true ELSE SET mortgage_insurance_required = false.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      },
+      {
+        "rule_id": "FM-B711-02",
+        "target": "loan_deliverable",
+        "original_cnl": "RULE FM-B711-02: IF ltv_pct > 80.0 AND approved_mi_form_used == false THEN SET loan_deliverable = false ELSE SET loan_deliverable = true.",
+        "decompiled_cnl": "RULE FM-B711-02: IF ltv_pct > 80.0 AND approved_mi_form_used == false THEN SET loan_deliverable = false ELSE SET loan_deliverable = true.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      }
+    ],
+    "decompiled_cnl_lines": [
+      "RULE FM-B711-01: IF ltv_pct > 80.0 THEN SET mortgage_insurance_required = true ELSE SET mortgage_insurance_required = false.",
+      "RULE FM-B711-02: IF ltv_pct > 80.0 AND approved_mi_form_used == false THEN SET loan_deliverable = false ELSE SET loan_deliverable = true."
+    ],
+    "discrepancies": []
+  },
+  "reflection_attempts": 0,
+  "llm_tokens": {
+    "prompt": 0,
+    "completion": 0
+  },
+  "total_ms": 33.26,
+  "model_used": "none",
+  "mode": "deterministic"
+}

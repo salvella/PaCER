@@ -1,0 +1,529 @@
+{
+  "prose": "# Policy 160: Approval and Presentation of Posthumous Degrees, Certificates and Diplomas\n\nPolicy Number:\n\n160\nRevision Approval Date:\nMay 5, 2026 May 31, 2016\nRevision Implementation Date:\nFall 2026\nOriginal Approval Dates:\nMarch 31, 2009\nNext Policy Review Date:\n2019\nResponsible Office:\nProvost and Vice-President Academic; and Registrar\n\n## 1. Introduction\n\nToronto Metropolitan University recognizes that there may be circumstances where it is deemed appropriate to award degrees, certificates or diplomas to students who have died while studying at the University even when the academic requirements for graduation have not all been fulfilled.\n\n## 2. Definitions\n\n2.1 Posthumous Graduation \u2013 Where the student did not complete academic requirements for graduation prior to their death but are deemed eligible to graduate posthumously.\n\n2.2 Next of kin \u2013 The family member or significant other deemed responsible by the family, including the executor of the student\u2019s estate, for advising the University on issues related to a possible posthumous graduation.\n\n2.3 Award Document - The physical representation (parchment) of the achievement of graduation.\n\n2.4 Conferral/Conferred \u2013 Formal acknowledgement and bestowment of the achievement of graduation at Convocation ceremonies by the University Chancellor. This is followed by the presentation of the award document.\n\n## 3. Awarding of Posthumous Academic Awards\n\n3.1 Request - Anyone may request the University Registrar's consideration for the approval of a posthumous graduation with a degree, certificate or diploma for a Toronto Metropolitan University student who is deceased.\n\n3.1.1 If the request is made by the next of kin, the University Registrar will assess the student\u2019s academic record to determine if the student is eligible and advise the Program Department Director/Chair of the student\u2019s eligibility status. The Provost will have the final approval of the graduation and the Vice Provost, Students will communicate the decision to the next of kin.\n\n3.1.2 If the request is made by someone other than the next of kin, the University Registrar will assess the student\u2019s academic record and advise the student\u2019s Program Department Director/Chair of the student\u2019s eligibility status. The Provost will have final approval of the graduation and the Vice Provost, Students, will contact the next of kin to determine if they wish to have graduation granted/conferred and the award document presented.\n\n3.1.3 The permission of the next of kin must be secured for the posthumous graduation to be granted.\n\n3.2 Guidelines for the Award of Posthumous Master\u2019s and PhD Degree\n\nUnfulfilled requirements shall be waived, and a posthumous Master\u2019s or PhD degree awarded if a student, at the time of death:\n\n3.2.1 was registered with a Clear academic standing; and\n\n3.2.2 had completed 75% of a course-based program (e.g. eight out of ten courses); or\n\n3.2.3 had completed 75% of a course-plus project program (e.g. may have finished the courses and not the project); or\n\n3.2.4 had made significant progress on a thesis or dissertation for a thesis-based Masters or PhD program (all coursework has been successfully completed).\n\n3.3 Guidelines for the Award of Posthumous Undergraduate Bachelor\u2019s Degree\n\nUnfulfilled requirements shall be waived, and a posthumous Bachelor\u2019s degree awarded if a student, at the time of death:\n\n3.3.1 was registered with a Clear academic standing; and\n\n3.3.2 had completed 75% of the curriculum; or had completed 50% of the curriculum of a Direct Entry or a two-year degree program.\n\n3.4 Guidelines for the Award of a Posthumous Doctor of Medicine (MD) Degree.\n\nUnfulfilled program curriculum requirements shall be waived, and a posthumous Doctor of Medicine degree awarded if a student, at the time of their death:\n\n3.4.1 was registered with a Progressing academic standing; and\n\n3.4.2 completed 75% of the curriculum.\n\n3.5 Guidelines for the Award of Posthumous Continuing Education Certificate\n\nUnfulfilled requirements shall be waived, and a posthumous Continuing Education Certificate awarded if a student, at the time of death:\n\n3.5.1 was registered with a cumulative GPA of 1.67; and\n\n3.5.2 had completed two thirds of the curriculum leading to the certificate.\n\n## 4. Process\n\n4.1 Upon receipt of proof that a student is deceased, the Registrar\u2019s Office updates the student academic record (Undergraduate, Law, Continuing Education and Yeates School of Graduate and Postdoctoral Studies students).\n\n4.2 Upon receipt of information that an undergraduate or continuing education certificate student is deceased, the Registrar\u2019s Office will assess the student academic record to determine the percentage of the in-progress program curriculum successfully completed.\n\n4.3 Upon receipt of information that a medical student is deceased, the School of Medicine will assess the student\u2019s record to determine the percentage of in-progress program curriculum successfully completed.\n\n4.4 Upon receipt of information that a graduate student is deceased, Yeates School of Graduate and Postdoctoral Studies will assess the student\u2019s academic record and determine the percentage of the in-progress program curriculum successfully completed.\n\n4.5 The assessment to determine eligibility will include the application of Grade Variations and Academic Standing Variations.\n\n4.6 Achievement of high academic standing, with Distinction etc. (3.50 minimum CGPA) will be noted on the award document and transcript.\n\n4.7 Students with \u2018Service Indicators\u2019/\u2019Holds\u2019 on their student record will be reviewed on a case by case basis.\n\n4.8 The final assessment information will then be communicated to the Vice Provost, Students by either the University Registrar (undergraduate and continuing education certificate students), the Yeates School of Graduate and Postdoctoral Studies (graduate students) or the School of Medicine (for the MD program)\n\n4.9 No action regarding consideration for posthumous graduation is required if a student has submitted an application to graduate and is eligible for graduation, but dies prior to formal approval of graduation, or after conferral of the degree, certificate or diploma.\n\n## 5. Timing and Presentation of Awards\n\n5.1 Normally, the award document will be dated and presented at the next Convocation for the student\u2019s program. If a posthumous degree, certificate or diploma is approved and the award document is presented prior to the appropriate Convocation ceremony, the date on the award document will be the month of approval of the posthumous award.\n\n5.2 The student\u2019s next of kin (or designate) may participate in the Convocation ceremony to receive the student\u2019s award document at the same time the student\u2019s classmates receive their awards.\n\n5.3 The name of the student receiving a posthumous degree, certificate or diploma will be read as usual at the next appropriate Convocation ceremony. If the next of kin (or designate) is in attendance and receiving the award document on stage, it will be mentioned that they are receiving the award document on the student\u2019s behalf. If the next of kin have chosen not to participate at the ceremony, the student\u2019s name will still be read out (with mention that it is a posthumous graduation/award).\n\n## Related University Policies and Protocols\n\nToronto Metropolitan Senate Policy #161, Student Awards Policy\n\nOffice of the Vice Provost, Students, Death of a Student Protocol",
+  "ontology": {
+    "domain_id": "tmu_senate",
+    "domain_name": "TMU Senate Policies (Aspect-Scoped Family Ontology v4.0)",
+    "version": "4.0.0",
+    "input_fields": [
+      {
+        "name": "actor_role",
+        "type": "enum",
+        "values": [
+          "Student",
+          "Instructor",
+          "TeachingAssistant",
+          "DepartmentChair",
+          "ProgramDirector",
+          "Dean",
+          "AcademicIntegrityOffice",
+          "SenateAppealsCommittee",
+          "DesignatedDecisionMaker",
+          "AcademicAccommodationSupport",
+          "Registrar",
+          "ViceProvostAcademic",
+          "SRCIntegrityOfficer"
+        ],
+        "default": "Student",
+        "unit": null,
+        "description": "Primary role of the initiator or affected university member"
+      },
+      {
+        "name": "designated_decision_maker",
+        "type": "enum",
+        "values": [
+          "Instructor",
+          "DepartmentChair",
+          "ProgramDirector",
+          "Dean",
+          "Registrar",
+          "SenateAppealsCommittee",
+          "Senate",
+          "ViceProvostAcademic",
+          "SRCIntegrityOfficer"
+        ],
+        "default": "Instructor",
+        "unit": null,
+        "description": "Authorized decision-maker or committee reviewing the matter"
+      },
+      {
+        "name": "program_level",
+        "type": "enum",
+        "values": [
+          "undergraduate",
+          "graduate",
+          "md",
+          "law",
+          "continuing_education"
+        ],
+        "default": "undergraduate",
+        "unit": null,
+        "description": "Student academic program level at TMU (orthogonal to enrolment_status)"
+      },
+      {
+        "name": "enrolment_status",
+        "type": "enum",
+        "values": [
+          "degree_program",
+          "undergrad_special",
+          "grad_special",
+          "non_degree",
+          "exchange",
+          "ovgs",
+          "audit",
+          "extended_probation"
+        ],
+        "default": "degree_program",
+        "unit": null,
+        "description": "Student enrolment or non-program registration status (explicitly distinguishes undergrad_special vs grad_special while keeping program_level orthogonal)"
+      },
+      {
+        "name": "policy_topic",
+        "type": "enum",
+        "values": [
+          "admissions",
+          "academic_integrity",
+          "course_management",
+          "grade_appeal",
+          "academic_standing",
+          "final_exam",
+          "accommodation",
+          "curriculum_governance",
+          "src_research",
+          "student_records",
+          "general"
+        ],
+        "default": "general",
+        "unit": null,
+        "description": "High-level TMU Senate governance topic"
+      },
+      {
+        "name": "admission_credential",
+        "type": "enum",
+        "values": [
+          "OSSD",
+          "OutsideOntario",
+          "Mature",
+          "PriorPostSecondary",
+          "Graduate",
+          "Other"
+        ],
+        "default": "OSSD",
+        "unit": null,
+        "description": "Applicant entrance credential or admission pathway"
+      },
+      {
+        "name": "admission_average_pct",
+        "type": "number",
+        "values": [],
+        "default": 75.0,
+        "unit": "%",
+        "description": "Applicant average (%)"
+      },
+      {
+        "name": "qualifying_courses_count",
+        "type": "integer",
+        "values": [],
+        "default": 6,
+        "unit": null,
+        "description": "Number of qualifying 4U/M or OAC courses"
+      },
+      {
+        "name": "violation_type",
+        "type": "enum",
+        "values": [
+          "none",
+          "Plagiarism",
+          "SelfPlagiarism",
+          "Cheating",
+          "ContractCheating",
+          "UnauthorizedAid",
+          "Impersonation",
+          "SubmissionOfFalseInformation",
+          "AssessmentWeightExcess",
+          "LateSyllabusIssuance",
+          "InsufficientEarlyFeedback",
+          "ExamConflict",
+          "DenialOfAccommodation",
+          "MissedAcademicConsiderationDeadline",
+          "SRCAuthorshipBreach",
+          "RetaliatoryFundingCut",
+          "ProceduralBreach",
+          "OutsideAllottedExamTime"
+        ],
+        "default": "none",
+        "unit": null,
+        "description": "Academic, procedural, or research breach classification"
+      },
+      {
+        "name": "requested_penalty",
+        "type": "enum",
+        "values": [
+          "None",
+          "EducationalRemedy",
+          "ZeroOnWork",
+          "CourseGradeF",
+          "DisciplinaryNotice",
+          "DisciplinarySuspension",
+          "Expulsion",
+          "RevocationOfDegree"
+        ],
+        "default": "EducationalRemedy",
+        "unit": null,
+        "description": "Requested disciplinary or academic sanction"
+      },
+      {
+        "name": "appeal_ground",
+        "type": "enum",
+        "values": [
+          "None",
+          "Prejudice",
+          "MedicalOrCompassionate",
+          "CourseManagement",
+          "ProceduralError",
+          "AcademicConsiderationDenied",
+          "Other"
+        ],
+        "default": "None",
+        "unit": null,
+        "description": "Formal ground cited in an appeal or consideration request"
+      },
+      {
+        "name": "appeal_level",
+        "type": "enum",
+        "values": [
+          "Instructor",
+          "DepartmentChair",
+          "Dean",
+          "SenateAppealsCommittee"
+        ],
+        "default": "DepartmentChair",
+        "unit": null,
+        "description": "Current escalation tier of an appeal"
+      },
+      {
+        "name": "prior_incidents_count",
+        "type": "integer",
+        "values": [],
+        "default": 0,
+        "unit": null,
+        "description": "Prior misconduct findings on record"
+      },
+      {
+        "name": "integrity_notice_business_days",
+        "type": "number",
+        "values": [],
+        "default": 3.0,
+        "unit": "business_days",
+        "description": "Elapsed business days to issue an academic or SRC integrity suspicion notice (Policy 60: <= 5)"
+      },
+      {
+        "name": "course_notice_business_days",
+        "type": "number",
+        "values": [],
+        "default": 5.0,
+        "unit": "business_days",
+        "description": "Advance notice in business days for course deadline or evaluation changes (Policy 166: >= 5)"
+      },
+      {
+        "name": "appeal_or_accommodation_business_days",
+        "type": "number",
+        "values": [],
+        "default": 7.0,
+        "unit": "business_days",
+        "description": "Elapsed business days to submit a grade/standing appeal, consideration, or accommodation request (Policy 168: <= 10; Policy 167: <= 3)"
+      },
+      {
+        "name": "advance_notice_months",
+        "type": "number",
+        "values": [],
+        "default": 18.0,
+        "unit": "months",
+        "description": "Advance notice in months before stringent admission or program changes take effect (Policies 1, 144, 163: >= 18)"
+      },
+      {
+        "name": "duration_hours",
+        "type": "number",
+        "values": [],
+        "default": 2.0,
+        "unit": "hours",
+        "description": "Evaluation/exam duration or minimum break/contact hours (Policies 2, 60, 135)"
+      },
+      {
+        "name": "response_sla_business_days",
+        "type": "number",
+        "values": [],
+        "default": 10,
+        "unit": "business_days",
+        "description": "Elapsed or allotted institutional SLA response window in business days"
+      },
+      {
+        "name": "assessment_weight_pct",
+        "type": "number",
+        "values": [],
+        "default": 35.0,
+        "unit": "%",
+        "description": "Weight of single course evaluation (%)"
+      },
+      {
+        "name": "curriculum_component_pct",
+        "type": "number",
+        "values": [],
+        "default": 25.0,
+        "unit": "%",
+        "description": "Program credit, honours, or core curriculum share percentage (Policies 2, 110, 160, 161)"
+      },
+      {
+        "name": "independent_assessments_count",
+        "type": "integer",
+        "values": [],
+        "default": 3,
+        "unit": null,
+        "description": "Count of independent graded course components"
+      },
+      {
+        "name": "course_repeat_count",
+        "type": "integer",
+        "values": [],
+        "default": 1,
+        "unit": null,
+        "description": "Total course attempts including repeats (Policies 170a-d: max 3 attempts / 2 repeats; Policy 168 \u00a711.8.2: > 3 requires Registrar approval)"
+      },
+      {
+        "name": "early_feedback_pct",
+        "type": "number",
+        "values": [],
+        "default": 25.0,
+        "unit": "%",
+        "description": "Graded feedback percentage returned before final drop deadline"
+      },
+      {
+        "name": "documentation_provided",
+        "type": "boolean",
+        "values": [],
+        "default": true,
+        "unit": null,
+        "description": "Whether supporting evidence/documentation was supplied"
+      },
+      {
+        "name": "senate_or_body_approval",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether Senate, ASC, GPC, or Dean variation approval was granted"
+      },
+      {
+        "name": "formal_process_requested",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether a formal/facilitated discussion, hearing, or deferral was requested"
+      },
+      {
+        "name": "extenuating_circumstances",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether documented medical/compassionate or extenuating circumstances apply"
+      },
+      {
+        "name": "is_research_or_ethics_sensitive",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether supervised research, group suspicion, REB ethics, or human-rights issues apply"
+      }
+    ],
+    "decision_fields": [
+      {
+        "name": "admission_or_standing_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Admission, readmission, or academic standing eligibility outcome (Policies 1, 170a-d)"
+      },
+      {
+        "name": "course_management_compliant",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether syllabus, weight caps (<=65%/50%), >=2 assessments, >=20% feedback, and 5-day notices comply (Policy 166/135)"
+      },
+      {
+        "name": "exam_or_assessment_permitted",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether proposed single assessment weighting, final exam rule, or scheduling variance is permitted"
+      },
+      {
+        "name": "course_management_note",
+        "type": "string",
+        "default": "COMPLIANT",
+        "values": [],
+        "description": "Specific Policy 135/166 assessment or exam classification"
+      },
+      {
+        "name": "integrity_misconduct_applicable",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether suspected conduct triggers Policy 60 / SRC integrity proceedings"
+      },
+      {
+        "name": "integrity_notice_timely",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether suspicion notice meets the 5-business-day SLA (Policy 60)"
+      },
+      {
+        "name": "integrity_penalty_permitted",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether requested disciplinary sanction (Suspension, Expulsion, Zero, etc.) is authorized"
+      },
+      {
+        "name": "integrity_def_hold_required",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether Registrar must place a DEF (Deferred) course-drop hold (Policy 60)"
+      },
+      {
+        "name": "appeal_or_accommodation_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether grade/standing appeal, accommodation, or consideration meets valid grounds & timelines (Policies 150, 159, 167, 168)"
+      },
+      {
+        "name": "appeal_decision_sla_days",
+        "type": "number",
+        "default": 10,
+        "values": [],
+        "description": "Appeal/consideration decision SLA in business days (14 MD Chair/Dean, 10 standard)"
+      },
+      {
+        "name": "appeal_record_hold_days",
+        "type": "number",
+        "default": 10,
+        "values": [],
+        "description": "Business days to hold academic record changes pending further appeal (10 Chair/Dean, 0 SAC)"
+      },
+      {
+        "name": "governance_procedure_compliant",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether Senate curriculum, council quorum, privacy, or SRC research ethics procedure is satisfied"
+      },
+      {
+        "name": "senate_or_board_approval_required",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether Senate, ASC, GPC, or REB approval is required before action"
+      },
+      {
+        "name": "course_drop_permitted",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Shared student action: whether dropping/withdrawing from the course is permitted (blocked by DEF hold)"
+      },
+      {
+        "name": "discussion_or_review_mode",
+        "type": "string",
+        "default": "STANDARD",
+        "values": [
+          "NONE",
+          "STANDARD",
+          "NFD",
+          "FD",
+          "FORMAL_HEARING",
+          "ETHICS_REVIEW"
+        ],
+        "description": "Procedural discussion, panel, or review track (FD vs NFD vs Hearing)"
+      },
+      {
+        "name": "escalation_level",
+        "type": "string",
+        "default": "LOCAL",
+        "values": [
+          "LOCAL",
+          "CHAIR_OR_DEAN",
+          "REGISTRAR_OR_PROVOST",
+          "SENATE_OR_SAC",
+          "HRS_OR_SRC"
+        ],
+        "description": "Required governance authority level (aggregated by highest tier)"
+      }
+    ],
+    "constants": {},
+    "source_summary": "Aspect-scoped family-level ontology spanning all 52 TMU Senate academic, integrity, course management, appeal, governance, and research policies."
+  },
+  "cnl_rules_text": [
+    "RULE R-01: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND ((program_level == 'graduate' AND curriculum_component_pct >= 75.0) OR (program_level == 'undergraduate' AND curriculum_component_pct >= 75.0) OR (program_level == 'md' AND curriculum_component_pct >= 75.0) OR (program_level == 'continuing_education' AND curriculum_component_pct >= 66.6667)) THEN SET admission_or_standing_eligible = true ELSE IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true THEN SET admission_or_standing_eligible = false ELSE SET admission_or_standing_eligible = true.",
+    "RULE R-02: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker == 'ViceProvostAcademic' THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.",
+    "RULE R-03: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker == 'ViceProvostAcademic' THEN SET escalation_level = 'REGISTRAR_OR_PROVOST' ELSE SET escalation_level = 'LOCAL'."
+  ],
+  "rego_source": "# Auto-compiled by PaCER from Unified CNL (tmu_senate)\npackage pacer\n\nimport future.keywords.contains\nimport future.keywords.if\nimport future.keywords.in\n\n# ---------------------------------------------------------------------------\n# 1. Default Decision Values (from Domain Ontology)\n# ---------------------------------------------------------------------------\ndefault admission_or_standing_eligible := true\ndefault course_management_compliant := true\ndefault exam_or_assessment_permitted := true\ndefault course_management_note := \"COMPLIANT\"\ndefault integrity_misconduct_applicable := false\ndefault integrity_notice_timely := true\ndefault integrity_penalty_permitted := true\ndefault integrity_def_hold_required := false\ndefault appeal_or_accommodation_eligible := true\ndefault appeal_decision_sla_days := 10\ndefault appeal_record_hold_days := 10\ndefault governance_procedure_compliant := true\ndefault senate_or_board_approval_required := false\ndefault course_drop_permitted := true\ndefault discussion_or_review_mode := \"STANDARD\"\ndefault escalation_level := \"LOCAL\"\n\n# Boolean Disjunction Helpers\n# Helper disjunction for cond_r_01_b0\ncond_r_01_b0 if {\n    input.policy_topic == \"academic_standing\"\n    input.formal_process_requested == true\n    input.designated_decision_maker in [\"Registrar\", \"ViceProvostAcademic\"]\n    input.documentation_provided == true\n    input.program_level == \"graduate\"\n    input.curriculum_component_pct >= 75.0\n}\ncond_r_01_b0 if {\n    input.policy_topic == \"academic_standing\"\n    input.formal_process_requested == true\n    input.designated_decision_maker in [\"Registrar\", \"ViceProvostAcademic\"]\n    input.documentation_provided == true\n    input.program_level == \"undergraduate\"\n    input.curriculum_component_pct >= 75.0\n}\ncond_r_01_b0 if {\n    input.policy_topic == \"academic_standing\"\n    input.formal_process_requested == true\n    input.designated_decision_maker in [\"Registrar\", \"ViceProvostAcademic\"]\n    input.documentation_provided == true\n    input.program_level == \"md\"\n    input.curriculum_component_pct >= 75.0\n}\ncond_r_01_b0 if {\n    input.policy_topic == \"academic_standing\"\n    input.formal_process_requested == true\n    input.designated_decision_maker in [\"Registrar\", \"ViceProvostAcademic\"]\n    input.documentation_provided == true\n    input.program_level == \"continuing_education\"\n    input.curriculum_component_pct >= 66.6667\n}\n\n# ---------------------------------------------------------------------------\n# 2. Compiled Policy Rules (1-to-1 with Canonical CNL)\n# ---------------------------------------------------------------------------\n# CNL R-01: RULE R-01: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND ((program_level == 'graduate' AND curriculum_component_pct >= 75.0) OR (program_level == 'undergraduate' AND curriculum_component_pct >= 75.0) OR (program_level == 'md' AND curriculum_component_pct >= 75.0) OR (program_level == 'continuing_education' AND curriculum_component_pct >= 66.6667)) THEN SET admission_or_standing_eligible = true ELSE IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true THEN SET admission_or_standing_eligible = false ELSE SET admission_or_standing_eligible = true.\nadmission_or_standing_eligible := true if {\n    cond_r_01_b0\n} else := false if {\n    input.policy_topic == \"academic_standing\"\n    input.formal_process_requested == true\n    input.designated_decision_maker in [\"Registrar\", \"ViceProvostAcademic\"]\n    input.documentation_provided == true\n} else := true\n\n# CNL R-02: RULE R-02: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker == 'ViceProvostAcademic' THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.\nsenate_or_board_approval_required := true if {\n    input.policy_topic == \"academic_standing\"\n    input.formal_process_requested == true\n    input.designated_decision_maker == \"ViceProvostAcademic\"\n} else := false\n\n# CNL R-03: RULE R-03: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker == 'ViceProvostAcademic' THEN SET escalation_level = 'REGISTRAR_OR_PROVOST' ELSE SET escalation_level = 'LOCAL'.\nescalation_level := \"REGISTRAR_OR_PROVOST\" if {\n    input.policy_topic == \"academic_standing\"\n    input.formal_process_requested == true\n    input.designated_decision_maker == \"ViceProvostAcademic\"\n} else := \"LOCAL\"\n\n# ---------------------------------------------------------------------------\n# 3. Rule Firing Trace & Composite Decision Output\n# ---------------------------------------------------------------------------\nfired_rules contains \"R-01\" if {\n    cond_r_01_b0\n}\nfired_rules contains \"R-01\" if {\n    input.policy_topic == \"academic_standing\"\n    input.formal_process_requested == true\n    input.designated_decision_maker in [\"Registrar\", \"ViceProvostAcademic\"]\n    input.documentation_provided == true\n}\nfired_rules contains \"R-02\" if {\n    input.policy_topic == \"academic_standing\"\n    input.formal_process_requested == true\n    input.designated_decision_maker == \"ViceProvostAcademic\"\n}\nfired_rules contains \"R-03\" if {\n    input.policy_topic == \"academic_standing\"\n    input.formal_process_requested == true\n    input.designated_decision_maker == \"ViceProvostAcademic\"\n}\ndecision := {\n    \"admission_or_standing_eligible\": admission_or_standing_eligible,\n    \"course_management_compliant\": course_management_compliant,\n    \"exam_or_assessment_permitted\": exam_or_assessment_permitted,\n    \"course_management_note\": course_management_note,\n    \"integrity_misconduct_applicable\": integrity_misconduct_applicable,\n    \"integrity_notice_timely\": integrity_notice_timely,\n    \"integrity_penalty_permitted\": integrity_penalty_permitted,\n    \"integrity_def_hold_required\": integrity_def_hold_required,\n    \"appeal_or_accommodation_eligible\": appeal_or_accommodation_eligible,\n    \"appeal_decision_sla_days\": appeal_decision_sla_days,\n    \"appeal_record_hold_days\": appeal_record_hold_days,\n    \"governance_procedure_compliant\": governance_procedure_compliant,\n    \"senate_or_board_approval_required\": senate_or_board_approval_required,\n    \"course_drop_permitted\": course_drop_permitted,\n    \"discussion_or_review_mode\": discussion_or_review_mode,\n    \"escalation_level\": escalation_level\n}\n\nresult := {\n    \"decision\": decision,\n    \"fired_rules\": fired_rules,\n    \"status\": \"VERIFIED_BY_PACER_OPA\",\n}\n",
+  "test_source": "package pacer_test\n\nimport data.pacer\n\ntest_default_result_evaluates if {\n    res := pacer.result with input as {}\n    res.status == \"VERIFIED_BY_PACER_OPA\"\n}\n\ntest_r_01_0 if {\n    got := pacer.admission_or_standing_eligible with input as {\"actor_role\": \"Student\", \"designated_decision_maker\": \"Registrar\", \"program_level\": \"graduate\", \"policy_topic\": \"academic_standing\", \"admission_credential\": \"OSSD\", \"admission_average_pct\": 75.0, \"qualifying_courses_count\": 6, \"violation_type\": \"none\", \"requested_penalty\": \"EducationalRemedy\", \"appeal_ground\": \"None\", \"appeal_level\": \"DepartmentChair\", \"prior_incidents_count\": 0, \"integrity_notice_business_days\": 3.0, \"course_notice_business_days\": 5.0, \"appeal_or_accommodation_business_days\": 7.0, \"advance_notice_months\": 18.0, \"duration_hours\": 2.0, \"response_sla_business_days\": 10, \"assessment_weight_pct\": 35.0, \"curriculum_component_pct\": 75.0, \"independent_assessments_count\": 3, \"early_feedback_pct\": 25.0, \"documentation_provided\": true, \"senate_or_body_approval\": false, \"formal_process_requested\": true, \"extenuating_circumstances\": false, \"is_research_or_ethics_sensitive\": false}\n    got == true\n}\n\ntest_r_02_1 if {\n    got := pacer.senate_or_board_approval_required with input as {\"actor_role\": \"Student\", \"designated_decision_maker\": \"ViceProvostAcademic\", \"program_level\": \"undergraduate\", \"policy_topic\": \"academic_standing\", \"admission_credential\": \"OSSD\", \"admission_average_pct\": 75.0, \"qualifying_courses_count\": 6, \"violation_type\": \"none\", \"requested_penalty\": \"EducationalRemedy\", \"appeal_ground\": \"None\", \"appeal_level\": \"DepartmentChair\", \"prior_incidents_count\": 0, \"integrity_notice_business_days\": 3.0, \"course_notice_business_days\": 5.0, \"appeal_or_accommodation_business_days\": 7.0, \"advance_notice_months\": 18.0, \"duration_hours\": 2.0, \"response_sla_business_days\": 10, \"assessment_weight_pct\": 35.0, \"curriculum_component_pct\": 25.0, \"independent_assessments_count\": 3, \"early_feedback_pct\": 25.0, \"documentation_provided\": true, \"senate_or_body_approval\": false, \"formal_process_requested\": true, \"extenuating_circumstances\": false, \"is_research_or_ethics_sensitive\": false}\n    got == true\n}\n\ntest_r_03_2 if {\n    got := pacer.escalation_level with input as {\"actor_role\": \"Student\", \"designated_decision_maker\": \"ViceProvostAcademic\", \"program_level\": \"undergraduate\", \"policy_topic\": \"academic_standing\", \"admission_credential\": \"OSSD\", \"admission_average_pct\": 75.0, \"qualifying_courses_count\": 6, \"violation_type\": \"none\", \"requested_penalty\": \"EducationalRemedy\", \"appeal_ground\": \"None\", \"appeal_level\": \"DepartmentChair\", \"prior_incidents_count\": 0, \"integrity_notice_business_days\": 3.0, \"course_notice_business_days\": 5.0, \"appeal_or_accommodation_business_days\": 7.0, \"advance_notice_months\": 18.0, \"duration_hours\": 2.0, \"response_sla_business_days\": 10, \"assessment_weight_pct\": 35.0, \"curriculum_component_pct\": 25.0, \"independent_assessments_count\": 3, \"early_feedback_pct\": 25.0, \"documentation_provided\": true, \"senate_or_body_approval\": false, \"formal_process_requested\": true, \"extenuating_circumstances\": false, \"is_research_or_ethics_sensitive\": false}\n    got == \"REGISTRAR_OR_PROVOST\"\n}\n",
+  "roundtrip": {
+    "passed": true,
+    "opa_check_ok": true,
+    "opa_check_error": "",
+    "opa_test_ok": true,
+    "opa_tests_passed": 4,
+    "opa_tests_total": 4,
+    "opa_test_output": "/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpuxkdi8dc/policy_test.rego:20:\ndata.pacer_test.test_r_03_2: PASS (266.833\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpuxkdi8dc/policy_test.rego:10:\ndata.pacer_test.test_r_01_0: PASS (437.083\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpuxkdi8dc/policy_test.rego:15:\ndata.pacer_test.test_r_02_1: PASS (584.5\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpuxkdi8dc/policy_test.rego:5:\ndata.pacer_test.test_default_result_evaluates: PASS (1.9475ms)\n--------------------------------------------------------------------------------\nPASS: 4/4",
+    "ast_parity_pct": 100.0,
+    "matched_rules": 3,
+    "total_rules": 3,
+    "rule_comparisons": [
+      {
+        "rule_id": "R-01",
+        "target": "admission_or_standing_eligible",
+        "original_cnl": "RULE R-01: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND ((program_level == 'graduate' AND curriculum_component_pct >= 75.0) OR (program_level == 'undergraduate' AND curriculum_component_pct >= 75.0) OR (program_level == 'md' AND curriculum_component_pct >= 75.0) OR (program_level == 'continuing_education' AND curriculum_component_pct >= 66.6667)) THEN SET admission_or_standing_eligible = true ELSE IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true THEN SET admission_or_standing_eligible = false ELSE SET admission_or_standing_eligible = true.",
+        "decompiled_cnl": "RULE R-01: IF (policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND program_level == 'graduate' AND curriculum_component_pct >= 75.0) OR (policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND program_level == 'undergraduate' AND curriculum_component_pct >= 75.0) OR (policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND program_level == 'md' AND curriculum_component_pct >= 75.0) OR (policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND program_level == 'continuing_education' AND curriculum_component_pct >= 66.6667) THEN SET admission_or_standing_eligible = true ELSE IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true THEN SET admission_or_standing_eligible = false ELSE SET admission_or_standing_eligible = true.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      },
+      {
+        "rule_id": "R-02",
+        "target": "senate_or_board_approval_required",
+        "original_cnl": "RULE R-02: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker == 'ViceProvostAcademic' THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.",
+        "decompiled_cnl": "RULE R-02: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker == 'ViceProvostAcademic' THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      },
+      {
+        "rule_id": "R-03",
+        "target": "escalation_level",
+        "original_cnl": "RULE R-03: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker == 'ViceProvostAcademic' THEN SET escalation_level = 'REGISTRAR_OR_PROVOST' ELSE SET escalation_level = 'LOCAL'.",
+        "decompiled_cnl": "RULE R-03: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker == 'ViceProvostAcademic' THEN SET escalation_level = 'REGISTRAR_OR_PROVOST' ELSE SET escalation_level = 'LOCAL'.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      }
+    ],
+    "decompiled_cnl_lines": [
+      "RULE R-01: IF (policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND program_level == 'graduate' AND curriculum_component_pct >= 75.0) OR (policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND program_level == 'undergraduate' AND curriculum_component_pct >= 75.0) OR (policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND program_level == 'md' AND curriculum_component_pct >= 75.0) OR (policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true AND program_level == 'continuing_education' AND curriculum_component_pct >= 66.6667) THEN SET admission_or_standing_eligible = true ELSE IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker IN ['Registrar', 'ViceProvostAcademic'] AND documentation_provided == true THEN SET admission_or_standing_eligible = false ELSE SET admission_or_standing_eligible = true.",
+      "RULE R-02: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker == 'ViceProvostAcademic' THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.",
+      "RULE R-03: IF policy_topic == 'academic_standing' AND formal_process_requested == true AND designated_decision_maker == 'ViceProvostAcademic' THEN SET escalation_level = 'REGISTRAR_OR_PROVOST' ELSE SET escalation_level = 'LOCAL'."
+    ],
+    "discrepancies": []
+  },
+  "reflection_attempts": 1,
+  "llm_tokens": {
+    "prompt": 5462,
+    "completion": 321
+  },
+  "total_ms": 5494.88,
+  "model_used": "gpt-5.4",
+  "mode": "llm"
+}

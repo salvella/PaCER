@@ -1,0 +1,396 @@
+{
+  "prose": "# B3-4.1-01: Minimum Reserve Requirements\n\n# B3-4.1-01, Minimum Reserve Requirements (08/07/2024)\n\nIntroduction This topic contains information on minimum reserve requirements, including:\n\n* What Are Liquid Financial Reserves?\n\n* Acceptable Sources of Reserves\n\n* Unacceptable Sources of Reserves\n\n* Supplementing Borrower Funds\n\n* Determining Required Minimum Reserves\n\n* Calculation of Reserves for Multiple Financed Properties\n\n* Simultaneous Second Home or Investment Property Transactions\n\n* Examples of Reserves Calculations\n\n* Additional Resources\n\n#### What Are Liquid Financial Reserves?\n\nLiquid financial reserves are those liquid or near liquid assets that are available to a borrower after the mortgage closes. Liquid financial reserves include cash and other assets that are easily converted to cash by the borrower by\n\ndrafting or withdrawing funds from an account,\n\nselling an asset,\n\nredeeming vested funds, or\n\nobtaining a loan secured by assets from a fund administrator or an insurance company.\n\nReserves are measured by the number of months of the qualifying payment amount for the subject mortgage (based on PITIA) that a borrower could pay using their financial assets. For monthly housing expense and qualifying payment requirements, see B3-6-03, Monthly Housing Expense for the Subject PropertyB3-6-03, Monthly Housing Expense for the Subject Property and B3-6-04, Qualifying Payment RequirementsB3-6-04, Qualifying Payment Requirements.\n\nThe definition of reserves applies to both manually underwritten mortgage loans and loan casefiles underwritten through DU. Funds to close are subtracted from available assets when considering sufficient assets for reserves.\n\n#### Acceptable Sources of Reserves\n\nExamples of liquid financial assets that can be used for reserves include readily available funds in\n\nchecking or savings accounts;\n\ninvestments in stocks, bonds, mutual funds, certificates of deposit, money market funds, and trust accounts;\n\nthe amount vested in a retirement savings account; and\n\nthe cash value of a vested life insurance policy.\n\n#### Unacceptable Sources of Reserves\n\nThe following cannot be counted as part of the borrower\u2019s reserves:\n\nfunds that have not been vested;\n\nfunds that cannot be withdrawn under circumstances other than the account owner\u2019s retirement, employment termination, or death;\n\nstock held in an unlisted corporation;\n\nnon-vested stock options and non-vested restricted stock;\n\npersonal unsecured loans;\n\nrent-back credit;\n\ninterested party contributions (IPCs) (see B3-4.1-02, Interested Party Contributions (IPCs)B3-4.1-02, Interested Party Contributions (IPCs));\n\nany amount of a lender contribution (see B3-4.3-06, Grants and Lender ContributionsB3-4.3-06, Grants and Lender Contributions); and\n\ncash proceeds from a cash-out refinance transaction on the subject property.\n\n#### Supplementing Borrower Funds\n\nFunds received from acceptable sources may be used to supplement the borrower\u2019s funds to satisfy any financial reserve requirement.\n\nNote: Eligible gift funds (but not gifts of equity) may be used to satisfy reserve requirements.\n\n#### Determining Required Minimum Reserves\n\nMinimum required reserves vary depending on\n\nthe transaction,\n\nthe occupancy status and amortization type of the subject property,\n\nthe number of units in the subject property, and\n\nthe number of other financed properties the borrower currently owns.\n\nManually underwritten loans: The minimum required reserves are documented in the Eligibility Matrix.\n\nDU loan casefiles: DU will determine the reserve requirements based on the following:\n\n* Two months' reserves for a second home transaction.\n\n* Six months' reserves for the following:\n\n* a two- to four-unit principal residence transaction,\n\n* an investment property transaction, and\n\n* a cash-out refinance transaction with a DTI ratio greater than 45%.\n\n* Additional reserves are required when a borrower has multiple financed properties and the subject loan is secured by a second home or investment property. See Calculation of Reserves for Multiple Financed Properties below for additional details.\n\n* Reserves equal to the balance of 30-day accounts (reduced by the cash back received on a refinance transaction).\n\n* Additional reserves may need to be verified based on DU's overall risk assessment.\n\nNote: There is no minimum reserve requirement for one-unit principal residence transactions. High LTV refinance loans are exempt from the minimum reserve requirements.\n\n#### Calculation of Reserves for Multiple Financed Properties\n\nIf the borrower owns other financed properties (determined in accordance with B2-2-03, Multiple Financed Properties for the Same BorrowerB2-2-03, Multiple Financed Properties for the Same Borrower), additional reserves must be calculated and documented for financed properties other than the subject property and the borrower\u2019s principal residence. The other financed properties reserves amount must be determined by applying a specific percentage to the aggregate of the outstanding unpaid principal balance (UPB) for mortgages and HELOCs on these other financed properties. The percentages are based on the number of financed properties:\n\n2% of the aggregate UPB if the borrower has one to four financed properties,\n\n4% of the aggregate UPB if the borrower has five to six financed properties, or\n\n6% of the aggregate UPB if the borrower has seven to ten financed properties (DU only).\n\nThe aggregate UPB calculation does not include the mortgages and HELOCs that are on\n\nthe subject property,\n\nthe borrower\u2019s principal residence,\n\nproperties that are sold or pending sale, and\n\naccounts that will be paid by closing (or omitted in DU on the online loan application).\n\n#### Simultaneous Second Home or Investment Property Transactions\n\nIf a lender is processing multiple second home or investment property applications simultaneously, the same assets may be used to satisfy the reserve requirements for both mortgage applications. Reserves are not cumulative for multiple applications.\n\nExample: A lender is simultaneously processing two refinance applications for two investment properties owned by the borrower. The application for property A requires reserves of $5,000. The application for property B requires reserves of $10,000. Because the reserves are covering the same properties, the lender does not have to verify $15,000 in reserves, but only those required per each application.\n\n#### Examples of Reserves Calculations\n\nThe following tables contain examples of reserves calculations for borrowers with multiple financed properties.\n\nExample 1: Three Financed Properties\n\n| Occupancy | Outstanding UPB | Monthly PITIA | Reserves Calculations |\n\n| Subject: Second Home | $78,750 | $776 | 2 Months PITIA = | $1,552 |\n\n| Principal | $0 | $179 | N/A | $0 |\n\n| Investor | $87,550 | $787 | $230,050 x 2% = | $4,601 |\n\n| Investor | $142,500 | $905 |\n\n|  | $230,050 |  | Total = | $6,153 |\n\nExample 2: Six Financed Properties\n\n| Occupancy | Outstanding UPB | Monthly PITIA | Reserves Calculations |\n\n| Subject: Investor | $78,750 | $776 | 6 Months PITIA = | $4,656 |\n\n| Principal | $133,000 | $946 | N/A | $0 |\n\n| Investor | $87,550 | $787 | $345,030 x 4% = | $13,801 |\n\n| Investor | $142,500 | $905 |\n\n| Investor | $84,950 | $722 |\n\n| Investor | $30,030 | $412 |\n\n|  | $345,030 |  | Total = | $18,457 |\n\nExample 3: Eight Financed Properties (DU ONLY)\n\n| Occupancy | Outstanding UPB | Monthly PITIA | Reserves Calculations |\n\n| Subject: Investor | $78,750 | $776 | 6 Months PITIA = | $4,656 |\n\n| Principal | $133,000 | $946 | N/A | $0 |\n\n| Investor | $87,550 | $787 | $629,530 x 6% = | $37,772 |\n\n| Investor | $142,500 | $905 |\n\n| Investor | $84,950 | $722 |\n\n| Investor | $30,030 | $412 |\n\n| Second Home | $124,500 | $837 |\n\n| Investor | $160,000 | $1,283 |\n\n|  | $629,530 |  | Total = | $42,427 |\n\n#### Additional Resources\n\nB2-2-03, Multiple Financed Properties for the Same BorrowerB2-2-03, Multiple Financed Properties for the Same Borrower;\n\nB3-4.4-01, DU Asset VerificationB3-4.4-01, DU Asset Verification;\n\nB3-6-03, Monthly Housing Expense for the Subject PropertyB3-6-03, Monthly Housing Expense for the Subject Property; and\n\nB3-6-04, Qualifying Payment RequirementsB3-6-04, Qualifying Payment Requirements.",
+  "ontology": {
+    "domain_id": "fannie_mae",
+    "domain_name": "Fannie Mae Selling Guide \u2014 Part B Starter Family (v1.0)",
+    "version": "1.0.0",
+    "input_fields": [
+      {
+        "name": "underwriting_method",
+        "type": "enum",
+        "values": [
+          "DU",
+          "Manual"
+        ],
+        "default": "DU",
+        "unit": null,
+        "description": "Loan underwriting path: Desktop Underwriter (DU) vs Manual Underwriting"
+      },
+      {
+        "name": "occupancy_type",
+        "type": "enum",
+        "values": [
+          "PrincipalResidence",
+          "SecondHome",
+          "InvestmentProperty"
+        ],
+        "default": "PrincipalResidence",
+        "unit": null,
+        "description": "Subject property occupancy classification (B2-1.1-01)"
+      },
+      {
+        "name": "transaction_type",
+        "type": "enum",
+        "values": [
+          "Purchase",
+          "LimitedCashOutRefi",
+          "CashOutRefi"
+        ],
+        "default": "Purchase",
+        "unit": null,
+        "description": "Mortgage loan purpose / transaction type (B2-1.3)"
+      },
+      {
+        "name": "property_units",
+        "type": "integer",
+        "values": [],
+        "default": 1,
+        "unit": null,
+        "description": "Number of dwelling units (1 to 4)"
+      },
+      {
+        "name": "property_type",
+        "type": "enum",
+        "values": [
+          "Standard",
+          "Condo",
+          "ManufacturedHome",
+          "MHAdvantage"
+        ],
+        "default": "Standard",
+        "unit": null,
+        "description": "Collateral property classification (affects LTV and MI coverage)"
+      },
+      {
+        "name": "amortization_type",
+        "type": "enum",
+        "values": [
+          "FixedRate",
+          "ARM"
+        ],
+        "default": "FixedRate",
+        "unit": null,
+        "description": "Mortgage amortization schedule type"
+      },
+      {
+        "name": "loan_term_years",
+        "type": "integer",
+        "values": [],
+        "default": 30,
+        "unit": "years",
+        "description": "Original mortgage amortization term in years"
+      },
+      {
+        "name": "homeready_loan",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether loan is originated under the HomeReady affordable lending program"
+      },
+      {
+        "name": "ltv_pct",
+        "type": "number",
+        "values": [],
+        "default": 80.0,
+        "unit": "%",
+        "description": "Loan-to-Value (LTV) percentage (delivered rounded up per B2-1.2-01)"
+      },
+      {
+        "name": "dti_pct",
+        "type": "number",
+        "values": [],
+        "default": 35.0,
+        "unit": "%",
+        "description": "Total Debt-to-Income (DTI) ratio percentage (B3-6-02)"
+      },
+      {
+        "name": "credit_score",
+        "type": "integer",
+        "values": [],
+        "default": 740,
+        "unit": null,
+        "description": "Representative / average median borrower credit score (B3-5.1-01)"
+      },
+      {
+        "name": "has_credit_score",
+        "type": "boolean",
+        "values": [],
+        "default": true,
+        "unit": null,
+        "description": "Whether borrower has traditional credit scores (false = nontraditional credit)"
+      },
+      {
+        "name": "reserves_months",
+        "type": "integer",
+        "values": [],
+        "default": 6,
+        "unit": "months",
+        "description": "Verified liquid financial reserves measured in months of PITIA (B3-4.1-01)"
+      },
+      {
+        "name": "financed_properties_count",
+        "type": "integer",
+        "values": [],
+        "default": 1,
+        "unit": null,
+        "description": "Total financed 1-4 unit residential properties on which borrower is personally obligated (B2-2-03)"
+      },
+      {
+        "name": "existing_mortgage_seasoning_months",
+        "type": "integer",
+        "values": [],
+        "default": 24,
+        "unit": "months",
+        "description": "Age of existing first mortgage in months prior to cash-out refinance note date (B2-1.3-03: >= 12)"
+      },
+      {
+        "name": "title_ownership_months",
+        "type": "integer",
+        "values": [],
+        "default": 24,
+        "unit": "months",
+        "description": "Months at least one borrower has been on title before disbursement (B2-1.3-03: >= 6)"
+      },
+      {
+        "name": "occupancy_move_in_days",
+        "type": "integer",
+        "values": [],
+        "default": 30,
+        "unit": "days",
+        "description": "Days after closing before borrower occupies a principal residence (B2-1.1-01: <= 60)"
+      },
+      {
+        "name": "intended_occupancy_months",
+        "type": "integer",
+        "values": [],
+        "default": 12,
+        "unit": "months",
+        "description": "Intended owner-occupancy duration in months (B2-1.1-01: >= 12)"
+      },
+      {
+        "name": "rental_income_used_for_qualifying",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether rental income from subject property is used for qualification (ineligible for Second Home)"
+      },
+      {
+        "name": "derogatory_event",
+        "type": "enum",
+        "values": [
+          "None",
+          "BankruptcyCh7Or11",
+          "BankruptcyCh13Discharge",
+          "BankruptcyCh13Dismissal",
+          "MultipleBankruptcies",
+          "Foreclosure",
+          "DeedInLieuOrShortSale"
+        ],
+        "default": "None",
+        "unit": null,
+        "description": "Most restrictive significant derogatory credit event on borrower record (B3-5.3-07)"
+      },
+      {
+        "name": "derogatory_seasoning_months",
+        "type": "integer",
+        "values": [],
+        "default": 96,
+        "unit": "months",
+        "description": "Elapsed months since discharge, dismissal, or completion of derogatory event (B3-5.3-07)"
+      },
+      {
+        "name": "extenuating_circumstances",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether documented extenuating circumstances apply to derogatory credit waiting period"
+      },
+      {
+        "name": "approved_mi_form_used",
+        "type": "boolean",
+        "values": [],
+        "default": true,
+        "unit": null,
+        "description": "Whether primary MI policy uses a Fannie Mae-approved form and eligible insurer (B7-1-01)"
+      },
+      {
+        "name": "temporary_buydown",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether loan has a temporary interest rate buydown (ineligible for CashOutRefi)"
+      },
+      {
+        "name": "delinquent_taxes_over_60_days_no_escrow",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Cash-out refi financing >60-day delinquent real estate taxes without establishing escrow"
+      }
+    ],
+    "decision_fields": [
+      {
+        "name": "occupancy_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether property occupancy and unit rules are satisfied (B2-1.1-01)"
+      },
+      {
+        "name": "ltv_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether LTV ratio meets Selling Guide & Eligibility Matrix caps (B2-1.2-01 / B3-5.3-07)"
+      },
+      {
+        "name": "cashout_refi_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether cash-out refinance seasoning and ineligible-use rules pass (B2-1.3-03)"
+      },
+      {
+        "name": "financed_properties_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether borrower's financed property count is within DU/manual limits (B2-2-03)"
+      },
+      {
+        "name": "reserves_sufficient",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether verified PITIA reserve months meet transaction/occupancy requirements (B3-4.1-01)"
+      },
+      {
+        "name": "required_reserve_months",
+        "type": "integer",
+        "default": 0,
+        "values": [],
+        "description": "Minimum PITIA reserve months required for subject property (B3-4.1-01 / B2-1.3-03)"
+      },
+      {
+        "name": "multi_property_reserve_upb_pct",
+        "type": "number",
+        "default": 0.0,
+        "values": [],
+        "description": "Additional reserve percentage applied to aggregate UPB of other financed properties (0%, 2%, 4%, 6%)"
+      },
+      {
+        "name": "credit_score_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether borrower credit score meets Fixed (620) / ARM (640) or DU eligibility (B3-5.1-01)"
+      },
+      {
+        "name": "derogatory_waiting_period_met",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether mandatory waiting period after bankruptcy/foreclosure/short-sale has elapsed (B3-5.3-07)"
+      },
+      {
+        "name": "dti_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether Debt-to-Income ratio satisfies Manual (36%/45%) or DU (50%) ceilings (B3-6-02)"
+      },
+      {
+        "name": "mortgage_insurance_required",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether conventional primary mortgage insurance is required because LTV > 80% (B7-1-01)"
+      },
+      {
+        "name": "required_mi_coverage_pct",
+        "type": "integer",
+        "default": 0,
+        "values": [],
+        "description": "Required standard primary MI coverage percentage from B7-1-02 matrix"
+      },
+      {
+        "name": "loan_deliverable",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether loan satisfies general delivery & approved MI form requirements (B7-1-01 / B2-1.2-01)"
+      }
+    ],
+    "constants": {},
+    "source_summary": "Shared family ontology covering 10 core Fannie Mae Single-Family Selling Guide Part B policies (Occupancy, LTV, Cash-Out Refinance, Financed Properties, Reserves, Credit Scores, Derogatory Waiting Periods, DTI, and MI Provision/Coverage)."
+  },
+  "cnl_rules_text": [
+    "RULE FM-B341-01: IF occupancy_type == 'InvestmentProperty' OR (occupancy_type == 'PrincipalResidence' AND property_units >= 2) THEN SET required_reserve_months = 6 ELSE IF transaction_type == 'CashOutRefi' AND underwriting_method == 'DU' AND dti_pct > 45.0 THEN SET required_reserve_months = 6 ELSE IF occupancy_type == 'SecondHome' THEN SET required_reserve_months = 2 ELSE SET required_reserve_months = 0.",
+    "RULE FM-B341-02: IF (occupancy_type == 'InvestmentProperty' OR (occupancy_type == 'PrincipalResidence' AND property_units >= 2)) AND reserves_months < 6 THEN SET reserves_sufficient = false ELSE IF transaction_type == 'CashOutRefi' AND underwriting_method == 'DU' AND dti_pct > 45.0 AND reserves_months < 6 THEN SET reserves_sufficient = false ELSE IF occupancy_type == 'SecondHome' AND reserves_months < 2 THEN SET reserves_sufficient = false ELSE SET reserves_sufficient = true.",
+    "RULE FM-B341-03: IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 7 AND financed_properties_count <= 10 THEN SET multi_property_reserve_upb_pct = 6.0 ELSE IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 5 THEN SET multi_property_reserve_upb_pct = 4.0 ELSE IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 2 THEN SET multi_property_reserve_upb_pct = 2.0 ELSE SET multi_property_reserve_upb_pct = 0.0."
+  ],
+  "english_cnl_text": [
+    "Rule FM-B341-01:\n  - If occupancy type is 'InvestmentProperty' or (occupancy type is 'PrincipalResidence' and property units is at least 2), then required reserve (months) is 6.\n  - Else if transaction type is 'CashOutRefi' and underwriting method is 'DU' and dti (%) exceeds 45.0, then required reserve (months) is 6.\n  - Else if occupancy type is 'SecondHome', then required reserve (months) is 2.\n  - Otherwise, required reserve (months) is 0.",
+    "Rule FM-B341-02:\n  - If (occupancy type is 'InvestmentProperty' or (occupancy type is 'PrincipalResidence' and property units is at least 2)) and reserves (months) is less than 6, then reserves sufficient is false.\n  - Else if transaction type is 'CashOutRefi' and underwriting method is 'DU' and dti (%) exceeds 45.0 and reserves (months) is less than 6, then reserves sufficient is false.\n  - Else if occupancy type is 'SecondHome' and reserves (months) is less than 2, then reserves sufficient is false.\n  - Otherwise, reserves sufficient is true.",
+    "Rule FM-B341-03:\n  - If occupancy type is one of 'SecondHome' or 'InvestmentProperty' and homeready loan is false and financed properties count is at least 7 and financed properties count is at most 10, then multi property reserve upb (%) is 6.0.\n  - Else if occupancy type is one of 'SecondHome' or 'InvestmentProperty' and homeready loan is false and financed properties count is at least 5, then multi property reserve upb (%) is 4.0.\n  - Else if occupancy type is one of 'SecondHome' or 'InvestmentProperty' and homeready loan is false and financed properties count is at least 2, then multi property reserve upb (%) is 2.0.\n  - Otherwise, multi property reserve upb (%) is 0.0."
+  ],
+  "rego_source": "# Auto-compiled by PaCER from Unified CNL (fannie_mae)\npackage pacer\n\nimport future.keywords.contains\nimport future.keywords.if\nimport future.keywords.in\n\n# ---------------------------------------------------------------------------\n# 1. Default Decision Values (from Domain Ontology)\n# ---------------------------------------------------------------------------\ndefault occupancy_eligible := true\ndefault ltv_eligible := true\ndefault cashout_refi_eligible := true\ndefault financed_properties_eligible := true\ndefault reserves_sufficient := true\ndefault required_reserve_months := 0\ndefault multi_property_reserve_upb_pct := 0.0\ndefault credit_score_eligible := true\ndefault derogatory_waiting_period_met := true\ndefault dti_eligible := true\ndefault mortgage_insurance_required := false\ndefault required_mi_coverage_pct := 0\ndefault loan_deliverable := true\n\n# Boolean Disjunction Helpers\n# Helper disjunction for cond_fm_b341_01_b0\ncond_fm_b341_01_b0 if {\n    input.occupancy_type == \"InvestmentProperty\"\n}\ncond_fm_b341_01_b0 if {\n    input.occupancy_type == \"PrincipalResidence\"\n    input.property_units >= 2\n}\n\n# Helper disjunction for cond_fm_b341_02_b0\ncond_fm_b341_02_b0 if {\n    input.occupancy_type == \"InvestmentProperty\"\n    input.reserves_months < 6\n}\ncond_fm_b341_02_b0 if {\n    input.occupancy_type == \"PrincipalResidence\"\n    input.property_units >= 2\n    input.reserves_months < 6\n}\n\n# ---------------------------------------------------------------------------\n# 2. Compiled Policy Rules (1-to-1 with Canonical CNL)\n# ---------------------------------------------------------------------------\n# CNL FM-B341-01: RULE FM-B341-01: IF occupancy_type == 'InvestmentProperty' OR (occupancy_type == 'PrincipalResidence' AND property_units >= 2) THEN SET required_reserve_months = 6 ELSE IF transaction_type == 'CashOutRefi' AND underwriting_method == 'DU' AND dti_pct > 45.0 THEN SET required_reserve_months = 6 ELSE IF occupancy_type == 'SecondHome' THEN SET required_reserve_months = 2 ELSE SET required_reserve_months = 0.\nrequired_reserve_months := 6 if {\n    cond_fm_b341_01_b0\n} else := 6 if {\n    input.transaction_type == \"CashOutRefi\"\n    input.underwriting_method == \"DU\"\n    input.dti_pct > 45.0\n} else := 2 if {\n    input.occupancy_type == \"SecondHome\"\n} else := 0\n\n# CNL FM-B341-02: RULE FM-B341-02: IF (occupancy_type == 'InvestmentProperty' OR (occupancy_type == 'PrincipalResidence' AND property_units >= 2)) AND reserves_months < 6 THEN SET reserves_sufficient = false ELSE IF transaction_type == 'CashOutRefi' AND underwriting_method == 'DU' AND dti_pct > 45.0 AND reserves_months < 6 THEN SET reserves_sufficient = false ELSE IF occupancy_type == 'SecondHome' AND reserves_months < 2 THEN SET reserves_sufficient = false ELSE SET reserves_sufficient = true.\nreserves_sufficient := false if {\n    cond_fm_b341_02_b0\n} else := false if {\n    input.transaction_type == \"CashOutRefi\"\n    input.underwriting_method == \"DU\"\n    input.dti_pct > 45.0\n    input.reserves_months < 6\n} else := false if {\n    input.occupancy_type == \"SecondHome\"\n    input.reserves_months < 2\n} else := true\n\n# CNL FM-B341-03: RULE FM-B341-03: IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 7 AND financed_properties_count <= 10 THEN SET multi_property_reserve_upb_pct = 6.0 ELSE IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 5 THEN SET multi_property_reserve_upb_pct = 4.0 ELSE IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 2 THEN SET multi_property_reserve_upb_pct = 2.0 ELSE SET multi_property_reserve_upb_pct = 0.0.\nmulti_property_reserve_upb_pct := 6.0 if {\n    input.occupancy_type in [\"SecondHome\", \"InvestmentProperty\"]\n    input.homeready_loan == false\n    input.financed_properties_count >= 7\n    input.financed_properties_count <= 10\n} else := 4.0 if {\n    input.occupancy_type in [\"SecondHome\", \"InvestmentProperty\"]\n    input.homeready_loan == false\n    input.financed_properties_count >= 5\n} else := 2.0 if {\n    input.occupancy_type in [\"SecondHome\", \"InvestmentProperty\"]\n    input.homeready_loan == false\n    input.financed_properties_count >= 2\n} else := 0.0\n\n# ---------------------------------------------------------------------------\n# 3. Rule Firing Trace & Composite Decision Output\n# ---------------------------------------------------------------------------\nfired_rules contains \"FM-B341-01\" if {\n    cond_fm_b341_01_b0\n}\nfired_rules contains \"FM-B341-01\" if {\n    input.transaction_type == \"CashOutRefi\"\n    input.underwriting_method == \"DU\"\n    input.dti_pct > 45.0\n}\nfired_rules contains \"FM-B341-01\" if {\n    input.occupancy_type == \"SecondHome\"\n}\nfired_rules contains \"FM-B341-02\" if {\n    cond_fm_b341_02_b0\n}\nfired_rules contains \"FM-B341-02\" if {\n    input.transaction_type == \"CashOutRefi\"\n    input.underwriting_method == \"DU\"\n    input.dti_pct > 45.0\n    input.reserves_months < 6\n}\nfired_rules contains \"FM-B341-02\" if {\n    input.occupancy_type == \"SecondHome\"\n    input.reserves_months < 2\n}\nfired_rules contains \"FM-B341-03\" if {\n    input.occupancy_type in [\"SecondHome\", \"InvestmentProperty\"]\n    input.homeready_loan == false\n    input.financed_properties_count >= 7\n    input.financed_properties_count <= 10\n}\nfired_rules contains \"FM-B341-03\" if {\n    input.occupancy_type in [\"SecondHome\", \"InvestmentProperty\"]\n    input.homeready_loan == false\n    input.financed_properties_count >= 5\n}\nfired_rules contains \"FM-B341-03\" if {\n    input.occupancy_type in [\"SecondHome\", \"InvestmentProperty\"]\n    input.homeready_loan == false\n    input.financed_properties_count >= 2\n}\ndecision := {\n    \"occupancy_eligible\": occupancy_eligible,\n    \"ltv_eligible\": ltv_eligible,\n    \"cashout_refi_eligible\": cashout_refi_eligible,\n    \"financed_properties_eligible\": financed_properties_eligible,\n    \"reserves_sufficient\": reserves_sufficient,\n    \"required_reserve_months\": required_reserve_months,\n    \"multi_property_reserve_upb_pct\": multi_property_reserve_upb_pct,\n    \"credit_score_eligible\": credit_score_eligible,\n    \"derogatory_waiting_period_met\": derogatory_waiting_period_met,\n    \"dti_eligible\": dti_eligible,\n    \"mortgage_insurance_required\": mortgage_insurance_required,\n    \"required_mi_coverage_pct\": required_mi_coverage_pct,\n    \"loan_deliverable\": loan_deliverable\n}\n\nresult := {\n    \"decision\": decision,\n    \"fired_rules\": fired_rules,\n    \"status\": \"VERIFIED_BY_PACER_OPA\",\n}\n",
+  "test_source": "package pacer_test\n\nimport data.pacer\n\ntest_default_result_evaluates if {\n    res := pacer.result with input as {}\n    res.status == \"VERIFIED_BY_PACER_OPA\"\n}\n\ntest_fm_b341_01_0 if {\n    got := pacer.required_reserve_months with input as {\"underwriting_method\": \"DU\", \"occupancy_type\": \"InvestmentProperty\", \"transaction_type\": \"Purchase\", \"property_units\": 1, \"property_type\": \"Standard\", \"amortization_type\": \"FixedRate\", \"loan_term_years\": 30, \"homeready_loan\": false, \"ltv_pct\": 80.0, \"dti_pct\": 35.0, \"credit_score\": 740, \"has_credit_score\": true, \"reserves_months\": 6, \"financed_properties_count\": 1, \"existing_mortgage_seasoning_months\": 24, \"title_ownership_months\": 24, \"occupancy_move_in_days\": 30, \"intended_occupancy_months\": 12, \"rental_income_used_for_qualifying\": false, \"derogatory_event\": \"None\", \"derogatory_seasoning_months\": 96, \"extenuating_circumstances\": false, \"approved_mi_form_used\": true, \"temporary_buydown\": false, \"delinquent_taxes_over_60_days_no_escrow\": false}\n    got == 6\n}\n\ntest_fm_b341_02_1 if {\n    got := pacer.reserves_sufficient with input as {\"underwriting_method\": \"DU\", \"occupancy_type\": \"InvestmentProperty\", \"transaction_type\": \"Purchase\", \"property_units\": 1, \"property_type\": \"Standard\", \"amortization_type\": \"FixedRate\", \"loan_term_years\": 30, \"homeready_loan\": false, \"ltv_pct\": 80.0, \"dti_pct\": 35.0, \"credit_score\": 740, \"has_credit_score\": true, \"reserves_months\": 5, \"financed_properties_count\": 1, \"existing_mortgage_seasoning_months\": 24, \"title_ownership_months\": 24, \"occupancy_move_in_days\": 30, \"intended_occupancy_months\": 12, \"rental_income_used_for_qualifying\": false, \"derogatory_event\": \"None\", \"derogatory_seasoning_months\": 96, \"extenuating_circumstances\": false, \"approved_mi_form_used\": true, \"temporary_buydown\": false, \"delinquent_taxes_over_60_days_no_escrow\": false}\n    got == false\n}\n\ntest_fm_b341_03_2 if {\n    got := pacer.multi_property_reserve_upb_pct with input as {\"underwriting_method\": \"DU\", \"occupancy_type\": \"SecondHome\", \"transaction_type\": \"Purchase\", \"property_units\": 1, \"property_type\": \"Standard\", \"amortization_type\": \"FixedRate\", \"loan_term_years\": 30, \"homeready_loan\": false, \"ltv_pct\": 80.0, \"dti_pct\": 35.0, \"credit_score\": 740, \"has_credit_score\": true, \"reserves_months\": 6, \"financed_properties_count\": 10, \"existing_mortgage_seasoning_months\": 24, \"title_ownership_months\": 24, \"occupancy_move_in_days\": 30, \"intended_occupancy_months\": 12, \"rental_income_used_for_qualifying\": false, \"derogatory_event\": \"None\", \"derogatory_seasoning_months\": 96, \"extenuating_circumstances\": false, \"approved_mi_form_used\": true, \"temporary_buydown\": false, \"delinquent_taxes_over_60_days_no_escrow\": false}\n    got == 6.0\n}\n",
+  "roundtrip": {
+    "passed": true,
+    "opa_check_ok": true,
+    "opa_check_error": "",
+    "opa_test_ok": true,
+    "opa_tests_passed": 4,
+    "opa_tests_total": 4,
+    "opa_test_output": "/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpotf0s4fj/policy_test.rego:10:\ndata.pacer_test.test_fm_b341_01_0: PASS (183.5\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpotf0s4fj/policy_test.rego:15:\ndata.pacer_test.test_fm_b341_02_1: PASS (193.125\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpotf0s4fj/policy_test.rego:20:\ndata.pacer_test.test_fm_b341_03_2: PASS (894.584\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpotf0s4fj/policy_test.rego:5:\ndata.pacer_test.test_default_result_evaluates: PASS (1.126708ms)\n--------------------------------------------------------------------------------\nPASS: 4/4",
+    "ast_parity_pct": 100.0,
+    "matched_rules": 3,
+    "total_rules": 3,
+    "rule_comparisons": [
+      {
+        "rule_id": "FM-B341-01",
+        "target": "required_reserve_months",
+        "original_cnl": "RULE FM-B341-01: IF occupancy_type == 'InvestmentProperty' OR (occupancy_type == 'PrincipalResidence' AND property_units >= 2) THEN SET required_reserve_months = 6 ELSE IF transaction_type == 'CashOutRefi' AND underwriting_method == 'DU' AND dti_pct > 45.0 THEN SET required_reserve_months = 6 ELSE IF occupancy_type == 'SecondHome' THEN SET required_reserve_months = 2 ELSE SET required_reserve_months = 0.",
+        "decompiled_cnl": "RULE FM-B341-01: IF occupancy_type == 'InvestmentProperty' OR (occupancy_type == 'PrincipalResidence' AND property_units >= 2) THEN SET required_reserve_months = 6 ELSE IF transaction_type == 'CashOutRefi' AND underwriting_method == 'DU' AND dti_pct > 45.0 THEN SET required_reserve_months = 6 ELSE IF occupancy_type == 'SecondHome' THEN SET required_reserve_months = 2 ELSE SET required_reserve_months = 0.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      },
+      {
+        "rule_id": "FM-B341-02",
+        "target": "reserves_sufficient",
+        "original_cnl": "RULE FM-B341-02: IF (occupancy_type == 'InvestmentProperty' OR (occupancy_type == 'PrincipalResidence' AND property_units >= 2)) AND reserves_months < 6 THEN SET reserves_sufficient = false ELSE IF transaction_type == 'CashOutRefi' AND underwriting_method == 'DU' AND dti_pct > 45.0 AND reserves_months < 6 THEN SET reserves_sufficient = false ELSE IF occupancy_type == 'SecondHome' AND reserves_months < 2 THEN SET reserves_sufficient = false ELSE SET reserves_sufficient = true.",
+        "decompiled_cnl": "RULE FM-B341-02: IF (occupancy_type == 'InvestmentProperty' AND reserves_months < 6) OR (occupancy_type == 'PrincipalResidence' AND property_units >= 2 AND reserves_months < 6) THEN SET reserves_sufficient = false ELSE IF transaction_type == 'CashOutRefi' AND underwriting_method == 'DU' AND dti_pct > 45.0 AND reserves_months < 6 THEN SET reserves_sufficient = false ELSE IF occupancy_type == 'SecondHome' AND reserves_months < 2 THEN SET reserves_sufficient = false ELSE SET reserves_sufficient = true.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      },
+      {
+        "rule_id": "FM-B341-03",
+        "target": "multi_property_reserve_upb_pct",
+        "original_cnl": "RULE FM-B341-03: IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 7 AND financed_properties_count <= 10 THEN SET multi_property_reserve_upb_pct = 6.0 ELSE IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 5 THEN SET multi_property_reserve_upb_pct = 4.0 ELSE IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 2 THEN SET multi_property_reserve_upb_pct = 2.0 ELSE SET multi_property_reserve_upb_pct = 0.0.",
+        "decompiled_cnl": "RULE FM-B341-03: IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 7 AND financed_properties_count <= 10 THEN SET multi_property_reserve_upb_pct = 6.0 ELSE IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 5 THEN SET multi_property_reserve_upb_pct = 4.0 ELSE IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 2 THEN SET multi_property_reserve_upb_pct = 2.0 ELSE SET multi_property_reserve_upb_pct = 0.0.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      }
+    ],
+    "decompiled_cnl_lines": [
+      "RULE FM-B341-01: IF occupancy_type == 'InvestmentProperty' OR (occupancy_type == 'PrincipalResidence' AND property_units >= 2) THEN SET required_reserve_months = 6 ELSE IF transaction_type == 'CashOutRefi' AND underwriting_method == 'DU' AND dti_pct > 45.0 THEN SET required_reserve_months = 6 ELSE IF occupancy_type == 'SecondHome' THEN SET required_reserve_months = 2 ELSE SET required_reserve_months = 0.",
+      "RULE FM-B341-02: IF (occupancy_type == 'InvestmentProperty' AND reserves_months < 6) OR (occupancy_type == 'PrincipalResidence' AND property_units >= 2 AND reserves_months < 6) THEN SET reserves_sufficient = false ELSE IF transaction_type == 'CashOutRefi' AND underwriting_method == 'DU' AND dti_pct > 45.0 AND reserves_months < 6 THEN SET reserves_sufficient = false ELSE IF occupancy_type == 'SecondHome' AND reserves_months < 2 THEN SET reserves_sufficient = false ELSE SET reserves_sufficient = true.",
+      "RULE FM-B341-03: IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 7 AND financed_properties_count <= 10 THEN SET multi_property_reserve_upb_pct = 6.0 ELSE IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 5 THEN SET multi_property_reserve_upb_pct = 4.0 ELSE IF occupancy_type IN ['SecondHome', 'InvestmentProperty'] AND homeready_loan == false AND financed_properties_count >= 2 THEN SET multi_property_reserve_upb_pct = 2.0 ELSE SET multi_property_reserve_upb_pct = 0.0."
+    ],
+    "discrepancies": []
+  },
+  "reflection_attempts": 0,
+  "llm_tokens": {
+    "prompt": 0,
+    "completion": 0
+  },
+  "total_ms": 36.29,
+  "model_used": "none",
+  "mode": "deterministic"
+}

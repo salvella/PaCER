@@ -1,0 +1,102 @@
+{
+  "b2_1_1_01": {
+    "key": "b2_1_1_01",
+    "policy_number": "B2-1.1-01",
+    "title": "Occupancy Types",
+    "category": "Subpart B2: Eligibility",
+    "url": "https://selling-guide.fanniemae.com/sel/b2-1.1-01/occupancy-types",
+    "char_count": 5370,
+    "section_count": 7,
+    "text_file": "text/b2_1_1_01.md"
+  },
+  "b2_1_2_01": {
+    "key": "b2_1_2_01",
+    "policy_number": "B2-1.2-01",
+    "title": "Loan-to-Value (LTV) Ratios",
+    "category": "Subpart B2: Eligibility",
+    "url": "https://selling-guide.fanniemae.com/sel/b2-1.2-01/loan-value-ltv-ratios",
+    "char_count": 4760,
+    "section_count": 5,
+    "text_file": "text/b2_1_2_01.md"
+  },
+  "b2_1_3_03": {
+    "key": "b2_1_3_03",
+    "policy_number": "B2-1.3-03",
+    "title": "Cash-Out Refinance Transactions",
+    "category": "Subpart B2: Eligibility",
+    "url": "https://selling-guide.fanniemae.com/sel/b2-1.3-03/cash-out-refinance-transactions",
+    "char_count": 11839,
+    "section_count": 9,
+    "text_file": "text/b2_1_3_03.md"
+  },
+  "b2_2_03": {
+    "key": "b2_2_03",
+    "policy_number": "B2-2-03",
+    "title": "Multiple Financed Properties for the Same Borrower",
+    "category": "Subpart B2: Eligibility",
+    "url": "https://selling-guide.fanniemae.com/sel/b2-2-03/multiple-financed-properties-same-borrower",
+    "char_count": 7933,
+    "section_count": 5,
+    "text_file": "text/b2_2_03.md"
+  },
+  "b3_4_1_01": {
+    "key": "b3_4_1_01",
+    "policy_number": "B3-4.1-01",
+    "title": "Minimum Reserve Requirements",
+    "category": "Subpart B3: Underwriting Borrowers",
+    "url": "https://selling-guide.fanniemae.com/sel/b3-4.1-01/minimum-reserve-requirements",
+    "char_count": 8271,
+    "section_count": 11,
+    "text_file": "text/b3_4_1_01.md"
+  },
+  "b3_5_1_01": {
+    "key": "b3_5_1_01",
+    "policy_number": "B3-5.1-01",
+    "title": "General Requirements for Credit Scores",
+    "category": "Subpart B3: Underwriting Borrowers",
+    "url": "https://selling-guide.fanniemae.com/sel/b3-5.1-01/general-requirements-credit-scores",
+    "char_count": 6798,
+    "section_count": 8,
+    "text_file": "text/b3_5_1_01.md"
+  },
+  "b3_5_3_07": {
+    "key": "b3_5_3_07",
+    "policy_number": "B3-5.3-07",
+    "title": "Significant Derogatory Credit Events \u2014 Waiting Periods",
+    "category": "Subpart B3: Underwriting Borrowers",
+    "url": "https://selling-guide.fanniemae.com/sel/b3-5.3-07/significant-derogatory-credit-events-waiting-periods-and-re-establishing-credit",
+    "char_count": 12023,
+    "section_count": 12,
+    "text_file": "text/b3_5_3_07.md"
+  },
+  "b3_6_02": {
+    "key": "b3_6_02",
+    "policy_number": "B3-6-02",
+    "title": "Debt-to-Income (DTI) Ratios",
+    "category": "Subpart B3: Underwriting Borrowers",
+    "url": "https://selling-guide.fanniemae.com/sel/b3-6-02/debt-income-ratios",
+    "char_count": 8916,
+    "section_count": 8,
+    "text_file": "text/b3_6_02.md"
+  },
+  "b7_1_01": {
+    "key": "b7_1_01",
+    "policy_number": "B7-1-01",
+    "title": "Provision of Mortgage Insurance",
+    "category": "Subpart B7: Insurance",
+    "url": "https://selling-guide.fanniemae.com/sel/b7-1-01/provision-mortgage-insurance",
+    "char_count": 10844,
+    "section_count": 8,
+    "text_file": "text/b7_1_01.md"
+  },
+  "b7_1_02": {
+    "key": "b7_1_02",
+    "policy_number": "B7-1-02",
+    "title": "Mortgage Insurance Coverage Requirements",
+    "category": "Subpart B7: Insurance",
+    "url": "https://selling-guide.fanniemae.com/sel/b7-1-02/mortgage-insurance-coverage-requirements",
+    "char_count": 2581,
+    "section_count": 3,
+    "text_file": "text/b7_1_02.md"
+  }
+}

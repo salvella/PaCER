@@ -1,0 +1,534 @@
+{
+  "prose": "# Policy 176: Non-Degree Credit Programs\n\n1. Purpose\n\n2. Application and Scope\n\n3. Definitions\n\n4. Values and Principles\n\n5. General Regulations\n\nProcedures\n\n1. Quality Assurance Process\n\n2. Financial and Operational Viability\n\n3. Compliance with University Policies\n\nRelated University Policies\n\nPolicy Number:\n176\nSenate Approval Date:\nJune 3, 2025\nEffective Date:\nSpring Summer 2025\nNext Policy Review Date:\n2030\nResponsible Office:\nProvost and Vice President Academic\n\n### 1. Purpose\n\nThe purpose of this policy is to establish guidelines and procedures for the development, approval, review, and administration of Non-Degree Credit Programs at Toronto Metropolitan University (TMU).\n\n### 2. Application and Scope\n\nThis policy applies to all Faculties and other entities offering Non-Degree Credit programs at TMU.\n\n### 3. Definitions\n\n#### 3.1. Non-Degree Credit Program:\n\nA structured educational offering for which no component is approved for any degree credit. Such programs impart specialized knowledge, skills, and competencies that are validated through the assessment of learning. These programs can include, but are not limited to, certificates, post-graduate certificates, executive education certificates, and microcredentials. This definition does not include co-curricular and extracurricular activities designed for the engagement and development of currently enrolled TMU students, internal professional development initiatives created for the training and skill enhancement of TMU employees, and activities related to athletics and recreation, including summer camps.\n\n#### 3.2. Offering Units:\n\nFaculties and other entities authorized to offer Non-Degree Credit programs.\n\n#### 3.3. Coordinating Committee on Non-Degree Credit Programs (see Section 5.4)\n\nA subcommittee responsible for reviewing Non-Degree Credit programs, ensuring consultation and coordination among offering units, and advising the Provost on matters relevant to Non-Degree Credit Programs.\n\n#### 3.4. Learners:\n\nParticipants enrolled in a Non-Degree Credit program.\n\n### 4. Values and Principles\n\nNon-Degree Credit Programs at TMU are designed to complement the university\u2019s academic mission, promote lifelong learning, provide post-graduate professional development, and enhance community engagement.\n\n4.1 Complementarity: Non-Degree Credit Programs will complement the academic mission of TMU and not compete with degree programs. They should also avoid duplicating existing Non-Degree Credit programs at the university. To ensure distinctiveness, Non-Degree Credit programs should be differentiated from existing offerings in terms of their target audience and design.\n\n4.2 Responsibility: Offering units will manage and make arrangements for the administration of their own Non-Degree Credit programs, including financial management, registration, grade management, marketing (consistent with TMU marketing and brand guidelines) and conferring credentials. Offering Units providing Non-Degree Credit programs will have processes for resolving complaints or disputes that arise between learners and instructors or between learners and staff, for dealing with breaches of academic integrity, non-academic conduct, and for accommodating learners with disabilities.\n\n4.3 Self-Sufficiency: Non-Degree Credit Programs should be self-sufficient and potentially generate revenue to support the academic mission of the university.\n\n4.4 Flexibility and Efficiency: The governance and regulatory framework will be flexible and efficient, ensuring appropriate administrative, budgetary, and academic oversight.\n\n4.5 Learner Experience: Learner experiences should meet a high standard of quality, service, and accessibility. This includes, but is not limited to: clear communication, responsive customer service, and efficient administrative processes. Programs should offer access to timely guidance, well-structured materials, accessible technology, and knowledgeable instructors or facilitators. Ongoing feedback mechanisms should be in place to continuously improve the learning and service experience.\n\n### 5. General Regulations\n\n#### 5.1. All Non-Degree Credit Programs must:\n\n5.1.1. Align with values and principles stipulated in the Senate Policy Framework.\n\n5.1.2 Be reviewed annually by the Coordinating Committee on Non-Degree Credit Programs (see Section 5.4).\n\n5.1.3. Include assessment of learning.\n\n#### 5.2. Admissibility of Learners\n\n5.2.1. Learners need not be admitted to a degree program to enroll in Non-Degree Credit Programs.\n\n5.2.2. Offering units will establish specific admission requirements for Non-Degree Credit programs.\n\n#### 5.3. Offering Units\n\n5.3.1. The Chang School may offer Non-Degree Credit Programs and will continue to work collaboratively with other Faculties in accordance with Policy 76 : Development and Review of Continuing Education Offerings.\n\n5.3.2. All other Faculties and other entities may offer Non-Degree Credit Programs in areas of study relevant to the academic disciplines and areas of expertise offered by the Faculty or other entities.\n\n5.3.3. All other Faculties and other entities will consult with The Chang School on the offering of Non-Degree Credit Programs to evaluate partnership opportunities.\n\n5.3.4. Offering units shall consult with Faculties and other entities on the offering of Non-Degree Credit Programs where there may be overlap with existing offerings.\n\n#### 5.4. Coordinating Committee on Non-Degree Credit Programs\n\n5.4.1. Composition: This committee reports directly to the Academic Standards Committee (ASC) of Senate, is co-chaired by the Provost & Vice-President Academic and Vice-Provost Academic (or designate), and consists of the following members:\n\n5.4.1.1. Dean (or designate) or leader from each offering unit\n\n5.4.1.2. Director of Curriculum Quality Assurance (non-voting)\n\n5.4.2. Responsibilities: The committee ensures compliance with this policy, promotes consultation, reviews the annual report to Senate on Non-Degree Credit programs from all offering units, and advises on matters relating to Non-Degree Credit Programs.\n\n#### 5.5. Record Keeping and Reporting\n\n5.5.1. Offering units must maintain records and comply with TMU's records retention schedule .\n\n### Procedures\n\n#### 1. Quality Assurance Process:\n\n1.1. The Academic Standards Committee and Senate will review and approve the establishment of and changes to the quality assurance processes of all offering units of Non-Degree Credit programs.\n\n1.2. Offering Units will have in place processes for approving new programs, modifying existing programs, assuring quality, closing programs, and making decisions about the frequency of offerings.\n\n1.3. Offering Units will provide an annual report to the chair of the Coordinating committee who will compile an annual report for information on Non-Degree Credit programs to the Senate.\n\n#### 2. Financial and Operational Viability:\n\n2.1. The Provost & Vice-President Academic and the Dean or leaders of the offering units oversee the financial and operational aspects of Non-Degree Credit Programs. The Provost & Vice-President Academic retains authority to discontinue any offering.\n\n#### 3. Compliance with University Policies:\n\n3.1. Non-Degree Credit program activities are expected to comply with all relevant TMU policies.\n\n#### Related University Policies\n\nPolicy 76: Development and Review of Continuing Education Offerings\n\nPolicy 112: IQAP Policy - Development of New Graduate and Undergraduate Programs",
+  "ontology": {
+    "domain_id": "tmu_senate",
+    "domain_name": "TMU Senate Policies (Aspect-Scoped Family Ontology v4.0)",
+    "version": "4.0.0",
+    "input_fields": [
+      {
+        "name": "actor_role",
+        "type": "enum",
+        "values": [
+          "Student",
+          "Instructor",
+          "TeachingAssistant",
+          "DepartmentChair",
+          "ProgramDirector",
+          "Dean",
+          "AcademicIntegrityOffice",
+          "SenateAppealsCommittee",
+          "DesignatedDecisionMaker",
+          "AcademicAccommodationSupport",
+          "Registrar",
+          "ViceProvostAcademic",
+          "SRCIntegrityOfficer"
+        ],
+        "default": "Student",
+        "unit": null,
+        "description": "Primary role of the initiator or affected university member"
+      },
+      {
+        "name": "designated_decision_maker",
+        "type": "enum",
+        "values": [
+          "Instructor",
+          "DepartmentChair",
+          "ProgramDirector",
+          "Dean",
+          "Registrar",
+          "SenateAppealsCommittee",
+          "Senate",
+          "ViceProvostAcademic",
+          "SRCIntegrityOfficer"
+        ],
+        "default": "Instructor",
+        "unit": null,
+        "description": "Authorized decision-maker or committee reviewing the matter"
+      },
+      {
+        "name": "program_level",
+        "type": "enum",
+        "values": [
+          "undergraduate",
+          "graduate",
+          "md",
+          "law",
+          "continuing_education"
+        ],
+        "default": "undergraduate",
+        "unit": null,
+        "description": "Student academic program level at TMU (orthogonal to enrolment_status)"
+      },
+      {
+        "name": "enrolment_status",
+        "type": "enum",
+        "values": [
+          "degree_program",
+          "undergrad_special",
+          "grad_special",
+          "non_degree",
+          "exchange",
+          "ovgs",
+          "audit",
+          "extended_probation"
+        ],
+        "default": "degree_program",
+        "unit": null,
+        "description": "Student enrolment or non-program registration status (explicitly distinguishes undergrad_special vs grad_special while keeping program_level orthogonal)"
+      },
+      {
+        "name": "policy_topic",
+        "type": "enum",
+        "values": [
+          "admissions",
+          "academic_integrity",
+          "course_management",
+          "grade_appeal",
+          "academic_standing",
+          "final_exam",
+          "accommodation",
+          "curriculum_governance",
+          "src_research",
+          "student_records",
+          "general"
+        ],
+        "default": "general",
+        "unit": null,
+        "description": "High-level TMU Senate governance topic"
+      },
+      {
+        "name": "admission_credential",
+        "type": "enum",
+        "values": [
+          "OSSD",
+          "OutsideOntario",
+          "Mature",
+          "PriorPostSecondary",
+          "Graduate",
+          "Other"
+        ],
+        "default": "OSSD",
+        "unit": null,
+        "description": "Applicant entrance credential or admission pathway"
+      },
+      {
+        "name": "admission_average_pct",
+        "type": "number",
+        "values": [],
+        "default": 75.0,
+        "unit": "%",
+        "description": "Applicant average (%)"
+      },
+      {
+        "name": "qualifying_courses_count",
+        "type": "integer",
+        "values": [],
+        "default": 6,
+        "unit": null,
+        "description": "Number of qualifying 4U/M or OAC courses"
+      },
+      {
+        "name": "violation_type",
+        "type": "enum",
+        "values": [
+          "none",
+          "Plagiarism",
+          "SelfPlagiarism",
+          "Cheating",
+          "ContractCheating",
+          "UnauthorizedAid",
+          "Impersonation",
+          "SubmissionOfFalseInformation",
+          "AssessmentWeightExcess",
+          "LateSyllabusIssuance",
+          "InsufficientEarlyFeedback",
+          "ExamConflict",
+          "DenialOfAccommodation",
+          "MissedAcademicConsiderationDeadline",
+          "SRCAuthorshipBreach",
+          "RetaliatoryFundingCut",
+          "ProceduralBreach",
+          "OutsideAllottedExamTime"
+        ],
+        "default": "none",
+        "unit": null,
+        "description": "Academic, procedural, or research breach classification"
+      },
+      {
+        "name": "requested_penalty",
+        "type": "enum",
+        "values": [
+          "None",
+          "EducationalRemedy",
+          "ZeroOnWork",
+          "CourseGradeF",
+          "DisciplinaryNotice",
+          "DisciplinarySuspension",
+          "Expulsion",
+          "RevocationOfDegree"
+        ],
+        "default": "EducationalRemedy",
+        "unit": null,
+        "description": "Requested disciplinary or academic sanction"
+      },
+      {
+        "name": "appeal_ground",
+        "type": "enum",
+        "values": [
+          "None",
+          "Prejudice",
+          "MedicalOrCompassionate",
+          "CourseManagement",
+          "ProceduralError",
+          "AcademicConsiderationDenied",
+          "Other"
+        ],
+        "default": "None",
+        "unit": null,
+        "description": "Formal ground cited in an appeal or consideration request"
+      },
+      {
+        "name": "appeal_level",
+        "type": "enum",
+        "values": [
+          "Instructor",
+          "DepartmentChair",
+          "Dean",
+          "SenateAppealsCommittee"
+        ],
+        "default": "DepartmentChair",
+        "unit": null,
+        "description": "Current escalation tier of an appeal"
+      },
+      {
+        "name": "prior_incidents_count",
+        "type": "integer",
+        "values": [],
+        "default": 0,
+        "unit": null,
+        "description": "Prior misconduct findings on record"
+      },
+      {
+        "name": "integrity_notice_business_days",
+        "type": "number",
+        "values": [],
+        "default": 3.0,
+        "unit": "business_days",
+        "description": "Elapsed business days to issue an academic or SRC integrity suspicion notice (Policy 60: <= 5)"
+      },
+      {
+        "name": "course_notice_business_days",
+        "type": "number",
+        "values": [],
+        "default": 5.0,
+        "unit": "business_days",
+        "description": "Advance notice in business days for course deadline or evaluation changes (Policy 166: >= 5)"
+      },
+      {
+        "name": "appeal_or_accommodation_business_days",
+        "type": "number",
+        "values": [],
+        "default": 7.0,
+        "unit": "business_days",
+        "description": "Elapsed business days to submit a grade/standing appeal, consideration, or accommodation request (Policy 168: <= 10; Policy 167: <= 3)"
+      },
+      {
+        "name": "advance_notice_months",
+        "type": "number",
+        "values": [],
+        "default": 18.0,
+        "unit": "months",
+        "description": "Advance notice in months before stringent admission or program changes take effect (Policies 1, 144, 163: >= 18)"
+      },
+      {
+        "name": "duration_hours",
+        "type": "number",
+        "values": [],
+        "default": 2.0,
+        "unit": "hours",
+        "description": "Evaluation/exam duration or minimum break/contact hours (Policies 2, 60, 135)"
+      },
+      {
+        "name": "response_sla_business_days",
+        "type": "number",
+        "values": [],
+        "default": 10,
+        "unit": "business_days",
+        "description": "Elapsed or allotted institutional SLA response window in business days"
+      },
+      {
+        "name": "assessment_weight_pct",
+        "type": "number",
+        "values": [],
+        "default": 35.0,
+        "unit": "%",
+        "description": "Weight of single course evaluation (%)"
+      },
+      {
+        "name": "curriculum_component_pct",
+        "type": "number",
+        "values": [],
+        "default": 25.0,
+        "unit": "%",
+        "description": "Program credit, honours, or core curriculum share percentage (Policies 2, 110, 160, 161)"
+      },
+      {
+        "name": "independent_assessments_count",
+        "type": "integer",
+        "values": [],
+        "default": 3,
+        "unit": null,
+        "description": "Count of independent graded course components"
+      },
+      {
+        "name": "course_repeat_count",
+        "type": "integer",
+        "values": [],
+        "default": 1,
+        "unit": null,
+        "description": "Total course attempts including repeats (Policies 170a-d: max 3 attempts / 2 repeats; Policy 168 \u00a711.8.2: > 3 requires Registrar approval)"
+      },
+      {
+        "name": "early_feedback_pct",
+        "type": "number",
+        "values": [],
+        "default": 25.0,
+        "unit": "%",
+        "description": "Graded feedback percentage returned before final drop deadline"
+      },
+      {
+        "name": "documentation_provided",
+        "type": "boolean",
+        "values": [],
+        "default": true,
+        "unit": null,
+        "description": "Whether supporting evidence/documentation was supplied"
+      },
+      {
+        "name": "senate_or_body_approval",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether Senate, ASC, GPC, or Dean variation approval was granted"
+      },
+      {
+        "name": "formal_process_requested",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether a formal/facilitated discussion, hearing, or deferral was requested"
+      },
+      {
+        "name": "extenuating_circumstances",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether documented medical/compassionate or extenuating circumstances apply"
+      },
+      {
+        "name": "is_research_or_ethics_sensitive",
+        "type": "boolean",
+        "values": [],
+        "default": false,
+        "unit": null,
+        "description": "Whether supervised research, group suspicion, REB ethics, or human-rights issues apply"
+      }
+    ],
+    "decision_fields": [
+      {
+        "name": "admission_or_standing_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Admission, readmission, or academic standing eligibility outcome (Policies 1, 170a-d)"
+      },
+      {
+        "name": "course_management_compliant",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether syllabus, weight caps (<=65%/50%), >=2 assessments, >=20% feedback, and 5-day notices comply (Policy 166/135)"
+      },
+      {
+        "name": "exam_or_assessment_permitted",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether proposed single assessment weighting, final exam rule, or scheduling variance is permitted"
+      },
+      {
+        "name": "course_management_note",
+        "type": "string",
+        "default": "COMPLIANT",
+        "values": [],
+        "description": "Specific Policy 135/166 assessment or exam classification"
+      },
+      {
+        "name": "integrity_misconduct_applicable",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether suspected conduct triggers Policy 60 / SRC integrity proceedings"
+      },
+      {
+        "name": "integrity_notice_timely",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether suspicion notice meets the 5-business-day SLA (Policy 60)"
+      },
+      {
+        "name": "integrity_penalty_permitted",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether requested disciplinary sanction (Suspension, Expulsion, Zero, etc.) is authorized"
+      },
+      {
+        "name": "integrity_def_hold_required",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether Registrar must place a DEF (Deferred) course-drop hold (Policy 60)"
+      },
+      {
+        "name": "appeal_or_accommodation_eligible",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether grade/standing appeal, accommodation, or consideration meets valid grounds & timelines (Policies 150, 159, 167, 168)"
+      },
+      {
+        "name": "appeal_decision_sla_days",
+        "type": "number",
+        "default": 10,
+        "values": [],
+        "description": "Appeal/consideration decision SLA in business days (14 MD Chair/Dean, 10 standard)"
+      },
+      {
+        "name": "appeal_record_hold_days",
+        "type": "number",
+        "default": 10,
+        "values": [],
+        "description": "Business days to hold academic record changes pending further appeal (10 Chair/Dean, 0 SAC)"
+      },
+      {
+        "name": "governance_procedure_compliant",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Whether Senate curriculum, council quorum, privacy, or SRC research ethics procedure is satisfied"
+      },
+      {
+        "name": "senate_or_board_approval_required",
+        "type": "boolean",
+        "default": false,
+        "values": [],
+        "description": "Whether Senate, ASC, GPC, or REB approval is required before action"
+      },
+      {
+        "name": "course_drop_permitted",
+        "type": "boolean",
+        "default": true,
+        "values": [],
+        "description": "Shared student action: whether dropping/withdrawing from the course is permitted (blocked by DEF hold)"
+      },
+      {
+        "name": "discussion_or_review_mode",
+        "type": "string",
+        "default": "STANDARD",
+        "values": [
+          "NONE",
+          "STANDARD",
+          "NFD",
+          "FD",
+          "FORMAL_HEARING",
+          "ETHICS_REVIEW"
+        ],
+        "description": "Procedural discussion, panel, or review track (FD vs NFD vs Hearing)"
+      },
+      {
+        "name": "escalation_level",
+        "type": "string",
+        "default": "LOCAL",
+        "values": [
+          "LOCAL",
+          "CHAIR_OR_DEAN",
+          "REGISTRAR_OR_PROVOST",
+          "SENATE_OR_SAC",
+          "HRS_OR_SRC"
+        ],
+        "description": "Required governance authority level (aggregated by highest tier)"
+      }
+    ],
+    "constants": {},
+    "source_summary": "Aspect-scoped family-level ontology spanning all 52 TMU Senate academic, integrity, course management, appeal, governance, and research policies."
+  },
+  "cnl_rules_text": [
+    "RULE R-01: IF (policy_topic == 'curriculum_governance' OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'])) AND formal_process_requested == true AND designated_decision_maker != 'Senate' THEN SET senate_or_board_approval_required = true ELSE IF policy_topic == 'curriculum_governance' AND senate_or_body_approval == false THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.",
+    "RULE R-02: IF (policy_topic == 'curriculum_governance' OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'])) AND formal_process_requested == true AND senate_or_body_approval == false THEN SET governance_procedure_compliant = false ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker != 'Senate' AND designated_decision_maker != 'ViceProvostAcademic' AND designated_decision_maker != 'Dean' THEN SET governance_procedure_compliant = false ELSE SET governance_procedure_compliant = true.",
+    "RULE R-03: IF (policy_topic == 'curriculum_governance' OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'])) AND formal_process_requested == true AND senate_or_body_approval == false THEN SET escalation_level = 'SENATE_OR_SAC' ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker == 'ViceProvostAcademic' THEN SET escalation_level = 'REGISTRAR_OR_PROVOST' ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker == 'Dean' THEN SET escalation_level = 'CHAIR_OR_DEAN' ELSE SET escalation_level = 'LOCAL'."
+  ],
+  "english_cnl_text": [
+    "Rule R-01:\n  - If (policy topic is 'curriculum_governance' or (program level is not 'graduate' and enrolment status is one of 'non_degree' or 'undergrad_special')) and formal process is requested and designated decision maker is not 'Senate', then senate or board approval is required.\n  - Else if policy topic is 'curriculum_governance' and senate or body approval is false, then senate or board approval is required.\n  - Otherwise, senate or board approval is not required.",
+    "Rule R-02:\n  - If (policy topic is 'curriculum_governance' or (program level is not 'graduate' and enrolment status is one of 'non_degree' or 'undergrad_special')) and formal process is requested and senate or body approval is false, then governance procedure is not compliant.\n  - Else if policy topic is 'curriculum_governance' and designated decision maker is not 'Senate' and designated decision maker is not 'ViceProvostAcademic' and designated decision maker is not 'Dean', then governance procedure is not compliant.\n  - Otherwise, governance procedure is compliant.",
+    "Rule R-03:\n  - If (policy topic is 'curriculum_governance' or (program level is not 'graduate' and enrolment status is one of 'non_degree' or 'undergrad_special')) and formal process is requested and senate or body approval is false, then escalation level is 'SENATE_OR_SAC'.\n  - Else if policy topic is 'curriculum_governance' and designated decision maker is 'ViceProvostAcademic', then escalation level is 'REGISTRAR_OR_PROVOST'.\n  - Else if policy topic is 'curriculum_governance' and designated decision maker is 'Dean', then escalation level is 'CHAIR_OR_DEAN'.\n  - Otherwise, escalation level is 'LOCAL'."
+  ],
+  "rego_source": "# Auto-compiled by PaCER from Unified CNL (tmu_senate)\npackage pacer\n\nimport future.keywords.contains\nimport future.keywords.if\nimport future.keywords.in\n\n# ---------------------------------------------------------------------------\n# 1. Default Decision Values (from Domain Ontology)\n# ---------------------------------------------------------------------------\ndefault admission_or_standing_eligible := true\ndefault course_management_compliant := true\ndefault exam_or_assessment_permitted := true\ndefault course_management_note := \"COMPLIANT\"\ndefault integrity_misconduct_applicable := false\ndefault integrity_notice_timely := true\ndefault integrity_penalty_permitted := true\ndefault integrity_def_hold_required := false\ndefault appeal_or_accommodation_eligible := true\ndefault appeal_decision_sla_days := 10\ndefault appeal_record_hold_days := 10\ndefault governance_procedure_compliant := true\ndefault senate_or_board_approval_required := false\ndefault course_drop_permitted := true\ndefault discussion_or_review_mode := \"STANDARD\"\ndefault escalation_level := \"LOCAL\"\n\n# Boolean Disjunction Helpers\n# Helper disjunction for cond_r_01_b0\ncond_r_01_b0 if {\n    input.policy_topic == \"curriculum_governance\"\n    input.formal_process_requested == true\n    input.designated_decision_maker != \"Senate\"\n}\ncond_r_01_b0 if {\n    input.program_level != \"graduate\"\n    input.enrolment_status in [\"non_degree\", \"undergrad_special\"]\n    input.formal_process_requested == true\n    input.designated_decision_maker != \"Senate\"\n}\n\n# Helper disjunction for cond_r_02_b0\ncond_r_02_b0 if {\n    input.policy_topic == \"curriculum_governance\"\n    input.formal_process_requested == true\n    input.senate_or_body_approval == false\n}\ncond_r_02_b0 if {\n    input.program_level != \"graduate\"\n    input.enrolment_status in [\"non_degree\", \"undergrad_special\"]\n    input.formal_process_requested == true\n    input.senate_or_body_approval == false\n}\n\n# Helper disjunction for cond_r_03_b0\ncond_r_03_b0 if {\n    input.policy_topic == \"curriculum_governance\"\n    input.formal_process_requested == true\n    input.senate_or_body_approval == false\n}\ncond_r_03_b0 if {\n    input.program_level != \"graduate\"\n    input.enrolment_status in [\"non_degree\", \"undergrad_special\"]\n    input.formal_process_requested == true\n    input.senate_or_body_approval == false\n}\n\n# ---------------------------------------------------------------------------\n# 2. Compiled Policy Rules (1-to-1 with Canonical CNL)\n# ---------------------------------------------------------------------------\n# CNL R-01: RULE R-01: IF (policy_topic == 'curriculum_governance' OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'])) AND formal_process_requested == true AND designated_decision_maker != 'Senate' THEN SET senate_or_board_approval_required = true ELSE IF policy_topic == 'curriculum_governance' AND senate_or_body_approval == false THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.\nsenate_or_board_approval_required := true if {\n    cond_r_01_b0\n} else := true if {\n    input.policy_topic == \"curriculum_governance\"\n    input.senate_or_body_approval == false\n} else := false\n\n# CNL R-02: RULE R-02: IF (policy_topic == 'curriculum_governance' OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'])) AND formal_process_requested == true AND senate_or_body_approval == false THEN SET governance_procedure_compliant = false ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker != 'Senate' AND designated_decision_maker != 'ViceProvostAcademic' AND designated_decision_maker != 'Dean' THEN SET governance_procedure_compliant = false ELSE SET governance_procedure_compliant = true.\ngovernance_procedure_compliant := false if {\n    cond_r_02_b0\n} else := false if {\n    input.policy_topic == \"curriculum_governance\"\n    input.designated_decision_maker != \"Senate\"\n    input.designated_decision_maker != \"ViceProvostAcademic\"\n    input.designated_decision_maker != \"Dean\"\n} else := true\n\n# CNL R-03: RULE R-03: IF (policy_topic == 'curriculum_governance' OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'])) AND formal_process_requested == true AND senate_or_body_approval == false THEN SET escalation_level = 'SENATE_OR_SAC' ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker == 'ViceProvostAcademic' THEN SET escalation_level = 'REGISTRAR_OR_PROVOST' ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker == 'Dean' THEN SET escalation_level = 'CHAIR_OR_DEAN' ELSE SET escalation_level = 'LOCAL'.\nescalation_level := \"SENATE_OR_SAC\" if {\n    cond_r_03_b0\n} else := \"REGISTRAR_OR_PROVOST\" if {\n    input.policy_topic == \"curriculum_governance\"\n    input.designated_decision_maker == \"ViceProvostAcademic\"\n} else := \"CHAIR_OR_DEAN\" if {\n    input.policy_topic == \"curriculum_governance\"\n    input.designated_decision_maker == \"Dean\"\n} else := \"LOCAL\"\n\n# ---------------------------------------------------------------------------\n# 3. Rule Firing Trace & Composite Decision Output\n# ---------------------------------------------------------------------------\nfired_rules contains \"R-01\" if {\n    cond_r_01_b0\n}\nfired_rules contains \"R-01\" if {\n    input.policy_topic == \"curriculum_governance\"\n    input.senate_or_body_approval == false\n}\nfired_rules contains \"R-02\" if {\n    cond_r_02_b0\n}\nfired_rules contains \"R-02\" if {\n    input.policy_topic == \"curriculum_governance\"\n    input.designated_decision_maker != \"Senate\"\n    input.designated_decision_maker != \"ViceProvostAcademic\"\n    input.designated_decision_maker != \"Dean\"\n}\nfired_rules contains \"R-03\" if {\n    cond_r_03_b0\n}\nfired_rules contains \"R-03\" if {\n    input.policy_topic == \"curriculum_governance\"\n    input.designated_decision_maker == \"ViceProvostAcademic\"\n}\nfired_rules contains \"R-03\" if {\n    input.policy_topic == \"curriculum_governance\"\n    input.designated_decision_maker == \"Dean\"\n}\ndecision := {\n    \"admission_or_standing_eligible\": admission_or_standing_eligible,\n    \"course_management_compliant\": course_management_compliant,\n    \"exam_or_assessment_permitted\": exam_or_assessment_permitted,\n    \"course_management_note\": course_management_note,\n    \"integrity_misconduct_applicable\": integrity_misconduct_applicable,\n    \"integrity_notice_timely\": integrity_notice_timely,\n    \"integrity_penalty_permitted\": integrity_penalty_permitted,\n    \"integrity_def_hold_required\": integrity_def_hold_required,\n    \"appeal_or_accommodation_eligible\": appeal_or_accommodation_eligible,\n    \"appeal_decision_sla_days\": appeal_decision_sla_days,\n    \"appeal_record_hold_days\": appeal_record_hold_days,\n    \"governance_procedure_compliant\": governance_procedure_compliant,\n    \"senate_or_board_approval_required\": senate_or_board_approval_required,\n    \"course_drop_permitted\": course_drop_permitted,\n    \"discussion_or_review_mode\": discussion_or_review_mode,\n    \"escalation_level\": escalation_level\n}\n\nresult := {\n    \"decision\": decision,\n    \"fired_rules\": fired_rules,\n    \"status\": \"VERIFIED_BY_PACER_OPA\",\n}\n",
+  "test_source": "package pacer_test\n\nimport data.pacer\n\ntest_default_result_evaluates if {\n    res := pacer.result with input as {}\n    res.status == \"VERIFIED_BY_PACER_OPA\"\n}\n\ntest_r_01_0 if {\n    got := pacer.senate_or_board_approval_required with input as {\"actor_role\": \"Student\", \"designated_decision_maker\": \"other_Senate\", \"program_level\": \"undergraduate\", \"enrolment_status\": \"degree_program\", \"policy_topic\": \"curriculum_governance\", \"admission_credential\": \"OSSD\", \"admission_average_pct\": 75.0, \"qualifying_courses_count\": 6, \"violation_type\": \"none\", \"requested_penalty\": \"EducationalRemedy\", \"appeal_ground\": \"None\", \"appeal_level\": \"DepartmentChair\", \"prior_incidents_count\": 0, \"integrity_notice_business_days\": 3.0, \"course_notice_business_days\": 5.0, \"appeal_or_accommodation_business_days\": 7.0, \"advance_notice_months\": 18.0, \"duration_hours\": 2.0, \"response_sla_business_days\": 10, \"assessment_weight_pct\": 35.0, \"curriculum_component_pct\": 25.0, \"independent_assessments_count\": 3, \"course_repeat_count\": 1, \"early_feedback_pct\": 25.0, \"documentation_provided\": true, \"senate_or_body_approval\": false, \"formal_process_requested\": true, \"extenuating_circumstances\": false, \"is_research_or_ethics_sensitive\": false}\n    got == true\n}\n\ntest_r_02_1 if {\n    got := pacer.governance_procedure_compliant with input as {\"actor_role\": \"Student\", \"designated_decision_maker\": \"Instructor\", \"program_level\": \"undergraduate\", \"enrolment_status\": \"degree_program\", \"policy_topic\": \"curriculum_governance\", \"admission_credential\": \"OSSD\", \"admission_average_pct\": 75.0, \"qualifying_courses_count\": 6, \"violation_type\": \"none\", \"requested_penalty\": \"EducationalRemedy\", \"appeal_ground\": \"None\", \"appeal_level\": \"DepartmentChair\", \"prior_incidents_count\": 0, \"integrity_notice_business_days\": 3.0, \"course_notice_business_days\": 5.0, \"appeal_or_accommodation_business_days\": 7.0, \"advance_notice_months\": 18.0, \"duration_hours\": 2.0, \"response_sla_business_days\": 10, \"assessment_weight_pct\": 35.0, \"curriculum_component_pct\": 25.0, \"independent_assessments_count\": 3, \"course_repeat_count\": 1, \"early_feedback_pct\": 25.0, \"documentation_provided\": true, \"senate_or_body_approval\": false, \"formal_process_requested\": true, \"extenuating_circumstances\": false, \"is_research_or_ethics_sensitive\": false}\n    got == false\n}\n\ntest_r_03_2 if {\n    got := pacer.escalation_level with input as {\"actor_role\": \"Student\", \"designated_decision_maker\": \"Instructor\", \"program_level\": \"undergraduate\", \"enrolment_status\": \"degree_program\", \"policy_topic\": \"curriculum_governance\", \"admission_credential\": \"OSSD\", \"admission_average_pct\": 75.0, \"qualifying_courses_count\": 6, \"violation_type\": \"none\", \"requested_penalty\": \"EducationalRemedy\", \"appeal_ground\": \"None\", \"appeal_level\": \"DepartmentChair\", \"prior_incidents_count\": 0, \"integrity_notice_business_days\": 3.0, \"course_notice_business_days\": 5.0, \"appeal_or_accommodation_business_days\": 7.0, \"advance_notice_months\": 18.0, \"duration_hours\": 2.0, \"response_sla_business_days\": 10, \"assessment_weight_pct\": 35.0, \"curriculum_component_pct\": 25.0, \"independent_assessments_count\": 3, \"course_repeat_count\": 1, \"early_feedback_pct\": 25.0, \"documentation_provided\": true, \"senate_or_body_approval\": false, \"formal_process_requested\": true, \"extenuating_circumstances\": false, \"is_research_or_ethics_sensitive\": false}\n    got == \"SENATE_OR_SAC\"\n}\n",
+  "roundtrip": {
+    "passed": true,
+    "opa_check_ok": true,
+    "opa_check_error": "",
+    "opa_test_ok": true,
+    "opa_tests_passed": 4,
+    "opa_tests_total": 4,
+    "opa_test_output": "/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpsz624mwh/policy_test.rego:20:\ndata.pacer_test.test_r_03_2: PASS (359.875\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpsz624mwh/policy_test.rego:15:\ndata.pacer_test.test_r_02_1: PASS (389.875\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpsz624mwh/policy_test.rego:10:\ndata.pacer_test.test_r_01_0: PASS (452.708\u00b5s)\n/var/folders/rt/rlqpvsz52zd4h3j9v1w3l0g80000gn/T/tmpsz624mwh/policy_test.rego:5:\ndata.pacer_test.test_default_result_evaluates: PASS (979.041\u00b5s)\n--------------------------------------------------------------------------------\nPASS: 4/4",
+    "ast_parity_pct": 100.0,
+    "matched_rules": 3,
+    "total_rules": 3,
+    "rule_comparisons": [
+      {
+        "rule_id": "R-01",
+        "target": "senate_or_board_approval_required",
+        "original_cnl": "RULE R-01: IF (policy_topic == 'curriculum_governance' OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'])) AND formal_process_requested == true AND designated_decision_maker != 'Senate' THEN SET senate_or_board_approval_required = true ELSE IF policy_topic == 'curriculum_governance' AND senate_or_body_approval == false THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.",
+        "decompiled_cnl": "RULE R-01: IF (policy_topic == 'curriculum_governance' AND formal_process_requested == true AND designated_decision_maker != 'Senate') OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'] AND formal_process_requested == true AND designated_decision_maker != 'Senate') THEN SET senate_or_board_approval_required = true ELSE IF policy_topic == 'curriculum_governance' AND senate_or_body_approval == false THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      },
+      {
+        "rule_id": "R-02",
+        "target": "governance_procedure_compliant",
+        "original_cnl": "RULE R-02: IF (policy_topic == 'curriculum_governance' OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'])) AND formal_process_requested == true AND senate_or_body_approval == false THEN SET governance_procedure_compliant = false ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker != 'Senate' AND designated_decision_maker != 'ViceProvostAcademic' AND designated_decision_maker != 'Dean' THEN SET governance_procedure_compliant = false ELSE SET governance_procedure_compliant = true.",
+        "decompiled_cnl": "RULE R-02: IF (policy_topic == 'curriculum_governance' AND formal_process_requested == true AND senate_or_body_approval == false) OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'] AND formal_process_requested == true AND senate_or_body_approval == false) THEN SET governance_procedure_compliant = false ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker != 'Senate' AND designated_decision_maker != 'ViceProvostAcademic' AND designated_decision_maker != 'Dean' THEN SET governance_procedure_compliant = false ELSE SET governance_procedure_compliant = true.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      },
+      {
+        "rule_id": "R-03",
+        "target": "escalation_level",
+        "original_cnl": "RULE R-03: IF (policy_topic == 'curriculum_governance' OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'])) AND formal_process_requested == true AND senate_or_body_approval == false THEN SET escalation_level = 'SENATE_OR_SAC' ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker == 'ViceProvostAcademic' THEN SET escalation_level = 'REGISTRAR_OR_PROVOST' ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker == 'Dean' THEN SET escalation_level = 'CHAIR_OR_DEAN' ELSE SET escalation_level = 'LOCAL'.",
+        "decompiled_cnl": "RULE R-03: IF (policy_topic == 'curriculum_governance' AND formal_process_requested == true AND senate_or_body_approval == false) OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'] AND formal_process_requested == true AND senate_or_body_approval == false) THEN SET escalation_level = 'SENATE_OR_SAC' ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker == 'ViceProvostAcademic' THEN SET escalation_level = 'REGISTRAR_OR_PROVOST' ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker == 'Dean' THEN SET escalation_level = 'CHAIR_OR_DEAN' ELSE SET escalation_level = 'LOCAL'.",
+        "ast_equivalent": true,
+        "mismatch_reason": null
+      }
+    ],
+    "decompiled_cnl_lines": [
+      "RULE R-01: IF (policy_topic == 'curriculum_governance' AND formal_process_requested == true AND designated_decision_maker != 'Senate') OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'] AND formal_process_requested == true AND designated_decision_maker != 'Senate') THEN SET senate_or_board_approval_required = true ELSE IF policy_topic == 'curriculum_governance' AND senate_or_body_approval == false THEN SET senate_or_board_approval_required = true ELSE SET senate_or_board_approval_required = false.",
+      "RULE R-02: IF (policy_topic == 'curriculum_governance' AND formal_process_requested == true AND senate_or_body_approval == false) OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'] AND formal_process_requested == true AND senate_or_body_approval == false) THEN SET governance_procedure_compliant = false ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker != 'Senate' AND designated_decision_maker != 'ViceProvostAcademic' AND designated_decision_maker != 'Dean' THEN SET governance_procedure_compliant = false ELSE SET governance_procedure_compliant = true.",
+      "RULE R-03: IF (policy_topic == 'curriculum_governance' AND formal_process_requested == true AND senate_or_body_approval == false) OR (program_level != 'graduate' AND enrolment_status IN ['non_degree', 'undergrad_special'] AND formal_process_requested == true AND senate_or_body_approval == false) THEN SET escalation_level = 'SENATE_OR_SAC' ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker == 'ViceProvostAcademic' THEN SET escalation_level = 'REGISTRAR_OR_PROVOST' ELSE IF policy_topic == 'curriculum_governance' AND designated_decision_maker == 'Dean' THEN SET escalation_level = 'CHAIR_OR_DEAN' ELSE SET escalation_level = 'LOCAL'."
+    ],
+    "discrepancies": []
+  },
+  "reflection_attempts": 0,
+  "llm_tokens": {
+    "prompt": 0,
+    "completion": 0
+  },
+  "total_ms": 37.17,
+  "model_used": "gpt-5.4",
+  "mode": "deterministic"
+}
